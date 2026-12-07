@@ -82,8 +82,10 @@ ul {
 .logo-image {
     width: 220px;
     height: 65px;
-    object-fit: contain;
+    object-fit: cover;
     display: block;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 .nav-links {
