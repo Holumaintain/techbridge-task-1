@@ -2476,3 +2476,1520 @@ ul {
     }
 }
 
+
+
+/* TASK GENERAL SETTINGS */
+
+.tasks-hero,
+.tasks-introduction,
+.internship-progress,
+.all-internship-tasks,
+.learning-progression,
+.tasks-cta {
+    position: relative;
+}
+
+.tasks-hero *,
+.tasks-introduction *,
+.internship-progress *,
+.all-internship-tasks *,
+.learning-progression *,
+.tasks-cta * {
+    box-sizing: border-box;
+}
+
+.tasks-hero .container,
+.tasks-introduction .container,
+.internship-progress .container,
+.all-internship-tasks .container,
+.learning-progression .container,
+.tasks-cta .container {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+.tasks-hero a,
+.tasks-introduction a,
+.internship-progress a,
+.all-internship-tasks a,
+.learning-progression a,
+.tasks-cta a {
+    text-decoration: none;
+}
+
+.tasks-hero p,
+.tasks-introduction p,
+.internship-progress p,
+.all-internship-tasks p,
+.learning-progression p,
+.tasks-cta p {
+    line-height: 1.8;
+}
+
+
+/* TASK NAVIGATION */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.site-header .navbar {
+    position: relative;
+}
+
+.site-header .nav-links a.active {
+    color: #26364d;
+}
+
+.site-header .nav-links a.active::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.menu-icon {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 42px;
+    height: 40px;
+    padding: 9px;
+    border: 1px solid #e5eaf2;
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+.menu-icon span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #101d35;
+    border-radius: 5px;
+    transition: 0.25s ease;
+}
+
+
+/* TASK HERO SECTION */
+
+.tasks-hero {
+    overflow: hidden;
+    padding: 90px 0;
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(6, 182, 212, 0.20),
+            transparent 30%
+        ),
+        linear-gradient(
+            125deg,
+            #101d35,
+            #172f56
+        );
+}
+
+.tasks-hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    right: -120px;
+    bottom: -180px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+}
+
+.tasks-hero::after {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    right: -65px;
+    bottom: -120px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+}
+
+.tasks-hero-content {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.tasks-hero-text {
+    max-width: 690px;
+}
+
+.tasks-hero .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #67e8f9;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.tasks-hero .eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 2px;
+    background: #06b6d4;
+}
+
+.tasks-hero h1 {
+    margin: 22px 0;
+    color: #ffffff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4.1rem);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+}
+
+.tasks-hero h1 span {
+    display: block;
+    color: #67e8f9;
+}
+
+.tasks-hero-text > p {
+    max-width: 640px;
+    margin-bottom: 28px;
+    color: #d4deed;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.tasks-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.tasks-hero .btn,
+.tasks-cta .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 13px 21px;
+    border-radius: 7px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.tasks-hero .btn-primary,
+.tasks-cta .btn-primary {
+    color: #ffffff;
+    background: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.tasks-hero .btn-primary:hover,
+.tasks-cta .btn-primary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+.tasks-hero .btn-outline,
+.tasks-cta .btn-outline {
+    color: #ffffff;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.tasks-hero .btn-outline:hover,
+.tasks-cta .btn-outline:hover {
+    color: #ffffff;
+    background: rgba(255,255,255,0.1);
+}
+
+
+/* HERO SUMMARY */
+
+.hero-task-summary {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 42px;
+}
+
+.hero-summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.hero-summary-item strong {
+    color: #ffffff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.hero-summary-item span {
+    color: #b9c9dd;
+    font-size: 0.78rem;
+}
+
+.hero-summary-divider {
+    width: 1px;
+    height: 38px;
+    background: rgba(255,255,255,0.2);
+}
+
+
+/* HERO ROADMAP PREVIEW */
+
+.tasks-hero-visual {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-visual-card {
+    padding: 27px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 13px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+    backdrop-filter: blur(12px);
+}
+
+.visual-card-label {
+    display: block;
+    margin-bottom: 22px;
+    color: #67e8f9;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.visual-roadmap-item {
+    display: grid;
+    grid-template-columns: 36px 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    color: #e2e8f0;
+    font-size: 0.78rem;
+}
+
+.visual-roadmap-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    color: #67e8f9;
+    background: rgba(6,182,212,0.15);
+    border-radius: 7px;
+    font-weight: 800;
+}
+
+.visual-roadmap-day {
+    color: #94a3b8;
+    font-size: 0.66rem;
+    font-weight: 800;
+}
+
+.visual-roadmap-item.current {
+    background: rgba(37,99,235,0.2);
+    border-radius: 7px;
+}
+
+.visual-roadmap-item.current .visual-roadmap-number {
+    color: #ffffff;
+    background: #2563eb;
+}
+
+.visual-roadmap-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-top: 22px;
+    color: #cbd5e1;
+    font-size: 0.82rem;
+}
+
+.visual-roadmap-footer strong {
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+
+/* INTRODUCTION SECTION TASK */
+
+.tasks-introduction {
+    background: #f5f8fc;
+}
+
+.section-padding {
+    padding: 75px 0;
+}
+
+.tasks-introduction .section-heading,
+.internship-progress .section-heading,
+.all-internship-tasks .section-heading,
+.learning-progression .section-heading {
+    max-width: 760px;
+    margin-bottom: 38px;
+}
+
+.tasks-introduction .section-heading .eyebrow,
+.internship-progress .section-heading .eyebrow,
+.all-internship-tasks .section-heading .eyebrow,
+.learning-progression .section-heading .eyebrow,
+.tasks-cta .eyebrow {
+    color: #2563eb;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.tasks-introduction .section-heading h2,
+.internship-progress .section-heading h2,
+.all-internship-tasks .section-heading h2,
+.learning-progression .section-heading h2 {
+    margin: 13px 0;
+    color: #101d35;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+    line-height: 1.25;
+}
+
+.tasks-introduction .section-heading h2 span,
+.internship-progress .section-heading h2 span,
+.all-internship-tasks .section-heading h2 span,
+.learning-progression .section-heading h2 span {
+    color: #2563eb;
+}
+
+.tasks-introduction .section-heading p,
+.internship-progress .section-heading p,
+.all-internship-tasks .section-heading p,
+.learning-progression .section-heading p {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+
+/* INTRODUCTION CARDS */
+
+.internship-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.overview-card {
+    padding: 27px;
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.overview-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px rgba(16,29,53,0.07);
+}
+
+.overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    margin-bottom: 18px;
+    color: #2563eb;
+    background: #edf3ff;
+    border-radius: 9px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 800;
+}
+
+.overview-card h3 {
+    margin-bottom: 10px;
+    color: #101d35;
+    font-size: 1.05rem;
+}
+
+.overview-card p {
+    margin: 0;
+    color: #64748b;
+    font-size: 0.88rem;
+}
+
+
+/* INTERNSHIP PROGRESS INDICATOR */
+
+.internship-progress {
+    background: #ffffff;
+    border-top: 1px solid #e5eaf2;
+    border-bottom: 1px solid #e5eaf2;
+}
+
+.progress-overview {
+    padding: 30px;
+    background: #f8faff;
+    border: 1px solid #e5eaf2;
+    border-radius: 11px;
+}
+
+.progress-overview-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.progress-overview-top strong {
+    color: #101d35;
+    font-size: 1rem;
+}
+
+.progress-overview-top p {
+    margin-top: 5px;
+    color: #64748b;
+    font-size: 0.82rem;
+}
+
+.progress-count {
+    padding: 9px 13px;
+    color: #2563eb;
+    background: #edf3ff;
+    border-radius: 6px;
+    font-size: 0.73rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.progress-track {
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    background: #e2eaf5;
+    border-radius: 20px;
+}
+
+.progress-fill {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #06b6d4);
+    border-radius: inherit;
+}
+
+.progress-milestone-labels {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.progress-milestone-labels span {
+    color: #64748b;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.progress-note {
+    margin-top: 20px;
+    color: #64748b;
+    font-size: 0.82rem;
+}
+
+
+/* INTERACTIVE INTERNSHIP TIMELINE  */
+
+.internship-timeline {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.timeline-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 11px;
+    padding: 15px 8px;
+    border: 1px solid #e5eaf2;
+    border-radius: 9px;
+    background: #ffffff;
+    text-align: center;
+    transition: all 0.25s ease;
+}
+
+.timeline-item:hover {
+    border-color: #2563eb;
+    background: #f0f6ff;
+    transform: translateY(-5px);
+}
+
+.timeline-dot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    color: #2563eb;
+    background: #edf3ff;
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: 800;
+    transition: all 0.25s ease;
+}
+
+.timeline-item:hover .timeline-dot {
+    color: #ffffff;
+    background: #2563eb;
+}
+
+.timeline-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.timeline-content strong {
+    color: #101d35;
+    font-size: 0.72rem;
+    line-height: 1.4;
+}
+
+.timeline-content small {
+    color: #64748b;
+    font-size: 0.68rem;
+}
+
+.timeline-item.timeline-current {
+    border: 2px solid #2563eb;
+    background: #eff6ff;
+}
+
+.timeline-current .timeline-dot {
+    color: #ffffff;
+    background: #2563eb;
+}
+
+.timeline-current .timeline-content small {
+    color: #2563eb;
+    font-weight: 800;
+}
+
+
+/* ALL TASKS SECTION */
+
+.all-internship-tasks {
+    background: #f5f8fc;
+}
+
+.task-filter-area {
+    margin-bottom: 30px;
+}
+
+.task-filter-area h3 {
+    margin-bottom: 13px;
+    color: #101d35;
+    font-size: 0.95rem;
+}
+
+.task-filter-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.task-filter-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+}
+
+.task-filter-controls label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 17px;
+    color: #475569;
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.task-filter-controls label:hover {
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+.task-filter-input:checked + label {
+    color: #ffffff;
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.task-filter-input:focus-visible + label {
+    outline: 3px solid rgba(37,99,235,0.3);
+    outline-offset: 3px;
+}
+
+
+/* CSS-ONLY TASK FILTERING */
+
+/*
+   Uses :has() to respond to the selected radio button.
+   Modern browsers support this selector.
+*/
+
+#all-tasks:has(#filter-beginner:checked)
+.tasks-grid .task-card {
+    display: none;
+}
+
+#all-tasks:has(#filter-beginner:checked)
+.tasks-grid .difficulty-beginner-card,
+#all-tasks:has(#filter-beginner:checked)
+.tasks-grid .difficulty-transition-card {
+    display: block;
+}
+
+
+#all-tasks:has(#filter-intermediate:checked)
+.tasks-grid .task-card {
+    display: none;
+}
+
+#all-tasks:has(#filter-intermediate:checked)
+.tasks-grid .difficulty-transition-card,
+#all-tasks:has(#filter-intermediate:checked)
+.tasks-grid .difficulty-intermediate-card {
+    display: block;
+}
+
+
+#all-tasks:has(#filter-advanced:checked)
+.tasks-grid .task-card {
+    display: none;
+}
+
+#all-tasks:has(#filter-advanced:checked)
+.tasks-grid .difficulty-advanced-card {
+    display: block;
+}
+
+
+/* TASK CARD GRID */
+
+.tasks-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.task-card {
+    min-width: 0;
+    padding: 27px;
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 11px;
+    box-shadow: 0 3px 12px rgba(16,29,53,0.025);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-5px);
+    border-color: #cbdaf0;
+    box-shadow: 0 15px 35px rgba(16,29,53,0.08);
+}
+
+.task-card.current-task {
+    border: 2px solid #2563eb;
+    box-shadow: 0 8px 28px rgba(37,99,235,0.09);
+}
+
+.task-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 23px;
+}
+
+.task-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 47px;
+    height: 47px;
+    color: #2563eb;
+    background: #edf3ff;
+    border-radius: 9px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.task-status {
+    display: inline-block;
+    padding: 7px 10px;
+    color: #64748b;
+    background: #f1f5f9;
+    border-radius: 5px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.current-status {
+    color: #1d4ed8;
+    background: #dbeafe;
+}
+
+.final-status {
+    color: #6b21a8;
+    background: #f3e8ff;
+}
+
+
+/* TASK CARD CONTENT */
+
+.task-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.task-day {
+    display: inline-block;
+    margin-bottom: 11px;
+    color: #06b6d4;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.task-card h3 {
+    margin-bottom: 12px;
+    color: #101d35;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.45;
+}
+
+.task-description {
+    min-height: 75px;
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 0.88rem;
+}
+
+.task-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    padding: 15px 0;
+    border-top: 1px solid #e5eaf2;
+    border-bottom: 1px solid #e5eaf2;
+}
+
+
+/* DIFFICULTY LABELS */
+
+.difficulty-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.difficulty-label.beginner {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.difficulty-label.transition {
+    color: #075985;
+    background: #cffafe;
+}
+
+.difficulty-label.intermediate {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.difficulty-label.advanced {
+    color: #6b21a8;
+    background: #f3e8ff;
+}
+
+.task-category {
+    color: #64748b;
+    font-size: 0.73rem;
+    font-weight: 600;
+}
+
+
+/* EXPANDABLE TASK DETAILS */
+
+.task-details {
+    width: 100%;
+    margin-top: 19px;
+}
+
+.task-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: #2563eb;
+    font-size: 0.85rem;
+    font-weight: 800;
+    cursor: pointer;
+    list-style: none;
+}
+
+.task-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.task-details summary::after {
+    content: "+";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    color: #2563eb;
+    background: #edf3ff;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+}
+
+.task-details[open] summary::after {
+    content: "−";
+}
+
+.task-details summary:hover {
+    color: #1d4ed8;
+}
+
+.task-details summary:focus-visible {
+    outline: 3px solid rgba(37,99,235,0.25);
+    outline-offset: 4px;
+}
+
+.task-details-content {
+    padding-top: 17px;
+    color: #64748b;
+    font-size: 0.86rem;
+    line-height: 1.8;
+}
+
+.task-details-content h4 {
+    margin: 15px 0 6px;
+    color: #101d35;
+    font-size: 0.88rem;
+}
+
+.task-details-content h4:first-child {
+    margin-top: 0;
+}
+
+.task-details-content p {
+    margin-bottom: 10px;
+}
+
+.task-details-content ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.task-details-content li {
+    margin-bottom: 7px;
+}
+
+
+/* VIEW TASK BUTTONS */
+
+.task-view-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    margin-top: 21px;
+    padding: 12px 15px;
+    color: #2563eb;
+    background: #f0f6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    transition: all 0.2s ease;
+}
+
+.task-view-button:hover {
+    color: #ffffff;
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.task-view-button span {
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+}
+
+.task-view-button:hover span {
+    transform: translateX(4px);
+}
+
+
+/* LEARNING PROGRESSION */
+
+.learning-progression {
+    background: #ffffff;
+    border-top: 1px solid #e5eaf2;
+}
+
+.learning-stages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.learning-stage {
+    position: relative;
+    overflow: hidden;
+    padding: 25px 21px;
+    background: #f8faff;
+    border: 1px solid #e5eaf2;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+.learning-stage:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 12px 30px rgba(16,29,53,0.06);
+}
+
+.learning-stage-number {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #2563eb;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.learning-stage h3 {
+    margin-bottom: 10px;
+    color: #101d35;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.05rem;
+}
+
+.learning-stage p {
+    min-height: 105px;
+    color: #64748b;
+    font-size: 0.84rem;
+}
+
+.learning-stage-tasks {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 9px;
+    color: #2563eb;
+    background: #edf3ff;
+    border-radius: 5px;
+    font-size: 0.67rem;
+    font-weight: 800;
+}
+
+
+/* FINAL CALL TO ACTION */
+
+.tasks-cta {
+    overflow: hidden;
+    color: #ffffff;
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(6,182,212,0.18),
+            transparent 30%
+        ),
+        linear-gradient(120deg, #101d35, #1e3a65);
+}
+
+.tasks-cta-content {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.tasks-cta .eyebrow {
+    color: #67e8f9;
+}
+
+.tasks-cta h2 {
+    margin: 18px 0;
+    color: #ffffff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+    line-height: 1.25;
+}
+
+.tasks-cta p {
+    max-width: 650px;
+    margin: 0 auto 27px;
+    color: #d4deed;
+    font-size: 0.95rem;
+}
+
+.tasks-cta-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+
+/* TASK FOOTER */
+
+.site-footer .footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+.site-footer .footer-about p {
+    max-width: 340px;
+}
+
+.site-footer .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.site-footer .footer-links a {
+    transition: color 0.2s ease;
+}
+
+.site-footer .footer-links a:hover {
+    color: #06b6d4;
+}
+
+.site-footer .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.site-footer .footer-bottom p {
+    margin: 0;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+
+    .tasks-hero-content {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 30px;
+    }
+
+    .tasks-hero h1 {
+        font-size: 3rem;
+    }
+
+    .internship-timeline {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .learning-stages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .site-footer .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 760px) {
+
+    /* MOBILE NAVIGATION */
+
+    .site-header .navbar {
+        position: relative;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    .site-header .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 1001;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 15px 5%;
+        background: #ffffff;
+        border-top: 1px solid #e5eaf2;
+        box-shadow: 0 12px 22px rgba(16,29,53,0.09);
+    }
+
+    .site-header .nav-links a {
+        display: block;
+        padding: 13px 5px;
+    }
+
+    .site-header .nav-links .nav-cta {
+        margin-top: 8px;
+        padding: 13px 16px;
+        text-align: center;
+    }
+
+    .menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .menu-toggle:checked + .menu-icon span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle:checked + .menu-icon span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle:checked + .menu-icon span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+
+    /* HERO */
+
+    .tasks-hero {
+        padding: 70px 0;
+    }
+
+    .tasks-hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .tasks-hero h1 {
+        font-size: clamp(2.3rem, 7vw, 3.2rem);
+    }
+
+    .tasks-hero-visual {
+        max-width: 550px;
+    }
+
+    .hero-task-summary {
+        gap: 18px;
+    }
+
+
+    /* INTRODUCTION */
+
+    .internship-overview-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+
+    /* PROGRESS */
+
+    .progress-overview {
+        padding: 23px;
+    }
+
+    .progress-milestone-labels {
+        grid-template-columns: repeat(4, 1fr);
+        row-gap: 14px;
+    }
+
+    .internship-timeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* TASK CARDS */
+
+    .tasks-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .task-description {
+        min-height: auto;
+    }
+
+
+    /* LEARNING STAGES */
+
+    .learning-stages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .learning-stage p {
+        min-height: auto;
+    }
+
+
+    /* FOOTER */
+
+    .site-footer .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* SMALL MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+
+    .tasks-hero,
+    .tasks-introduction,
+    .internship-progress,
+    .all-internship-tasks,
+    .learning-progression,
+    .tasks-cta {
+        overflow: hidden;
+    }
+
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .tasks-hero .container,
+    .tasks-introduction .container,
+    .internship-progress .container,
+    .all-internship-tasks .container,
+    .learning-progression .container,
+    .tasks-cta .container {
+        width: 90%;
+    }
+
+
+    /* HERO */
+
+    .tasks-hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .tasks-hero-text > p {
+        font-size: 0.9rem;
+    }
+
+    .tasks-hero-actions {
+        flex-direction: column;
+    }
+
+    .tasks-hero .btn {
+        width: 100%;
+    }
+
+    .hero-task-summary {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .hero-summary-item strong {
+        font-size: 1.45rem;
+    }
+
+    .hero-summary-item span {
+        font-size: 0.67rem;
+    }
+
+    .hero-visual-card {
+        padding: 18px;
+    }
+
+    .visual-roadmap-item {
+        grid-template-columns: 30px 1fr auto;
+        gap: 8px;
+        padding: 12px 5px;
+        font-size: 0.68rem;
+    }
+
+
+    /* SECTION HEADINGS */
+
+    .tasks-introduction .section-heading h2,
+    .internship-progress .section-heading h2,
+    .all-internship-tasks .section-heading h2,
+    .learning-progression .section-heading h2 {
+        font-size: 1.8rem;
+    }
+
+
+    /* PROGRESS */
+
+    .progress-overview {
+        padding: 18px;
+    }
+
+    .progress-overview-top {
+        align-items: flex-start;
+    }
+
+    .progress-milestone-labels {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 12px;
+    }
+
+    .progress-milestone-labels span {
+        text-align: left;
+    }
+
+
+    /* TIMELINE */
+
+    .internship-timeline {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+    }
+
+    .timeline-item {
+        padding: 13px 6px;
+    }
+
+    .timeline-content strong {
+        font-size: 0.68rem;
+    }
+
+
+    /* FILTERS */
+
+    .task-filter-controls {
+        gap: 8px;
+    }
+
+    .task-filter-controls label {
+        padding: 9px 11px;
+        font-size: 0.72rem;
+    }
+
+
+    /* TASK CARDS */
+
+    .task-card {
+        padding: 21px;
+    }
+
+    .task-card h3 {
+        font-size: 1.08rem;
+    }
+
+    .task-card-header {
+        gap: 8px;
+    }
+
+    .task-status {
+        font-size: 0.57rem;
+    }
+
+    .difficulty-label {
+        font-size: 0.59rem;
+    }
+
+
+    /* LEARNING STAGES */
+
+    .learning-stages-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* CTA */
+
+    .tasks-cta-actions {
+        flex-direction: column;
+    }
+
+    .tasks-cta .btn {
+        width: 100%;
+    }
+
+
+    /* FOOTER */
+
+    .site-footer .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 27px;
+    }
+
+    .site-footer .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+/* ACCESSIBILITY AND MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tasks-hero *,
+    .tasks-introduction *,
+    .internship-progress *,
+    .all-internship-tasks *,
+    .learning-progression *,
+    .tasks-cta * {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+/* END OF TECHBRIDGE TASK 3 EXTENDED CSS */
