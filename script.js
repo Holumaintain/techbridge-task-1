@@ -42,66 +42,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==========================================
-    // 2. PROGRAM PAGE FILTERING
-    // ==========================================
-
-    const filterButtons = document.querySelectorAll(".filter-button");
-
-    const programCards = document.querySelectorAll(
-        ".program-detail-card"
-    );
-
-    const emptyMessage = document.getElementById(
-        "filter-empty-message"
-    );
-
-    if (filterButtons.length && programCards.length) {
-
-        filterButtons.forEach(function (button) {
-
-            button.addEventListener("click", function () {
-
-                const selectedFilter = button.dataset.filter;
-
-                let visibleCards = 0;
-
-                filterButtons.forEach(function (item) {
-
-                    const isActive = item === button;
-
-                    item.classList.toggle("active", isActive);
-
-                    item.setAttribute(
-                        "aria-pressed",
-                        String(isActive)
-                    );
-
-                });
-
-                programCards.forEach(function (card) {
-
-                    const shouldShow =
-                        selectedFilter === "all" ||
-                        card.dataset.program === selectedFilter;
-
-                    card.hidden = !shouldShow;
-
-                    if (shouldShow) {
-                        visibleCards++;
-                    }
-
-                });
-
-                if (emptyMessage) {
-                    emptyMessage.hidden = visibleCards !== 0;
-                }
-
-            });
-
-        });
-
-    }
 
 
     // ==========================================
