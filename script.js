@@ -239,25 +239,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // ==========================================
+    // ==========================================
     // 7. PAGE INITIALISATION
     // ==========================================
 
-    if (programCards.length) {
-        console.log(
-            "TechBridge Programs JavaScript loaded successfully."
-        );
-    }
-
-    if (taskCards.length) {
+    if (taskCards.length > 0) {
         console.log(
             "TechBridge Task 3 JavaScript loaded successfully."
         );
-    }
-
-    if (!programCards.length && !taskCards.length) {
+    } else {
         console.log(
             "TechBridge shared JavaScript loaded successfully."
         );
     }
 
 });
+

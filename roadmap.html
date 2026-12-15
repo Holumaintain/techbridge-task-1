@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore the TechBridge 30-Day Practical Internship Roadmap for Data Analytics and Web Development."
+    />
+
+    <title>Internship Roadmap | TechBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+/>
+<link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="roadmap-page">
+    <!-- HEADER -->
+    <header class="header">
+    <nav class="navbar container">
+
+        <a href="index.html#home" class="logo">
+            <img
+                src="images/TechBridge Logo_ Bridging Digital Learning.png"
+                alt="TechBridge - Bridging Digital Learning"
+                class="logo-image"
+            />
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="roadmap-menu-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="roadmap-nav-links"
+        >
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="roadmap-nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+
+            <li>
+                <a href="index.html#apply" class="nav-cta">
+                    Apply Now
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+    <main>
+      <!-- HERO -->
+      <section class="roadmap-hero">
+        <div class="roadmap-container roadmap-hero-content">
+          <span class="roadmap-eyebrow">
+            TECHBRIDGE INTERNSHIP EXPERIENCE
+          </span>
+
+          <h1>
+            Your 30-Day Practical
+            <span>Internship Roadmap</span>
+          </h1>
+
+          <p>
+            Explore your learning journey, follow your selected internship
+            track, and discover the eight practical tasks designed to build your
+            real-world experience.
+          </p>
+
+          <a href="#track-selection" class="roadmap-hero-button">
+            Explore the Roadmap
+          </a>
+
+          <div class="roadmap-hero-stats">
+            <div>
+              <strong>30 Days</strong>
+              <span>Practical Learning</span>
+            </div>
+
+            <div>
+              <strong>8 Tasks</strong>
+              <span>Per Internship Track</span>
+            </div>
+
+            <div>
+              <strong>2 Tracks</strong>
+              <span>Choose Your Path</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRACK SELECTION -->
+      <section class="roadmap-section" id="track-selection">
+        <div class="roadmap-container">
+          <div class="roadmap-section-heading">
+            <span class="roadmap-eyebrow">CHOOSE YOUR LEARNING PATH</span>
+
+            <h2>
+              Select Your Internship
+              <span>Track</span>
+            </h2>
+
+            <p>
+              Select a track to explore its eight practical internship tasks.
+              You can switch between both tracks at any time.
+            </p>
+          </div>
+
+          <fieldset
+            class="roadmap-track-selector"
+            aria-label="Select internship track">
+            <button
+              type="button"
+              class="roadmap-track-button active"
+              data-track="data"
+              aria-pressed="true"
+            >
+              <span class="roadmap-track-icon">01</span>
+
+              <span class="roadmap-track-text">
+                <strong>Data Analytics</strong>
+                <small>Data analysis and insights</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="roadmap-track-button"
+              data-track="web"
+              aria-pressed="false"
+            >
+              <span class="roadmap-track-icon">02</span>
+
+              <span class="roadmap-track-text">
+                <strong>Web Development</strong>
+                <small>Building practical web solutions</small>
+              </span>
+            </button>
+          </fieldset>
+
+          <!-- SELECTED TRACK INFORMATION -->
+          <div class="roadmap-track-overview" aria-live="polite">
+            <div>
+              <span class="roadmap-overview-label">SELECTED TRACK</span>
+
+              <h3 id="selected-track-name">Data Analytics</h3>
+
+              <p id="selected-track-description">
+                Learn to clean, analyze, visualize and interpret data through
+                practical projects.
+              </p>
+            </div>
+
+            <div class="roadmap-track-count">
+              <strong id="selected-task-count">8</strong>
+              <span>Practical Tasks</span>
+            </div>
+          </div>
+
+          <!-- INTERNSHIP PROGRESSION -->
+          <div class="roadmap-progression">
+            <div class="roadmap-progression-heading">
+              <div>
+                <span class="roadmap-eyebrow">YOUR LEARNING JOURNEY</span>
+                <h3>30-Day Internship Progression</h3>
+              </div>
+
+              <span class="roadmap-duration">30-Day Programme</span>
+            </div>
+
+            <div class="roadmap-progression-line" id="roadmap-progression-line">
+              <div class="roadmap-stage">
+                <span>01</span>
+                <strong>Day 1</strong>
+              </div>
+
+              <div class="roadmap-stage">
+                <span>02</span>
+                <strong>Day 4</strong>
+              </div>
+
+              <div class="roadmap-stage">
+                <span>03</span>
+                <strong>Day 8</strong>
+              </div>
+
+              <div class="roadmap-stage">
+                <span>04</span>
+                <strong>Day 11</strong>
+              </div>
+
+              <div class="roadmap-stage">
+                <span>05</span>
+                <strong>Day 15</strong>
+              </div>
+
+              <div class="roadmap-stage">
+                <span>06</span>
+                <strong>Day 19</strong>
+              </div>
+
+              <div class="roadmap-stage">
+                <span>07</span>
+                <strong>Day 22</strong>
+              </div>
+
+              <div class="roadmap-stage">
+                <span>08</span>
+                <strong>Day 26</strong>
+              </div>
+            </div>
+
+            <p class="roadmap-progression-note">
+              Each milestone represents a practical task within the 30-day
+              internship programme.
+            </p>
+          </div>
+
+          <!-- TASK LIST -->
+          <div class="roadmap-tasks-section">
+            <div class="roadmap-tasks-heading">
+              <div>
+                <span class="roadmap-eyebrow">PRACTICAL EXPERIENCE</span>
+
+                <h3 id="roadmap-tasks-title">Data Analytics Tasks</h3>
+
+                <p id="roadmap-tasks-subtitle">
+                  Explore the eight practical tasks in the Data Analytics
+                  internship track.
+                </p>
+              </div>
+
+              <span class="roadmap-task-total">08 TASKS</span>
+            </div>
+
+            <div
+              class="roadmap-task-grid"
+              id="roadmap-task-grid"
+              aria-live="polite"
+              aria-busy="false"
+            >
+              <!-- Tasks are rendered dynamically with JavaScript. -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html#home" class="logo">
+                    <img
+                        src="images/TechBridge Logo_ Bridging Digital Learning.png"
+                        alt="TechBridge - Bridging Digital Learning"
+                        class="logo-image"
+                    />
+                </a>
+
+                <p>Bridging Learning to Real-World Experience.</p>
+
+            </div>
+
+            <div class="footer-column">
+                <h4>Explore</h4>
+
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="programs.html">Our Programs</a>
+                <a href="index.html#internship">Internship</a>
+                <a href="tasks.html">Internship Tasks</a>
+                <a href="roadmap.html">Internship Roadmap</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Get Started</h4>
+
+                <a href="index.html#apply">Apply Now</a>
+                <a href="index.html#contact">Community</a>
+                <a href="mailto:techbridgebaslink@gmail.com">Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Connect</h4>
+
+                <a
+                    href="https://www.linkedin.com/company/techbridge-services/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn
+                </a>
+
+                <a
+                    href="https://www.facebook.com/p/Baselink-Services-100066771475783/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Facebook
+                </a>
+
+                <a href="mailto:techbridgebaslink@gmail.com">Email</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="roadmap-current-year"></span>
+                TechBridge by Baselink Services Limited. All rights reserved.
+            </p>
+
+            <a href="index.html#home">
+                Back to top
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+
+    </div>
+</footer>
+
+    <script src="roadmap.js"></script>
+  </body>
+</html>
+

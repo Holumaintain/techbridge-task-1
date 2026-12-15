@@ -50,7 +50,7 @@
           aria-label="Toggle navigation menu"
         />
 
-        <label for="menu-toggle" class="menu-icon" aria-hidden="true">
+        <label for="menu-toggle" class="menu-icon" aria-label="Toggle navigation menu">
           <span></span>
           <span></span>
           <span></span>
@@ -62,15 +62,10 @@
           <a href="index.html">Home</a>
 
           <a href="index.html#about">About</a>
-
           <a href="programs.html">Programs</a>
-
-          <a href="tasks.html" class="active" aria-current="page">
-            Internship Tasks
-          </a>
-
+          <a href="tasks.html">Tasks</a>
+          <a href="roadmap.html">Roadmap</a>
           <a href="index.html#contact">Contact</a>
-
           <a href="index.html#contact" class="nav-cta"> Apply Now </a>
         </nav>
       </div>
@@ -257,13 +252,12 @@
               <span class="progress-count"> 08 TASKS </span>
             </div>
 
-            <div
+            <progress
               class="progress-track"
-              role="img"
-              aria-label="Eight scheduled milestones across the internship roadmap"
-            >
-              <span class="progress-fill"></span>
-            </div>
+              aria-label="Scheduled internship roadmap"
+              max="8"
+              value="8"
+            ></progress>
 
             <div class="progress-milestone-labels">
               <span>Day 1</span>
@@ -1151,5 +1145,6 @@
     <script src="script.js" defer></script>
 </body>
 </html>
+
 
 
