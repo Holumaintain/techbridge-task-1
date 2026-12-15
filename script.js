@@ -45,6 +45,52 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // ==========================================
+
+// ==========================================
+// TASKS PAGE MOBILE NAVIGATION
+// MATCH ROADMAP PAGE BEHAVIOUR
+// ==========================================
+
+const tasksMenuToggle = document.getElementById("tasks-menu-toggle");
+const tasksNavLinks = document.getElementById("tasks-nav-links");
+
+if (tasksMenuToggle && tasksNavLinks) {
+
+    tasksMenuToggle.addEventListener("click", function () {
+
+        const isOpen = tasksNavLinks.classList.toggle("active");
+
+        tasksMenuToggle.setAttribute(
+            "aria-expanded",
+            String(isOpen)
+        );
+
+        tasksMenuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
+
+    tasksNavLinks.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            tasksNavLinks.classList.remove("active");
+
+            tasksMenuToggle.setAttribute("aria-expanded", "false");
+
+            tasksMenuToggle.setAttribute(
+                "aria-label",
+                "Open navigation menu"
+            );
+
+        });
+
+    });
+
+}
+
     // 3. TASK PAGE FILTERING
     // ==========================================
 
@@ -254,4 +300,3 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
-

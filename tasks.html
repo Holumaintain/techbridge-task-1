@@ -23,53 +23,56 @@
     />
 
     <!-- Main Website Stylesheet -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
     <!-- HEADER AND NAVIGATION -->
 
-    <header class="site-header">
-      <div class="container navbar">
-        <!-- TechBridge Logo -->
+    <header class="header">
+    <nav class="navbar container">
 
-        <a href="index.html" class="logo" aria-label="TechBridge Homepage">
-          <img
-            src="images/TechBridge Logo_ Bridging Digital Learning.png"
-            alt="TechBridge Logo"
-            class="logo-image"
-          />
+        <a href="index.html#home" class="logo">
+            <img
+                src="images/TechBridge Logo_ Bridging Digital Learning.png"
+                alt="TechBridge - Bridging Digital Learning"
+                class="logo-image"
+            />
         </a>
 
-        <!-- CSS-Only Mobile Navigation Toggle -->
+        <button
+            class="menu-toggle"
+            id="tasks-menu-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="tasks-nav-links"
+        >
+            <i class="fa-solid fa-bars"></i>
+        </button>
 
-        <input
-          type="checkbox"
-          id="menu-toggle"
-          class="menu-toggle"
-          aria-label="Toggle navigation menu"
-        />
+        <ul class="nav-links" id="tasks-nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
 
-        <label for="menu-toggle" class="menu-icon" aria-label="Toggle navigation menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </label>
+            <li>
+                <a href="index.html#apply" class="nav-cta">
+                    Apply Now
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </li>
+        </ul>
 
-        <!-- Main Navigation -->
-
-        <nav class="nav-links" aria-label="Main navigation">
-          <a href="index.html">Home</a>
-
-          <a href="index.html#about">About</a>
-          <a href="programs.html">Programs</a>
-          <a href="tasks.html">Tasks</a>
-          <a href="roadmap.html">Roadmap</a>
-          <a href="index.html#contact">Contact</a>
-          <a href="index.html#contact" class="nav-cta"> Apply Now </a>
-        </nav>
-      </div>
-    </header>
+    </nav>
+</header>
 
     <main>
       <!-- HERO SECTION -->
@@ -1145,6 +1148,3 @@
     <script src="script.js" defer></script>
 </body>
 </html>
-
-
-
