@@ -1,0 +1,643 @@
+========== STYLE.CSS FULL AUDIT REPORT ==========
+File: C:\Projects\techbridge-task-1\style.css
+Total lines: 6461
+File size: 128140 bytes
+Total selector occurrences: 1076
+Opening braces: 980
+Closing braces: 980
+
+========== DUPLICATE SELECTORS ==========
+.learning-stages-grid | Occurrences: 4 | Line 3398, Line 3553, Line 3673, Line 3833
+.site-footer .footer-grid | Occurrences: 4 | Line 3499, Line 3557, Line 3683, Line 3849
+.challenges-page .challenge-grid | Occurrences: 4 | Line 5393, Line 6100, Line 6248, Line 6359
+.challenges-page .challenge-footer .footer-main | Occurrences: 4 | Line 6001, Line 6104, Line 6262, Line 6419
+.challenges-page .challenge-footer .footer-brand | Occurrences: 4 | Line 6009, Line 6109, Line 6269, Line 6427
+.tasks-hero | Occurrences: 4 | Line 2423, Line 2514, Line 3618, Line 3694
+.footer-main | Occurrences: 4 | Line 1063, Line 1194, Line 1323, Line 1398
+.tasks-hero h1 | Occurrences: 4 | Line 2583, Line 3545, Line 3629, Line 3715
+.hero h1 | Occurrences: 4 | Line 174, Line 1184, Line 1260, Line 1334
+.challenges-page .challenge-hero-content h1 | Occurrences: 4 | Line 4772, Line 6096, Line 6188, Line 6286
+.intro-grid | Occurrences: 4 | Line 474, Line 1188, Line 1274, Line 1281
+.internship-grid | Occurrences: 4 | Line 765, Line 1188, Line 1274, Line 1299
+.internship-timeline | Occurrences: 4 | Line 2943, Line 3549, Line 3659, Line 3785
+.journey-grid | Occurrences: 4 | Line 2088, Line 2275, Line 2323, Line 2393
+.challenges-page .challenge-hero-visual | Occurrences: 3 | Line 4869, Line 6205, Line 6318
+.nav-links | Occurrences: 3 | Line 89, Line 1177, Line 1212
+.challenges-page .challenge-library-heading h2 | Occurrences: 3 | Line 5060, Line 5171, Line 6337
+.section-padding | Occurrences: 3 | Line 55, Line 1201, Line 3702
+.roadmap-track-overview | Occurrences: 3 | Line 4154, Line 4520, Line 4556
+.roadmap-tasks-heading | Occurrences: 3 | Line 4223, Line 4297, Line 4570
+.roadmap-progression-line | Occurrences: 3 | Line 4250, Line 4475, Line 4576
+.roadmap-nav-links a | Occurrences: 3 | Line 3932, Line 4471, Line 4511
+.learning-progression | Occurrences: 3 | Line 2423, Line 3391, Line 3694
+.roadmap-nav-links | Occurrences: 3 | Line 3926, Line 4468, Line 4492
+.hero-tagline | Occurrences: 3 | Line 182, Line 187, Line 1339
+.hero-task-summary | Occurrences: 3 | Line 2652, Line 3637, Line 3733
+.progress-overview | Occurrences: 3 | Line 2871, Line 3648, Line 3766
+.faq-grid | Occurrences: 3 | Line 2146, Line 2271, Line 2304
+.progress-milestone-labels | Occurrences: 3 | Line 2923, Line 3654, Line 3776
+.challenges-page .challenge-hero-stats | Occurrences: 3 | Line 4842, Line 6200, Line 6304
+.programs-hero-note | Occurrences: 3 | Line 1463, Line 2299, Line 2357
+.internship-progress | Occurrences: 3 | Line 2423, Line 2863, Line 3694
+.programs-hero h1 | Occurrences: 3 | Line 1435, Line 2291, Line 2344
+.hero-visual | Occurrences: 3 | Line 277, Line 1264, Line 1355
+.programs-hero | Occurrences: 3 | Line 1419, Line 2288, Line 2341
+.hero-grid | Occurrences: 3 | Line 138, Line 1180, Line 1255
+.contact-grid | Occurrences: 3 | Line 991, Line 1188, Line 1274
+.programs-intro-grid | Occurrences: 3 | Line 1511, Line 2271, Line 2304
+.all-internship-tasks | Occurrences: 3 | Line 2423, Line 3022, Line 3694
+.challenges-page .challenge-eyebrow | Occurrences: 3 | Line 4753, Line 4763, Line 6282
+.challenges-page .challenge-hero-content > p | Occurrences: 3 | Line 4787, Line 6192, Line 6291
+.challenges-page .challenge-card | Occurrences: 3 | Line 5402, Line 6253, Line 6363
+.challenges-page .challenge-hero | Occurrences: 3 | Line 4691, Line 6172, Line 6279
+.application-cta-content | Occurrences: 3 | Line 2200, Line 2279, Line 2327
+.challenges-page .challenge-hero-actions | Occurrences: 3 | Line 4795, Line 6196, Line 6295
+.tasks-cta | Occurrences: 3 | Line 2423, Line 3453, Line 3694
+.challenges-page .challenge-hero-container | Occurrences: 3 | Line 4740, Line 6093, Line 6178
+.tasks-introduction | Occurrences: 3 | Line 2423, Line 2763, Line 3694
+.tasks-hero-content | Occurrences: 3 | Line 2552, Line 3541, Line 3624
+.challenges-page .challenge-card-top | Occurrences: 3 | Line 5424, Line 6257, Line 6367
+.tasks-hero-visual | Occurrences: 2 | Line 2685, Line 3633
+.programs-detail-grid | Occurrences: 2 | Line 1600, Line 2315
+.tasks-hero-actions | Occurrences: 2 | Line 2606, Line 3725
+.tasks-hero * | Occurrences: 2 | Line 2434, Line 3866
+.programs-hero-actions | Occurrences: 2 | Line 1456, Line 2349
+.programs-hero-content > p | Occurrences: 2 | Line 1449, Line 2295
+.program-number | Occurrences: 2 | Line 607, Line 1637
+.program-grid | Occurrences: 2 | Line 580, Line 1290
+.tasks-hero-text > p | Occurrences: 2 | Line 2598, Line 3721
+.tasks-hero .container | Occurrences: 2 | Line 2443, Line 3706
+.programs-directory-heading | Occurrences: 2 | Line 1545, Line 2310
+.program-detail-description | Occurrences: 2 | Line 1841, Line 2319
+.program-detail-visual | Occurrences: 2 | Line 1658, Line 2380
+.visual-bottom | Occurrences: 2 | Line 290, Line 371
+.nav-links li .nav-cta | Occurrences: 2 | Line 106, Line 1245
+.nav-links li a | Occurrences: 2 | Line 95, Line 1240
+.timeline-item | Occurrences: 2 | Line 2952, Line 3792
+.navbar | Occurrences: 2 | Line 67, Line 1204
+.timeline-content strong | Occurrences: 2 | Line 2996, Line 3796
+.program-filter | Occurrences: 2 | Line 1556, Line 2367
+.program-application-cta | Occurrences: 2 | Line 2190, Line 2405
+.tasks-introduction * | Occurrences: 2 | Line 2434, Line 3866
+.program-card > p | Occurrences: 2 | Line 741, Line 1295
+.program-detail-card | Occurrences: 2 | Line 1607, Line 2376
+.program-detail-content h3 | Occurrences: 2 | Line 1832, Line 2384
+.tasks-introduction .section-heading h2 | Occurrences: 2 | Line 2788, Line 3757
+.tasks-introduction .container | Occurrences: 2 | Line 2443, Line 3706
+.program-card | Occurrences: 2 | Line 587, Line 1381
+.task-filter-controls label | Occurrences: 2 | Line 3052, Line 3806
+.tasks-grid | Occurrences: 2 | Line 3119, Line 3663
+.tasks-hero .btn | Occurrences: 2 | Line 2612, Line 3729
+.menu-toggle | Occurrences: 2 | Line 121, Line 1208
+.tasks-cta .btn | Occurrences: 2 | Line 2612, Line 3845
+.roadmap-track-button | Occurrences: 2 | Line 4098, Line 4552
+.roadmap-track-count | Occurrences: 2 | Line 4189, Line 4561
+.roadmap-track-selector | Occurrences: 2 | Line 4089, Line 4524
+.section-top | Occurrences: 2 | Line 565, Line 1285
+.roadmap-task-card | Occurrences: 2 | Line 4314, Line 4581
+.site-footer .footer-bottom | Occurrences: 2 | Line 3525, Line 3856
+.task-card | Occurrences: 2 | Line 3127, Line 3811
+.task-card h3 | Occurrences: 2 | Line 3213, Line 3817
+.task-card-header | Occurrences: 2 | Line 3151, Line 3821
+.task-description | Occurrences: 2 | Line 3221, Line 3669
+.task-status | Occurrences: 2 | Line 3173, Line 3825
+.task-filter-controls | Occurrences: 2 | Line 3038, Line 3800
+.site-header .navbar | Occurrences: 2 | Line 2479, Line 3566
+.roadmap-section | Occurrences: 2 | Line 4061, Line 4532
+.tasks-cta .container | Occurrences: 2 | Line 2443, Line 3706
+.roadmap-progression-heading | Occurrences: 2 | Line 4223, Line 4570
+.progress-milestone-labels span | Occurrences: 2 | Line 2930, Line 3781
+.tasks-cta-actions | Occurrences: 2 | Line 3492, Line 3839
+.progress-overview-top | Occurrences: 2 | Line 2878, Line 3772
+.roadmap-footer-links | Occurrences: 2 | Line 4440, Line 4585
+.roadmap-hero | Occurrences: 2 | Line 3963, Line 4516
+.roadmap-hero h1 | Occurrences: 2 | Line 3996, Line 4541
+.roadmap-hero-stats | Occurrences: 2 | Line 4036, Line 4544
+.tasks-cta p | Occurrences: 2 | Line 2462, Line 3485
+.roadmap-hero-stats strong | Occurrences: 2 | Line 4050, Line 4548
+.roadmap-menu-toggle | Occurrences: 2 | Line 3945, Line 4488
+.roadmap-nav | Occurrences: 2 | Line 3906, Line 4485
+.tasks-cta * | Occurrences: 2 | Line 2434, Line 3866
+.tasks-cta .eyebrow | Occurrences: 2 | Line 2777, Line 3473
+.roadmap-page * | Occurrences: 2 | Line 3887, Line 4594
+.roadmap-progression | Occurrences: 2 | Line 4213, Line 4566
+.programs-intro-grid h2 | Occurrences: 2 | Line 1518, Line 2362
+.roadmap-task-grid | Occurrences: 2 | Line 4308, Line 4528
+.internship-progress .container | Occurrences: 2 | Line 2443, Line 3706
+.learning-stage p | Occurrences: 2 | Line 3436, Line 3679
+.challenges-page .challenge-header .navbar | Occurrences: 2 | Line 4658, Line 6124
+.challenges-page .challenge-hero-actions .btn | Occurrences: 2 | Line 4803, Line 6300
+.challenges-page .challenge-hero-content | Occurrences: 2 | Line 4749, Line 6183
+.challenges-page .challenge-hero-stats span | Occurrences: 2 | Line 4864, Line 6314
+.challenges-page .challenge-hero-stats strong | Occurrences: 2 | Line 4857, Line 6310
+.challenges-page .challenge-introduction | Occurrences: 2 | Line 5042, Line 6211
+.challenges-page .challenge-library | Occurrences: 2 | Line 5151, Line 6221
+.challenges-page .challenge-library-count | Occurrences: 2 | Line 5182, Line 6232
+.challenges-page .challenge-header .menu-toggle | Occurrences: 2 | Line 4687, Line 6128
+.challenges-page .challenge-library-count span | Occurrences: 2 | Line 5202, Line 6244
+.challenges-page .challenge-library-heading | Occurrences: 2 | Line 5159, Line 6227
+.challenges-page .challenge-modal | Occurrences: 2 | Line 5733, Line 6389
+.challenges-page .challenge-modal-content | Occurrences: 2 | Line 5765, Line 6396
+.challenges-page .challenge-modal-header h2 | Occurrences: 2 | Line 5802, Line 6403
+.challenges-page .challenge-modal-meta | Occurrences: 2 | Line 5832, Line 6407
+.challenges-page .challenge-modal-meta > span | Occurrences: 2 | Line 5840, Line 6411
+.challenges-page .challenge-reset-button | Occurrences: 2 | Line 5375, Line 6355
+.challenges-page .challenge-results-toolbar | Occurrences: 2 | Line 5352, Line 6351
+.challenges-page .challenge-library-count strong | Occurrences: 2 | Line 5195, Line 6240
+.challenges-page .challenge-section-eyebrow | Occurrences: 2 | Line 4753, Line 5055
+.challenges-page .challenge-header | Occurrences: 2 | Line 4651, Line 6118
+.challenges-page .challenge-footer .footer-column a | Occurrences: 2 | Line 6048, Line 6435
+.all-internship-tasks .container | Occurrences: 2 | Line 2443, Line 3706
+.all-internship-tasks .section-heading h2 | Occurrences: 2 | Line 2788, Line 3757
+.all-internship-tasks * | Occurrences: 2 | Line 2434, Line 3866
+.application-cta-buttons | Occurrences: 2 | Line 2230, Line 2332
+.application-cta-content h2 | Occurrences: 2 | Line 2211, Line 2401
+.apply-card p | Occurrences: 2 | Line 937, Line 1309
+.apply-grid | Occurrences: 2 | Line 892, Line 1303
+.apply-heading > p | Occurrences: 2 | Line 461, Line 888
+.challenges-page .challenge-footer .footer-column h4 | Occurrences: 2 | Line 6041, Line 6431
+.browser-dots span | Occurrences: 2 | Line 326, Line 708
+.challenges-page .challenge-cta-actions | Occurrences: 2 | Line 5687, Line 6380
+.challenges-page .challenge-cta-actions .btn | Occurrences: 2 | Line 5695, Line 6385
+.challenges-page .challenge-cta-content h2 | Occurrences: 2 | Line 5666, Line 6376
+.challenges-page .challenge-detail-block ul | Occurrences: 2 | Line 5900, Line 6415
+.challenges-page .challenge-filter-button | Occurrences: 2 | Line 5317, Line 6346
+.challenges-page .challenge-filter-options | Occurrences: 2 | Line 5311, Line 6342
+.challenges-page .challenge-floating-icon | Occurrences: 2 | Line 5015, Line 6326
+.challenges-page .challenge-footer .footer-bottom | Occurrences: 2 | Line 6064, Line 6439
+.challenges-page .challenge-cta | Occurrences: 2 | Line 5630, Line 6372
+.menu-icon | Occurrences: 2 | Line 2491, Line 3571
+.challenges-page .challenge-section-heading h2 | Occurrences: 2 | Line 5060, Line 6337
+.challenges-page .challenge-track-overview | Occurrences: 2 | Line 5083, Line 6217
+.hero | Occurrences: 2 | Line 130, Line 1251
+.hero-bottom | Occurrences: 2 | Line 420, Line 1270
+.hero-buttons | Occurrences: 2 | Line 200, Line 1347
+.hero-description | Occurrences: 2 | Line 193, Line 1343
+.hero-summary-item span | Occurrences: 2 | Line 2674, Line 3742
+.hero-summary-item strong | Occurrences: 2 | Line 2667, Line 3738
+.hero-visual-card | Occurrences: 2 | Line 2692, Line 3746
+.internship-benefits | Occurrences: 2 | Line 805, Line 1385
+.footer-bottom a | Occurrences: 2 | Line 1117, Line 1123
+.internship-overview-grid | Occurrences: 2 | Line 2814, Line 3641
+.internship-progress .section-heading h2 | Occurrences: 2 | Line 2788, Line 3757
+.internship-progress * | Occurrences: 2 | Line 2434, Line 3866
+.intro-main | Occurrences: 2 | Line 482, Line 1373
+.intro-main h3 | Occurrences: 2 | Line 496, Line 1377
+.journey-step | Occurrences: 2 | Line 2094, Line 2397
+.learning-progression .container | Occurrences: 2 | Line 2443, Line 3706
+.learning-progression .section-heading h2 | Occurrences: 2 | Line 2788, Line 3757
+.learning-progression * | Occurrences: 2 | Line 2434, Line 3866
+.visual-card | Occurrences: 2 | Line 282, Line 1359
+.challenges-page .challenge-track-card | Occurrences: 2 | Line 5089, Line 6332
+.footer-bottom | Occurrences: 2 | Line 1108, Line 1407
+.filter-button | Occurrences: 2 | Line 1563, Line 2371
+.challenges-page .challenge-visual-card | Occurrences: 2 | Line 4880, Line 6322
+.challenges-page * | Occurrences: 2 | Line 4621, Line 6449
+.challenges-page *::after | Occurrences: 2 | Line 4621, Line 6449
+.challenges-page *::before | Occurrences: 2 | Line 4621, Line 6449
+.challenges-page button | Occurrences: 2 | Line 4635, Line 4640
+.code-window | Occurrences: 2 | Line 308, Line 1363
+.comparison-heading h2 | Occurrences: 2 | Line 1518, Line 2362
+.comparison-table td | Occurrences: 2 | Line 2022, Line 2388
+.floating-card | Occurrences: 2 | Line 389, Line 1368
+.comparison-table th | Occurrences: 2 | Line 2022, Line 2388
+.contact-item strong | Occurrences: 2 | Line 1046, Line 1394
+.container | Occurrences: 2 | Line 50, Line 1331
+.cta-buttons | Occurrences: 2 | Line 975, Line 1319
+.cta-content | Occurrences: 2 | Line 950, Line 1313
+.development-visual-caption | Occurrences: 2 | Line 1737, Line 1828
+.difficulty-label | Occurrences: 2 | Line 3239, Line 3829
+.faq-item summary | Occurrences: 2 | Line 1918, Line 2171
+.faq-item summary i | Occurrences: 2 | Line 1936, Line 2175
+.contact-item | Occurrences: 2 | Line 1004, Line 1389
+.visual-roadmap-item | Occurrences: 2 | Line 2710, Line 3750
+
+========== GLOBAL SELECTORS ==========
+Line 1: :root
+Line 18: *
+Line 24: html
+Line 29: body
+
+========== DUPLICATE CSS VARIABLES ==========
+No repeated CSS variable declarations found.
+
+========== MEDIA QUERIES ==========
+@media (max-width: 950px)
+@media (max-width: 760px)
+@media (max-width: 480px)
+@media (max-width: 950px)
+@media (max-width: 760px)
+@media (max-width: 480px)
+@media (prefers-reduced-motion: reduce)
+@media (max-width: 950px)
+@media (max-width: 760px)
+@media (max-width: 480px)
+@media (prefers-reduced-motion: reduce)
+@media (max-width: 950px)
+@media (max-width: 760px)
+@media (max-width: 480px)
+@media (prefers-reduced-motion: reduce)
+@media (max-width: 1024px)
+@media (max-width: 760px)
+@media (max-width: 480px)
+@media (prefers-reduced-motion: reduce)
+
+========== KEYFRAMES ==========
+@keyframes float
+@keyframes blink
+@keyframes grow
+@keyframes programCardEnter
+
+========== CHALLENGE-RELATED CSS ==========
+Line 4607: /* CHALLENGE HUB GLOBAL SETTINGS */
+Line 4609: .challenges-page {
+Line 4610: --challenge-primary: #2563eb;
+Line 4611: --challenge-primary-dark: #1d4ed8;
+Line 4612: --challenge-secondary: #06b6d4;
+Line 4613: --challenge-navy: #101d35;
+Line 4614: --challenge-navy-light: #182b49;
+Line 4615: --challenge-background: #f5f8fc;
+Line 4616: --challenge-white: #ffffff;
+Line 4617: --challenge-text: #26364d;
+Line 4618: --challenge-muted: #718096;
+Line 4619: --challenge-border: #e5eaf2;
+Line 4620: --challenge-success: #16a34a;
+Line 4621: --challenge-radius: 18px;
+Line 4623: color: var(--challenge-text);
+Line 4626: .challenges-page *,
+Line 4627: .challenges-page *::before,
+Line 4628: .challenges-page *::after {
+Line 4632: .challenges-page [hidden] {
+Line 4636: .challenges-page a {
+Line 4640: .challenges-page button,
+Line 4641: .challenges-page input {
+Line 4645: .challenges-page button {
+Line 4649: .challenges-page button:focus-visible,
+Line 4650: .challenges-page a:focus-visible,
+Line 4651: .challenges-page input:focus-visible {
+Line 4656: /* CHALLENGE HEADER AND NAVIGATION */
+Line 4658: .challenges-page .challenge-header {
+Line 4663: .challenges-page .challenge-header .navbar {
+Line 4669: .challenges-page .challenge-header .logo {
+Line 4675: .challenges-page .challenge-header .logo-image {
+Line 4683: .challenges-page .challenge-header .nav-links a.active-link {
+Line 4684: color: var(--challenge-primary);
+Line 4688: .challenges-page .challenge-header .nav-links a.active-link::after {
+Line 4692: .challenges-page .challenge-header .menu-toggle {
+Line 4696: /* CHALLENGE HERO SECTION */
+Line 4698: .challenges-page .challenge-hero {
+Line 4715: var(--challenge-navy),
+Line 4716: var(--challenge-navy-light)
+Line 4718: color: var(--challenge-white);
+Line 4721: .challenges-page .challenge-hero::before {
+Line 4733: .challenges-page .challenge-hero::after {
+Line 4745: .challenges-page .challenge-hero-container {
+Line 4754: .challenges-page .challenge-hero-content {
+Line 4758: .challenges-page .challenge-eyebrow,
+Line 4759: .challenges-page .challenge-section-eyebrow {
+Line 4768: .challenges-page .challenge-eyebrow {
+Line 4777: .challenges-page .challenge-hero-content h1 {
+Line 4779: color: var(--challenge-white);
+Line 4787: .challenges-page .challenge-hero-content h1 span {
+Line 4792: .challenges-page .challenge-hero-content > p {
+Line 4800: .challenges-page .challenge-hero-actions {
+Line 4808: .challenges-page .challenge-hero-actions .btn {
+Line 4823: .challenges-page .challenge-hero-actions .btn:hover {
+Line 4827: .challenges-page .challenge-hero-actions .btn-primary {
+Line 4829: background: var(--challenge-primary);
+Line 4832: .challenges-page .challenge-hero-actions .btn-primary:hover {
+Line 4833: background: var(--challenge-primary-dark);
+Line 4836: .challenges-page .challenge-hero-actions .btn-outline {
+Line 4842: .challenges-page .challenge-hero-actions .btn-outline:hover {
+Line 4847: .challenges-page .challenge-hero-stats {
+Line 4856: .challenges-page .challenge-hero-stats > div {
+Line 4862: .challenges-page .challenge-hero-stats strong {
+Line 4869: .challenges-page .challenge-hero-stats span {
+Line 4876: .challenges-page .challenge-hero-visual {
+Line 4885: .challenges-page .challenge-visual-card {
+Line 4895: color: var(--challenge-text);
+Line 4898: .challenges-page .challenge-visual-top {
+Line 4904: border-bottom: 1px solid var(--challenge-border);
+Line 4907: .challenges-page .challenge-window-dots {
+Line 4912: .challenges-page .challenge-window-dots span {
+Line 4919: .challenges-page .challenge-window-dots span:nth-child(2) {
+Line 4923: .challenges-page .challenge-window-dots span:nth-child(3) {
+Line 4927: .challenges-page .challenge-visual-top > span {
+Line 4928: color: var(--challenge-muted);
+Line 4934: .challenges-page .challenge-visual-icon {
+Line 4941: color: var(--challenge-primary);
+Line 4947: .challenges-page .challenge-visual-card h3 {
+Line 4949: color: var(--challenge-navy);
+Line 4955: .challenges-page .challenge-visual-card > p {
+Line 4957: color: var(--challenge-muted);
+Line 4962: .challenges-page .challenge-visual-progress {
+Line 4969: .challenges-page
+Line 4970: .challenge-visual-progress
+Line 4971: > div:not(.challenge-progress-line) {
+Line 4975: color: var(--challenge-text);
+Line 4980: .challenges-page .challenge-visual-progress i {
+Line 4981: color: var(--challenge-primary);
+Line 4984: .challenges-page .challenge-progress-line {
+Line 4992: .challenges-page .challenge-progress-line span {
+Line 4998: .challenges-page .analytics-progress {
+Line 5003: .challenges-page .development-progress {
+Line 5008: .challenges-page .challenge-visual-footer {
+Line 5014: border-top: 1px solid var(--challenge-border);
+Line 5015: color: var(--challenge-success);
+Line 5020: .challenges-page .challenge-floating-icon {
+Line 5029: background: var(--challenge-primary);
+Line 5036: .challenges-page .challenge-floating-one {
+Line 5041: .challenges-page .challenge-floating-two {
+Line 5049: .challenges-page .challenge-introduction {
+Line 5051: background: var(--challenge-white);
+Line 5054: .challenges-page .challenge-section-heading {
+Line 5060: .challenges-page .challenge-section-eyebrow {
+Line 5062: color: var(--challenge-primary);
+Line 5065: .challenges-page .challenge-section-heading h2,
+Line 5066: .challenges-page .challenge-library-heading h2 {
+Line 5068: color: var(--challenge-navy);
+Line 5075: .challenges-page .challenge-section-heading h2 span,
+Line 5076: .challenges-page .challenge-library-heading h2 span {
+Line 5077: color: var(--challenge-primary);
+Line 5080: .challenges-page .challenge-section-heading > p {
+Line 5083: color: var(--challenge-muted);
+Line 5088: .challenges-page .challenge-track-overview {
+Line 5094: .challenges-page .challenge-track-card {
+Line 5099: background: var(--challenge-white);
+Line 5100: border: 1px solid var(--challenge-border);
+Line 5101: border-radius: var(--challenge-radius);
+Line 5108: .challenges-page .challenge-track-card:hover {
+Line 5113: .challenges-page .challenge-track-icon {
+Line 5120: color: var(--challenge-primary);
+Line 5126: .challenges-page .development-track .challenge-track-icon {
+Line 5131: .challenges-page .challenge-track-card > div:last-child {
+Line 5135: .challenges-page .challenge-track-card > div:last-child > span {
+Line 5136: color: var(--challenge-primary);
+Line 5142: .challenges-page .challenge-track-card h3 {
+Line 5144: color: var(--challenge-navy);
+Line 5149: .challenges-page .challenge-track-card p {
+Line 5151: color: var(--challenge-muted);
+Line 5156: /* CHALLENGE LIBRARY SECTION */
+Line 5158: .challenges-page .challenge-library {
+Line 5160: background: var(--challenge-background);
+Line 5164: .challenges-page .challenge-library-heading {
+Line 5172: .challenges-page .challenge-library-heading > div:first-child {
+Line 5176: .challenges-page .challenge-library-heading h2 {
+Line 5180: .challenges-page .challenge-library-heading p {
+Line 5182: color: var(--challenge-muted);
+Line 5187: .challenges-page .challenge-library-count {
+Line 5195: background: var(--challenge-white);
+Line 5196: border: 1px solid var(--challenge-border);
+Line 5200: .challenges-page .challenge-library-count strong {
+Line 5201: color: var(--challenge-primary);
+Line 5207: .challenges-page .challenge-library-count span {
+Line 5209: color: var(--challenge-muted);
+Line 5216: .challenges-page .challenge-search-wrapper {
+Line 5224: background: var(--challenge-white);
+Line 5225: border: 1px solid var(--challenge-border);
+Line 5233: .challenges-page .challenge-search-wrapper:focus-within {
+Line 5234: border-color: var(--challenge-primary);
+Line 5238: .challenges-page .challenge-search-wrapper > i {
+Line 5240: color: var(--challenge-muted);
+Line 5244: .challenges-page .challenge-search-wrapper input {
+Line 5250: color: var(--challenge-text);
+Line 5257: .challenges-page .challenge-search-wrapper input:focus {
+Line 5261: .challenges-page .challenge-search-wrapper input::placeholder {
+Line 5265: .challenges-page .challenge-search-wrapper button {
+Line 5273: color: var(--challenge-muted);
+Line 5285: .challenges-page .challenge-search-wrapper button.visible {
+Line 5291: .challenges-page .challenge-search-wrapper button:hover {
+Line 5298: .challenges-page .challenge-filter-section {
+Line 5302: .challenges-page .challenge-filter-heading {
+Line 5307: color: var(--challenge-navy);
+Line 5312: .challenges-page .challenge-filter-heading i {
+Line 5313: color: var(--challenge-primary);
+Line 5316: .challenges-page .challenge-filter-options {
+Line 5322: .challenges-page .challenge-filter-button {
+Line 5330: background: var(--challenge-white);
+Line 5331: border: 1px solid var(--challenge-border);
+Line 5342: .challenges-page .challenge-filter-button:hover {
+Line 5343: color: var(--challenge-primary);
+Line 5344: border-color: var(--challenge-primary);
+Line 5347: .challenges-page .challenge-filter-button.active {
+Line 5349: background: var(--challenge-primary);
+Line 5350: border-color: var(--challenge-primary);
+Line 5353: .challenges-page .challenge-filter-button.active:hover {
+Line 5354: background: var(--challenge-primary-dark);
+Line 5359: .challenges-page .challenge-results-toolbar {
+Line 5366: border-top: 1px solid var(--challenge-border);
+Line 5369: .challenges-page .challenge-results-toolbar p {
+Line 5371: color: var(--challenge-muted);
+Line 5375: .challenges-page .challenge-results-toolbar p strong {
+Line 5376: color: var(--challenge-navy);
+Line 5380: .challenges-page .challenge-reset-button {
+Line 5385: color: var(--challenge-primary);
+Line 5394: .challenges-page .challenge-reset-button:hover {
+Line 5398: /* CHALLENGE CARDS GRID */
+Line 5400: .challenges-page .challenge-grid {
+Line 5407: .challenges-page .challenge-card {
+Line 5413: background: var(--challenge-white);
+Line 5414: border: 1px solid var(--challenge-border);
+Line 5415: border-radius: var(--challenge-radius);
+Line 5423: .challenges-page .challenge-card:hover {
+Line 5429: .challenges-page .challenge-card-top {
+Line 5438: .challenges-page .challenge-track-label,
+Line 5439: .challenges-page .challenge-difficulty {
+Line 5449: .challenges-page .analytics-label {
+Line 5454: .challenges-page .development-label {
+Line 5459: .challenges-page .beginner-label {
+Line 5464: .challenges-page .intermediate-label {
+Line 5469: .challenges-page .advanced-label {
+Line 5474: .challenges-page .challenge-card-icon {
+Line 5485: .challenges-page .analytics-card-icon {
+Line 5486: color: var(--challenge-primary);
+Line 5490: .challenges-page .development-card-icon {
+Line 5495: .challenges-page .challenge-card h3 {
+Line 5497: color: var(--challenge-navy);
+Line 5504: .challenges-page .challenge-card-description {
+Line 5506: color: var(--challenge-muted);
+Line 5511: .challenges-page .challenge-card-outcome {
+Line 5516: border-left: 3px solid var(--challenge-primary);
+Line 5520: .challenges-page .challenge-card-outcome > span {
+Line 5523: color: var(--challenge-primary);
+Line 5529: .challenges-page .challenge-card-outcome p {
+Line 5536: .challenges-page .challenge-card-footer {
+Line 5543: border-top: 1px solid var(--challenge-border);
+Line 5546: .challenges-page .challenge-card-footer > span {
+Line 5550: color: var(--challenge-muted);
+Line 5555: .challenges-page .challenge-card-footer > span i {
+Line 5556: color: var(--challenge-primary);
+Line 5559: .challenges-page .challenge-view-button {
+Line 5564: color: var(--challenge-primary);
+Line 5575: .challenges-page .challenge-view-button:hover {
+Line 5582: .challenges-page .challenge-empty-state {
+Line 5586: background: var(--challenge-white);
+Line 5587: border: 1px solid var(--challenge-border);
+Line 5588: border-radius: var(--challenge-radius);
+Line 5592: .challenges-page .challenge-empty-icon {
+Line 5599: color: var(--challenge-primary);
+Line 5605: .challenges-page .challenge-empty-state h3 {
+Line 5607: color: var(--challenge-navy);
+Line 5612: .challenges-page .challenge-empty-state p {
+Line 5614: color: var(--challenge-muted);
+Line 5619: .challenges-page .challenge-empty-state .btn-primary {
+Line 5625: background: var(--challenge-primary);
+Line 5631: .challenges-page .challenge-empty-state .btn-primary:hover {
+Line 5632: background: var(--challenge-primary-dark);
+Line 5637: .challenges-page .challenge-cta {
+Line 5649: var(--challenge-navy),
+Line 5650: var(--challenge-navy-light)
+Line 5654: .challenges-page .challenge-cta-content {
+Line 5660: .challenges-page .challenge-cta-eyebrow {
+Line 5671: .challenges-page .challenge-cta-content h2 {
+Line 5680: .challenges-page .challenge-cta-content h2 span {
+Line 5684: .challenges-page .challenge-cta-content > p {
+Line 5692: .challenges-page .challenge-cta-actions {
+Line 5700: .challenges-page .challenge-cta-actions .btn {
+Line 5715: .challenges-page .challenge-cta-actions .btn:hover {
+Line 5719: .challenges-page .challenge-cta-actions .btn-light {
+Line 5720: color: var(--challenge-navy);
+Line 5724: .challenges-page .challenge-cta-actions .btn-light:hover {
+Line 5728: .challenges-page .challenge-cta-outline {
+Line 5734: .challenges-page .challenge-cta-outline:hover {
+Line 5738: /* CHALLENGE DETAILS MODAL */
+Line 5740: .challenges-page .challenge-modal {
+Line 5757: .challenges-page .challenge-modal.active {
+Line 5763: .challenges-page .challenge-modal-overlay {
+Line 5770: .challenges-page .challenge-modal-content {
+Line 5785: .challenges-page .challenge-modal.active .challenge-modal-content {
+Line 5789: .challenges-page .challenge-modal-header {
+Line 5795: border-bottom: 1px solid var(--challenge-border);
+Line 5798: .challenges-page .challenge-modal-eyebrow {
+Line 5801: color: var(--challenge-primary);
+Line 5807: .challenges-page .challenge-modal-header h2 {
+Line 5809: color: var(--challenge-navy);
+Line 5815: .challenges-page .challenge-modal-close {
+Line 5832: .challenges-page .challenge-modal-close:hover {
+Line 5837: .challenges-page .challenge-modal-meta {
+Line 5842: border-bottom: 1px solid var(--challenge-border);
+Line 5845: .challenges-page .challenge-modal-meta > span {
+Line 5857: .challenges-page .challenge-modal-meta > span:first-child {
+Line 5862: .challenges-page .challenge-modal-meta .challenge-modal-beginner {
+Line 5867: .challenges-page .challenge-modal-meta .challenge-modal-intermediate {
+Line 5872: .challenges-page .challenge-modal-meta .challenge-modal-advanced {
+Line 5877: .challenges-page .challenge-modal-body {
+Line 5884: .challenges-page .challenge-detail-block h3 {
+Line 5889: color: var(--challenge-navy);
+Line 5894: .challenges-page .challenge-detail-block h3 i {
+Line 5895: color: var(--challenge-primary);
+Line 5898: .challenges-page .challenge-detail-block p {
+Line 5900: color: var(--challenge-muted);
+Line 5905: .challenges-page .challenge-detail-block ul {
+Line 5914: .challenges-page .challenge-detail-block ul li {
+Line 5922: .challenges-page .challenge-detail-block ul li::before {
+Line 5927: color: var(--challenge-success);
+Line 5933: .challenges-page .challenge-modal-tags {
+Line 5939: .challenges-page .challenge-tool-tag {
+Line 5951: .challenges-page .challenge-detail-result {
+Line 5954: border-left: 3px solid var(--challenge-success);
+Line 5958: .challenges-page .challenge-detail-result h3 {
+Line 5962: .challenges-page .challenge-detail-result h3 i {
+Line 5963: color: var(--challenge-success);
+Line 5966: .challenges-page .challenge-detail-result p {
+Line 5970: .challenges-page .challenge-modal-footer {
+Line 5974: border-top: 1px solid var(--challenge-border);
+Line 5977: .challenges-page .challenge-modal-footer .btn {
+Line 5985: background: var(--challenge-primary);
+Line 5991: .challenges-page .challenge-modal-footer .btn:hover {
+Line 5992: background: var(--challenge-primary-dark);
+Line 5995: .challenges-page.challenge-modal-open {
+Line 5999: /* CHALLENGE FOOTER */
+Line 6001: .challenges-page .challenge-footer {
+Line 6002: background: var(--challenge-navy);
+Line 6006: .challenges-page .challenge-footer .footer-main {
+Line 6014: .challenges-page .challenge-footer .footer-brand {
+Line 6018: .challenges-page .challenge-footer .footer-logo {
+Line 6024: .challenges-page .challenge-footer .footer-logo .logo-image {
+Line 6032: .challenges-page .challenge-footer .footer-brand p {
+Line 6039: .challenges-page .challenge-footer .footer-column {
+Line 6046: .challenges-page .challenge-footer .footer-column h4 {
+Line 6053: .challenges-page .challenge-footer .footer-column a {
+Line 6064: .challenges-page .challenge-footer .footer-column a:hover {
+Line 6069: .challenges-page .challenge-footer .footer-bottom {
+Line 6079: .challenges-page .challenge-footer .footer-bottom p {
+Line 6085: .challenges-page .challenge-footer .footer-bottom a {
+Line 6097: .challenges-page .challenge-hero-container {
+Line 6101: .challenges-page .challenge-hero-content h1 {
+Line 6105: .challenges-page .challenge-grid {
+Line 6109: .challenges-page .challenge-footer .footer-main {
+Line 6114: .challenges-page .challenge-footer .footer-brand {
+Line 6124: .challenges-page .challenge-header {
+Line 6129: .challenges-page .challenge-header .navbar {
+Line 6133: .challenges-page .challenge-header .menu-toggle {
+Line 6139: .challenges-page .challenge-header .nav-links.active,
+Line 6140: .challenges-page .challenge-header .nav-links.open {
+Line 6153: border: 1px solid var(--challenge-border);
+Line 6159: .challenges-page .challenge-header .nav-links.active li,
+Line 6160: .challenges-page .challenge-header .nav-links.open li {
+Line 6164: .challenges-page .challenge-header .nav-links.active a,
+Line 6165: .challenges-page .challenge-header .nav-links.open a {
+Line 6171: .challenges-page .challenge-header .nav-links.active .nav-cta,
+Line 6172: .challenges-page .challenge-header .nav-links.open .nav-cta {
+Line 6179: .challenges-page .challenge-hero {
+Line 6183: .challenges-page .challenge-hero-container {
+Line 6188: .challenges-page .challenge-hero-content {
+Line 6193: .challenges-page .challenge-hero-content h1 {
+Line 6197: .challenges-page .challenge-hero-content > p {
+Line 6201: .challenges-page .challenge-hero-actions {
+Line 6205: .challenges-page .challenge-hero-stats {
+Line 6210: .challenges-page .challenge-hero-visual {
+Line 6218: .challenges-page .challenge-introduction {
+Line 6222: .challenges-page .challenge-track-overview {
+Line 6228: .challenges-page .challenge-library {
+Line 6232: .challenges-page .challenge-library-heading {
+Line 6237: .challenges-page .challenge-library-count {
+Line 6245: .challenges-page .challenge-library-count strong {
+Line 6249: .challenges-page .challenge-library-count span {
+Line 6253: .challenges-page .challenge-grid {
+Line 6258: .challenges-page .challenge-card {
+Line 6262: .challenges-page .challenge-card-top {
+Line 6269: .challenges-page .challenge-footer .footer-main {
+Line 6274: .challenges-page .challenge-footer .footer-brand {
+Line 6283: .challenges-page .challenge-hero {
+Line 6287: .challenges-page .challenge-eyebrow {
+Line 6291: .challenges-page .challenge-hero-content h1 {
+Line 6296: .challenges-page .challenge-hero-content > p {
+Line 6300: .challenges-page .challenge-hero-actions {
+Line 6305: .challenges-page .challenge-hero-actions .btn {
+Line 6309: .challenges-page .challenge-hero-stats {
+Line 6315: .challenges-page .challenge-hero-stats strong {
+Line 6319: .challenges-page .challenge-hero-stats span {
+Line 6323: .challenges-page .challenge-hero-visual {
+Line 6327: .challenges-page .challenge-visual-card {
+Line 6331: .challenges-page .challenge-floating-icon {
+Line 6337: .challenges-page .challenge-track-card {
+Line 6342: .challenges-page .challenge-section-heading h2,
+Line 6343: .challenges-page .challenge-library-heading h2 {
+Line 6347: .challenges-page .challenge-filter-options {
+Line 6351: .challenges-page .challenge-filter-button {
+Line 6356: .challenges-page .challenge-results-toolbar {
+Line 6360: .challenges-page .challenge-reset-button {
+Line 6364: .challenges-page .challenge-grid {
+Line 6368: .challenges-page .challenge-card {
+Line 6372: .challenges-page .challenge-card-top {
+Line 6377: .challenges-page .challenge-cta {
+Line 6381: .challenges-page .challenge-cta-content h2 {
+Line 6385: .challenges-page .challenge-cta-actions {
+Line 6390: .challenges-page .challenge-cta-actions .btn {
+Line 6396: .challenges-page .challenge-modal {
+Line 6401: .challenges-page .challenge-modal-content {
+Line 6408: .challenges-page .challenge-modal-header h2 {
+Line 6412: .challenges-page .challenge-modal-meta {
+Line 6416: .challenges-page .challenge-modal-meta > span {
+Line 6420: .challenges-page .challenge-detail-block ul {
+Line 6426: .challenges-page .challenge-footer .footer-main {
+Line 6432: .challenges-page .challenge-footer .footer-brand {
+Line 6436: .challenges-page .challenge-footer .footer-column h4 {
+Line 6440: .challenges-page .challenge-footer .footer-column a {
+Line 6444: .challenges-page .challenge-footer .footer-bottom {
+Line 6453: .challenges-page *,
+Line 6454: .challenges-page *::before,
+Line 6455: .challenges-page *::after {
+
+========== END OF AUDIT ==========

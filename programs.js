@@ -3,39 +3,30 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // MOBILE NAVIGATION
+    // MOBILE NAVIGATION - MATCH ROADMAP PAGE
     const menuToggle = document.getElementById("menu-toggle");
     const navLinks = document.getElementById("nav-links");
 
     if (menuToggle && navLinks) {
+
         menuToggle.addEventListener("click", function () {
             const isOpen = navLinks.classList.toggle("active");
 
             menuToggle.setAttribute("aria-expanded", String(isOpen));
-
-            const menuIcon = menuToggle.querySelector("i");
-
-            if (menuIcon) {
-                menuIcon.classList.toggle("fa-bars", !isOpen);
-                menuIcon.classList.toggle("fa-xmark", isOpen);
-            }
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
         });
 
         navLinks.querySelectorAll("a").forEach(function (link) {
             link.addEventListener("click", function () {
                 navLinks.classList.remove("active");
                 menuToggle.setAttribute("aria-expanded", "false");
-
-                const menuIcon = menuToggle.querySelector("i");
-
-                if (menuIcon) {
-                    menuIcon.classList.remove("fa-xmark");
-                    menuIcon.classList.add("fa-bars");
-                }
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
             });
         });
     }
-
     // PROGRAM FILTERS
     const filterButtons = document.querySelectorAll(".filter-button");
     const programCards = document.querySelectorAll(".program-detail-card");
@@ -90,3 +81,4 @@ document.addEventListener("DOMContentLoaded", function () {
     console.log("TechBridge programs JavaScript loaded successfully.");
 
 });
+
