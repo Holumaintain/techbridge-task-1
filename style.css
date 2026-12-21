@@ -9,10 +9,8 @@
     --text: #26364d;
     --muted: #718096;
     --border: #e5eaf2;
-
     --font-main: "DM Sans", sans-serif;
     --font-heading: "Space Grotesk", sans-serif;
-
     --container: 1160px;
     --radius: 18px;
 }
@@ -460,9 +458,9 @@ ul {
     color: var(--blue);
 }
 
-.section-heading > p,
-.apply-heading > p,
-.contact-content > p {
+.section-heading>p,
+.apply-heading>p,
+.contact-content>p {
     font-size: 15px;
     color: var(--muted);
     max-width: 590px;
@@ -740,7 +738,7 @@ ul {
     margin-bottom: 12px;
 }
 
-.program-card > p {
+.program-card>p {
     color: var(--muted);
     font-size: 13px;
     line-height: 1.9;
@@ -788,7 +786,7 @@ ul {
     display: block;
 }
 
-.internship-content > p {
+.internship-content>p {
     font-size: 14px;
     color: #bac7d9;
     line-height: 1.9;
@@ -845,7 +843,7 @@ ul {
     gap: 15px;
 }
 
-.benefit-item > i {
+.benefit-item>i {
     width: 25px;
     height: 25px;
     min-width: 25px;
@@ -887,7 +885,7 @@ ul {
     margin: 0 auto;
 }
 
-.apply-heading > p {
+.apply-heading>p {
     margin: 0 auto;
 }
 
@@ -1031,7 +1029,7 @@ ul {
     font-size: 17px;
 }
 
-.contact-item > span:nth-child(2) {
+.contact-item>span:nth-child(2) {
     display: flex;
     flex-direction: column;
     flex: 1;
@@ -1051,7 +1049,7 @@ ul {
     overflow-wrap: anywhere;
 }
 
-.contact-item > i {
+.contact-item>i {
     font-size: 12px;
     color: var(--blue);
 }
@@ -1077,7 +1075,7 @@ ul {
     color: #010914;
 }
 
-.footer-brand > p {
+.footer-brand>p {
     font-size: 12px;
     color: #01060f;
     max-width: 230px;
@@ -1137,7 +1135,6 @@ ul {
     100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-10px);
     }
@@ -1154,7 +1151,6 @@ ul {
         transform: scaleY(0);
         transform-origin: bottom;
     }
-
     to {
         transform: scaleY(1);
         transform-origin: bottom;
@@ -1164,9 +1160,7 @@ ul {
 .reveal {
     opacity: 0;
     transform: translateY(25px);
-    transition:
-        opacity 0.7s ease,
-        transform 0.7s ease;
+    transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
 .reveal.visible {
@@ -1178,21 +1172,17 @@ ul {
     .nav-links {
         gap: 17px;
     }
-
     .hero-grid {
         gap: 30px;
     }
-
     .hero h1 {
         font-size: 51px;
     }
-
     .intro-grid,
     .internship-grid,
     .contact-grid {
         gap: 40px;
     }
-
     .footer-main {
         gap: 25px;
     }
@@ -1202,15 +1192,12 @@ ul {
     .section-padding {
         padding: 75px 0;
     }
-
     .navbar {
         min-height: 72px;
     }
-
     .menu-toggle {
         display: block;
     }
-
     .nav-links {
         position: absolute;
         top: 72px;
@@ -1228,100 +1215,80 @@ ul {
         transform: translateY(-10px);
         transition: 0.3s;
     }
-
     .nav-links.active {
         visibility: visible;
         opacity: 1;
         transform: translateY(0);
     }
-
     .nav-links li {
         border-bottom: 1px solid var(--border);
     }
-
     .nav-links li a {
         display: flex;
         padding: 14px 5px;
     }
-
     .nav-links li .nav-cta {
         justify-content: center;
         margin-top: 10px;
         padding: 13px;
     }
-
     .hero {
         padding: 80px 0 35px;
     }
-
     .hero-grid {
         grid-template-columns: 1fr;
         gap: 60px;
     }
-
     .hero h1 {
         font-size: clamp(42px, 9vw, 58px);
     }
-
     .hero-visual {
         max-width: 540px;
         margin: 0 auto;
         width: 100%;
     }
-
     .hero-bottom {
         margin-top: 50px;
     }
-
     .intro-grid,
     .internship-grid,
     .contact-grid {
         grid-template-columns: 1fr;
         gap: 35px;
     }
-
     .intro-grid {
         margin-top: 40px;
     }
-
     .section-top {
         flex-direction: column;
         align-items: flex-start;
     }
-
     .program-grid {
         grid-template-columns: 1fr;
         margin-top: 35px;
     }
-
-    .program-card > p {
+    .program-card>p {
         min-height: auto;
     }
-
     .internship-grid {
         gap: 40px;
     }
-
     .apply-grid {
         grid-template-columns: 1fr;
         gap: 18px;
         margin-top: 40px;
     }
-
     .apply-card p {
         min-height: auto;
     }
-
     .cta-content {
         flex-direction: column;
         align-items: flex-start;
         gap: 30px;
     }
-
     .cta-buttons {
         width: 100%;
     }
-
     .footer-main {
         grid-template-columns: repeat(2, 1fr);
         gap: 40px 25px;
@@ -1332,91 +1299,75 @@ ul {
     .container {
         width: 90%;
     }
-
     .hero h1 {
         font-size: 42px;
         letter-spacing: -2px;
     }
-
     .hero-tagline {
         font-size: 15px;
     }
-
     .hero-description {
         font-size: 13px;
     }
-
     .hero-buttons {
         flex-direction: column;
     }
-
     .hero-buttons .btn {
         width: 100%;
     }
-
     .hero-visual {
         padding: 10px;
     }
-
     .visual-card {
         padding: 18px;
     }
-
     .code-window {
         padding: 15px;
         font-size: 11px;
     }
-
     .floating-card {
         padding: 9px 11px;
         font-size: 9px;
     }
-
     .intro-main {
         padding: 25px;
     }
-
     .intro-main h3 {
         font-size: 25px;
     }
-
     .program-card {
         padding: 22px;
     }
-
     .internship-benefits {
         padding: 20px;
     }
-
     .contact-item {
         padding: 13px;
         gap: 10px;
     }
-
     .contact-item strong {
         font-size: 10px;
     }
-
     .footer-main {
         grid-template-columns: 1fr 1fr;
         gap: 35px 15px;
     }
-
     .footer-brand {
         grid-column: 1 / -1;
     }
-
     .footer-bottom {
         flex-direction: column;
         align-items: flex-start;
     }
 }
 
+
 /* TECHBRIDGE PROGRAMS PAGE */
 
 .programs-page .active-link {
     color: var(--blue) !important;
 }
+
 
 /* Programs hero */
 
@@ -1448,7 +1399,7 @@ ul {
     color: #62c9f0;
 }
 
-.programs-hero-content > p {
+.programs-hero-content>p {
     max-width: 610px;
     color: #bac7d9;
     font-size: 16px;
@@ -1504,6 +1455,7 @@ ul {
     background: rgba(6, 182, 212, 0.12);
 }
 
+
 /* Introduction */
 
 .programs-introduction {
@@ -1537,6 +1489,7 @@ ul {
     line-height: 1.9;
     margin-bottom: 15px;
 }
+
 
 /* Programs directory */
 
@@ -1613,9 +1566,7 @@ ul {
     border-radius: var(--radius);
     padding: 28px;
     box-shadow: 0 10px 35px rgba(16, 29, 53, 0.035);
-    transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
     animation: programCardEnter 0.55s ease both;
 }
 
@@ -1656,6 +1607,7 @@ ul {
 .program-category i {
     font-size: 13px;
 }
+
 
 /* Analytics illustration */
 
@@ -1770,6 +1722,7 @@ ul {
     left: -75px;
 }
 
+
 /* Web development illustration */
 
 .development-detail-visual {
@@ -1830,6 +1783,7 @@ ul {
 .development-visual-caption {
     margin-top: 14px;
 }
+
 
 /* Program content */
 
@@ -1907,6 +1861,7 @@ ul {
     margin-top: 5px;
     font-size: 11px;
 }
+
 
 /* Expandable program details */
 
@@ -1997,6 +1952,7 @@ ul {
     text-align: center;
 }
 
+
 /* Program comparison */
 
 .program-comparison {
@@ -2057,6 +2013,7 @@ ul {
     border-bottom: 0;
 }
 
+
 /* Learning journey */
 
 .learning-journey {
@@ -2081,7 +2038,7 @@ ul {
     color: #62c9f0;
 }
 
-.journey-heading > p {
+.journey-heading>p {
     color: #bac7d9;
     font-size: 14px;
     line-height: 1.9;
@@ -2139,6 +2096,7 @@ ul {
     line-height: 1.9;
 }
 
+
 /* FAQ */
 
 .programs-faq {
@@ -2189,6 +2147,7 @@ ul {
     line-height: 1.9;
 }
 
+
 /* Application call to action */
 
 .program-application-cta {
@@ -2206,7 +2165,7 @@ ul {
     gap: 50px;
 }
 
-.application-cta-content > div:first-child {
+.application-cta-content>div:first-child {
     max-width: 650px;
 }
 
@@ -2245,6 +2204,7 @@ ul {
     justify-content: center;
 }
 
+
 /* Accessibility and animation */
 
 .programs-page a:focus-visible,
@@ -2259,12 +2219,12 @@ ul {
         opacity: 0;
         transform: translateY(12px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
+
 
 /* Tablet */
 
@@ -2273,15 +2233,14 @@ ul {
     .faq-grid {
         gap: 40px;
     }
-
     .journey-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
     .application-cta-content {
         gap: 30px;
     }
 }
+
 
 /* Mobile */
 
@@ -2289,52 +2248,43 @@ ul {
     .programs-hero {
         padding: 85px 0 70px;
     }
-
     .programs-hero h1 {
         font-size: clamp(42px, 9vw, 58px);
     }
-
-    .programs-hero-content > p {
+    .programs-hero-content>p {
         font-size: 14px;
     }
-
     .programs-hero-note {
         gap: 15px 20px;
         margin-top: 35px;
     }
-
     .programs-intro-grid,
     .faq-grid {
         grid-template-columns: 1fr;
         gap: 25px;
     }
-
     .programs-directory-heading {
         flex-direction: column;
         align-items: flex-start;
     }
-
     .programs-detail-grid {
         grid-template-columns: 1fr;
     }
-
     .program-detail-description {
         min-height: auto;
     }
-
     .journey-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
     .application-cta-content {
         flex-direction: column;
         align-items: flex-start;
     }
-
     .application-cta-buttons {
         width: 100%;
     }
 }
+
 
 /* Small mobile screens */
 
@@ -2342,72 +2292,58 @@ ul {
     .programs-hero {
         padding: 70px 0 60px;
     }
-
     .programs-hero h1 {
         font-size: 42px;
         letter-spacing: -2px;
     }
-
     .programs-hero-actions {
         flex-direction: column;
     }
-
     .programs-hero-actions .btn {
         width: 100%;
     }
-
     .programs-hero-note {
         flex-direction: column;
         gap: 12px;
     }
-
     .programs-intro-grid h2,
     .comparison-heading h2 {
         font-size: 34px;
     }
-
     .program-filter {
         gap: 8px;
     }
-
     .filter-button {
         padding: 9px 12px;
         font-size: 10px;
     }
-
     .program-detail-card {
         padding: 20px;
     }
-
     .program-detail-visual {
         min-height: 190px;
     }
-
     .program-detail-content h3 {
         font-size: 25px;
     }
-
     .comparison-table th,
     .comparison-table td {
         padding: 14px;
     }
-
     .journey-grid {
         grid-template-columns: 1fr;
     }
-
     .journey-step {
         padding: 23px;
     }
-
     .application-cta-content h2 {
         font-size: 36px;
     }
-
     .program-application-cta {
         padding: 70px 0;
     }
 }
+
 
 /* Respect reduced-motion preferences */
 
@@ -2421,6 +2357,7 @@ ul {
         transition-duration: 0.01ms !important;
     }
 }
+
 
 /* TASK GENERAL SETTINGS */
 
@@ -2470,6 +2407,7 @@ ul {
     line-height: 1.8;
 }
 
+
 /* TASK NAVIGATION */
 
 .site-header {
@@ -2513,20 +2451,14 @@ ul {
     transition: 0.25s ease;
 }
 
+
 /* TASK HERO SECTION */
 
 .tasks-hero {
     overflow: hidden;
     padding: 90px 0;
     color: #ffffff;
-
-    background:
-        radial-gradient(
-            circle at 85% 15%,
-            rgba(6, 182, 212, 0.2),
-            transparent 30%
-        ),
-        linear-gradient(125deg, #101d35, #172f56);
+    background: radial-gradient( circle at 85% 15%, rgba(6, 182, 212, 0.2), transparent 30%), linear-gradient(125deg, #101d35, #172f56);
 }
 
 .tasks-hero::before {
@@ -2597,7 +2529,7 @@ ul {
     color: #67e8f9;
 }
 
-.tasks-hero-text > p {
+.tasks-hero-text>p {
     max-width: 640px;
     margin-bottom: 28px;
     color: #d4deed;
@@ -2651,6 +2583,7 @@ ul {
     background: rgba(255, 255, 255, 0.1);
 }
 
+
 /* HERO SUMMARY */
 
 .hero-task-summary {
@@ -2683,6 +2616,7 @@ ul {
     height: 38px;
     background: rgba(255, 255, 255, 0.2);
 }
+
 
 /* HERO ROADMAP PREVIEW */
 
@@ -2762,6 +2696,7 @@ ul {
     font-size: 1rem;
 }
 
+
 /* INTRODUCTION SECTION TASK */
 
 .tasks-introduction {
@@ -2813,6 +2748,7 @@ ul {
     font-size: 0.95rem;
 }
 
+
 /* INTRODUCTION CARDS */
 
 .internship-overview-grid {
@@ -2826,9 +2762,7 @@ ul {
     background: #ffffff;
     border: 1px solid #e5eaf2;
     border-radius: 10px;
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .overview-card:hover {
@@ -2861,6 +2795,7 @@ ul {
     color: #64748b;
     font-size: 0.88rem;
 }
+
 
 /* INTERNSHIP PROGRESS INDICATOR */
 
@@ -2942,6 +2877,7 @@ ul {
     font-size: 0.82rem;
 }
 
+
 /* INTERACTIVE INTERNSHIP TIMELINE  */
 
 .internship-timeline {
@@ -3021,6 +2957,7 @@ ul {
     font-weight: 800;
 }
 
+
 /* ALL TASKS SECTION */
 
 .all-internship-tasks {
@@ -3071,18 +3008,20 @@ ul {
     border-color: #2563eb;
 }
 
-.task-filter-input:checked + label {
+.task-filter-input:checked+label {
     color: #ffffff;
     background: #2563eb;
     border-color: #2563eb;
 }
 
-.task-filter-input:focus-visible + label {
+.task-filter-input:focus-visible+label {
     outline: 3px solid rgba(37, 99, 235, 0.3);
     outline-offset: 3px;
 }
 
+
 /* CSS-ONLY TASK FILTERING */
+
 
 /*
    Uses :has() to respond to the selected radio button.
@@ -3094,9 +3033,7 @@ ul {
 }
 
 #all-tasks:has(#filter-beginner:checked) .tasks-grid .difficulty-beginner-card,
-#all-tasks:has(#filter-beginner:checked)
-    .tasks-grid
-    .difficulty-transition-card {
+#all-tasks:has(#filter-beginner:checked) .tasks-grid .difficulty-transition-card {
     display: block;
 }
 
@@ -3104,12 +3041,8 @@ ul {
     display: none;
 }
 
-#all-tasks:has(#filter-intermediate:checked)
-    .tasks-grid
-    .difficulty-transition-card,
-#all-tasks:has(#filter-intermediate:checked)
-    .tasks-grid
-    .difficulty-intermediate-card {
+#all-tasks:has(#filter-intermediate:checked) .tasks-grid .difficulty-transition-card,
+#all-tasks:has(#filter-intermediate:checked) .tasks-grid .difficulty-intermediate-card {
     display: block;
 }
 
@@ -3120,6 +3053,7 @@ ul {
 #all-tasks:has(#filter-advanced:checked) .tasks-grid .difficulty-advanced-card {
     display: block;
 }
+
 
 /* TASK CARD GRID */
 
@@ -3136,10 +3070,7 @@ ul {
     border: 1px solid #e5eaf2;
     border-radius: 11px;
     box-shadow: 0 3px 12px rgba(16, 29, 53, 0.025);
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease,
-        border-color 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .task-card:hover {
@@ -3198,6 +3129,7 @@ ul {
     background: #f3e8ff;
 }
 
+
 /* TASK CARD CONTENT */
 
 .task-card-content {
@@ -3241,6 +3173,7 @@ ul {
     border-bottom: 1px solid #e5eaf2;
 }
 
+
 /* DIFFICULTY LABELS */
 
 .difficulty-label {
@@ -3278,6 +3211,7 @@ ul {
     font-size: 0.73rem;
     font-weight: 600;
 }
+
 
 /* EXPANDABLE TASK DETAILS */
 
@@ -3359,6 +3293,7 @@ ul {
     margin-bottom: 7px;
 }
 
+
 /* VIEW TASK BUTTONS */
 
 .task-view-button {
@@ -3392,6 +3327,7 @@ ul {
 .task-view-button:hover span {
     transform: translateX(4px);
 }
+
 
 /* LEARNING PROGRESSION */
 
@@ -3455,18 +3391,13 @@ ul {
     font-weight: 800;
 }
 
+
 /* FINAL CALL TO ACTION */
 
 .tasks-cta {
     overflow: hidden;
     color: #ffffff;
-    background:
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(6, 182, 212, 0.18),
-            transparent 30%
-        ),
-        linear-gradient(120deg, #101d35, #1e3a65);
+    background: radial-gradient( circle at 85% 20%, rgba(6, 182, 212, 0.18), transparent 30%), linear-gradient(120deg, #101d35, #1e3a65);
 }
 
 .tasks-cta-content {
@@ -3500,6 +3431,7 @@ ul {
     flex-wrap: wrap;
     gap: 13px;
 }
+
 
 /* TASK FOOTER */
 
@@ -3539,6 +3471,7 @@ ul {
     margin: 0;
 }
 
+
 /* TABLET RESPONSIVE DESIGN */
 
 @media (max-width: 950px) {
@@ -3546,37 +3479,31 @@ ul {
         grid-template-columns: 1fr 0.85fr;
         gap: 30px;
     }
-
     .tasks-hero h1 {
         font-size: 3rem;
     }
-
     .internship-timeline {
         grid-template-columns: repeat(4, 1fr);
     }
-
     .learning-stages-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
     .site-footer .footer-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
+
 /* MOBILE RESPONSIVE DESIGN */
 
 @media (max-width: 760px) {
     /* MOBILE NAVIGATION */
-
     .site-header .navbar {
         position: relative;
     }
-
     .menu-icon {
         display: flex;
     }
-
     .site-header .nav-links {
         display: none;
         position: absolute;
@@ -3592,105 +3519,80 @@ ul {
         border-top: 1px solid #e5eaf2;
         box-shadow: 0 12px 22px rgba(16, 29, 53, 0.09);
     }
-
     .site-header .nav-links a {
         display: block;
         padding: 13px 5px;
     }
-
     .site-header .nav-links .nav-cta {
         margin-top: 8px;
         padding: 13px 16px;
         text-align: center;
     }
-
-    .menu-toggle:checked ~ .nav-links {
+    .menu-toggle:checked~.nav-links {
         display: flex;
     }
-
-    .menu-toggle:checked + .menu-icon span:nth-child(1) {
+    .menu-toggle:checked+.menu-icon span:nth-child(1) {
         transform: translateY(7px) rotate(45deg);
     }
-
-    .menu-toggle:checked + .menu-icon span:nth-child(2) {
+    .menu-toggle:checked+.menu-icon span:nth-child(2) {
         opacity: 0;
     }
-
-    .menu-toggle:checked + .menu-icon span:nth-child(3) {
+    .menu-toggle:checked+.menu-icon span:nth-child(3) {
         transform: translateY(-7px) rotate(-45deg);
     }
-
     /* HERO */
-
     .tasks-hero {
         padding: 70px 0;
     }
-
     .tasks-hero-content {
         grid-template-columns: 1fr;
         gap: 40px;
     }
-
     .tasks-hero h1 {
         font-size: clamp(2.3rem, 7vw, 3.2rem);
     }
-
     .tasks-hero-visual {
         max-width: 550px;
     }
-
     .hero-task-summary {
         gap: 18px;
     }
-
     /* INTRODUCTION */
-
     .internship-overview-grid {
         grid-template-columns: 1fr;
         gap: 15px;
     }
-
     /* PROGRESS */
-
     .progress-overview {
         padding: 23px;
     }
-
     .progress-milestone-labels {
         grid-template-columns: repeat(4, 1fr);
         row-gap: 14px;
     }
-
     .internship-timeline {
         grid-template-columns: repeat(2, 1fr);
     }
-
     /* TASK CARDS */
-
     .tasks-grid {
         grid-template-columns: 1fr;
     }
-
     .task-description {
         min-height: auto;
     }
-
     /* LEARNING STAGES */
-
     .learning-stages-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
     .learning-stage p {
         min-height: auto;
     }
-
     /* FOOTER */
-
     .site-footer .footer-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
 
 /* SMALL MOBILE RESPONSIVE DESIGN */
 
@@ -3703,11 +3605,9 @@ ul {
     .tasks-cta {
         overflow: hidden;
     }
-
     .section-padding {
         padding: 55px 0;
     }
-
     .tasks-hero .container,
     .tasks-introduction .container,
     .internship-progress .container,
@@ -3716,153 +3616,116 @@ ul {
     .tasks-cta .container {
         width: 90%;
     }
-
     /* HERO */
-
     .tasks-hero h1 {
         font-size: 2.35rem;
     }
-
-    .tasks-hero-text > p {
+    .tasks-hero-text>p {
         font-size: 0.9rem;
     }
-
     .tasks-hero-actions {
         flex-direction: column;
     }
-
     .tasks-hero .btn {
         width: 100%;
     }
-
     .hero-task-summary {
         justify-content: space-between;
         gap: 10px;
     }
-
     .hero-summary-item strong {
         font-size: 1.45rem;
     }
-
     .hero-summary-item span {
         font-size: 0.67rem;
     }
-
     .hero-visual-card {
         padding: 18px;
     }
-
     .visual-roadmap-item {
         grid-template-columns: 30px 1fr auto;
         gap: 8px;
         padding: 12px 5px;
         font-size: 0.68rem;
     }
-
     /* SECTION HEADINGS */
-
     .tasks-introduction .section-heading h2,
     .internship-progress .section-heading h2,
     .all-internship-tasks .section-heading h2,
     .learning-progression .section-heading h2 {
         font-size: 1.8rem;
     }
-
     /* PROGRESS */
-
     .progress-overview {
         padding: 18px;
     }
-
     .progress-overview-top {
         align-items: flex-start;
     }
-
     .progress-milestone-labels {
         grid-template-columns: repeat(2, 1fr);
         row-gap: 12px;
     }
-
     .progress-milestone-labels span {
         text-align: left;
     }
-
     /* TIMELINE */
-
     .internship-timeline {
         grid-template-columns: repeat(2, 1fr);
         gap: 9px;
     }
-
     .timeline-item {
         padding: 13px 6px;
     }
-
     .timeline-content strong {
         font-size: 0.68rem;
     }
-
     /* FILTERS */
-
     .task-filter-controls {
         gap: 8px;
     }
-
     .task-filter-controls label {
         padding: 9px 11px;
         font-size: 0.72rem;
     }
-
     /* TASK CARDS */
-
     .task-card {
         padding: 21px;
     }
-
     .task-card h3 {
         font-size: 1.08rem;
     }
-
     .task-card-header {
         gap: 8px;
     }
-
     .task-status {
         font-size: 0.57rem;
     }
-
     .difficulty-label {
         font-size: 0.59rem;
     }
-
     /* LEARNING STAGES */
-
     .learning-stages-grid {
         grid-template-columns: 1fr;
     }
-
     /* CTA */
-
     .tasks-cta-actions {
         flex-direction: column;
     }
-
     .tasks-cta .btn {
         width: 100%;
     }
-
     /* FOOTER */
-
     .site-footer .footer-grid {
         grid-template-columns: 1fr;
         gap: 27px;
     }
-
     .site-footer .footer-bottom {
         align-items: flex-start;
         flex-direction: column;
     }
 }
+
 
 /* ACCESSIBILITY AND MOTION */
 
@@ -3878,7 +3741,10 @@ ul {
         transition-duration: 0.01ms !important;
     }
 }
+
+
 /* END OF TECHBRIDGE TASK 3 EXTENDED CSS */
+
 
 /* INTERACTIVE INTERNSHIP ROADMAP */
 
@@ -3897,6 +3763,7 @@ ul {
     width: min(1120px, 90%);
     margin: 0 auto;
 }
+
 
 /* HEADER */
 
@@ -3965,6 +3832,7 @@ ul {
     background: #101d35;
 }
 
+
 /* HERO */
 
 .roadmap-hero {
@@ -3972,13 +3840,7 @@ ul {
     overflow: hidden;
     padding: 95px 0 85px;
     color: #ffffff;
-    background:
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(6, 182, 212, 0.18),
-            transparent 28%
-        ),
-        linear-gradient(120deg, #101d35, #172d50);
+    background: radial-gradient( circle at 85% 20%, rgba(6, 182, 212, 0.18), transparent 28%), linear-gradient(120deg, #101d35, #172d50);
 }
 
 .roadmap-hero-content {
@@ -4011,7 +3873,7 @@ ul {
     color: #67e8f9;
 }
 
-.roadmap-hero-content > p {
+.roadmap-hero-content>p {
     max-width: 700px;
     margin: 0 auto;
     color: #cbd5e1;
@@ -4028,9 +3890,7 @@ ul {
     border-radius: 7px;
     font-weight: 700;
     text-decoration: none;
-    transition:
-        background 0.2s ease,
-        transform 0.2s ease;
+    transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .roadmap-hero-button:hover {
@@ -4063,6 +3923,7 @@ ul {
     font-size: 0.78rem;
 }
 
+
 /* MAIN SECTION */
 
 .roadmap-section {
@@ -4091,6 +3952,7 @@ ul {
     line-height: 1.8;
 }
 
+
 /* TRACK SELECTOR */
 
 .roadmap-track-selector {
@@ -4110,10 +3972,7 @@ ul {
     background: #ffffff;
     text-align: left;
     cursor: pointer;
-    transition:
-        border-color 0.2s ease,
-        background 0.2s ease,
-        transform 0.2s ease;
+    transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
 }
 
 .roadmap-track-button:hover {
@@ -4155,6 +4014,7 @@ ul {
     color: #64748b;
     font-size: 0.78rem;
 }
+
 
 /* SELECTED TRACK OVERVIEW */
 
@@ -4214,6 +4074,7 @@ ul {
     color: #cbd5e1;
     font-size: 0.65rem;
 }
+
 
 /* PROGRESSION */
 
@@ -4293,6 +4154,7 @@ ul {
     line-height: 1.7;
 }
 
+
 /* TASK CARDS */
 
 .roadmap-tasks-section {
@@ -4325,9 +4187,7 @@ ul {
     border: 1px solid #e5eaf2;
     border-radius: 11px;
     box-shadow: 0 3px 12px rgba(16, 29, 53, 0.025);
-    transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .roadmap-task-card:hover {
@@ -4423,6 +4283,7 @@ ul {
     font-weight: 800;
 }
 
+
 /* FOOTER */
 
 .roadmap-footer {
@@ -4436,7 +4297,7 @@ ul {
     color: #ffffff;
 }
 
-.roadmap-footer-content > p {
+.roadmap-footer-content>p {
     margin: 10px 0 20px;
     color: #94a3b8;
     font-size: 0.85rem;
@@ -4461,10 +4322,11 @@ ul {
     color: #67e8f9;
 }
 
-.roadmap-footer-content > small {
+.roadmap-footer-content>small {
     color: #94a3b8;
     font-size: 0.72rem;
 }
+
 
 /* RESPONSIVE TABLET */
 
@@ -4472,16 +4334,15 @@ ul {
     .roadmap-nav-links {
         gap: 13px;
     }
-
     .roadmap-nav-links a {
         font-size: 0.75rem;
     }
-
     .roadmap-progression-line {
         grid-template-columns: repeat(4, 1fr);
         row-gap: 25px;
     }
 }
+
 
 /* RESPONSIVE MOBILE */
 
@@ -4489,11 +4350,9 @@ ul {
     .roadmap-nav {
         min-height: 70px;
     }
-
     .roadmap-menu-toggle {
         display: block;
     }
-
     .roadmap-nav-links {
         position: absolute;
         top: 70px;
@@ -4508,36 +4367,30 @@ ul {
         border-top: 1px solid #e5eaf2;
         box-shadow: 0 12px 20px rgba(16, 29, 53, 0.08);
     }
-
     .roadmap-nav-links.active {
         display: flex;
     }
-
     .roadmap-nav-links a {
         padding: 13px 0;
         font-size: 0.85rem;
     }
-
     .roadmap-hero {
         padding: 75px 0;
     }
-
     .roadmap-track-overview {
         align-items: flex-start;
     }
-
     .roadmap-track-selector {
         grid-template-columns: 1fr;
     }
-
     .roadmap-task-grid {
         grid-template-columns: 1fr;
     }
-
     .roadmap-section {
         padding: 65px 0;
     }
 }
+
 
 /* SMALL MOBILE */
 
@@ -4545,52 +4398,43 @@ ul {
     .roadmap-hero h1 {
         font-size: 2.25rem;
     }
-
     .roadmap-hero-stats {
         gap: 25px;
     }
-
     .roadmap-hero-stats strong {
         font-size: 1.05rem;
     }
-
     .roadmap-track-button {
         padding: 17px;
     }
-
     .roadmap-track-overview {
         flex-direction: column;
         padding: 23px;
     }
-
     .roadmap-track-count {
         width: 78px;
         height: 78px;
     }
-
     .roadmap-progression {
         padding: 20px;
     }
-
     .roadmap-progression-heading,
     .roadmap-tasks-heading {
         align-items: flex-start;
         flex-direction: column;
     }
-
     .roadmap-progression-line {
         grid-template-columns: repeat(2, 1fr);
         row-gap: 22px;
     }
-
     .roadmap-task-card {
         padding: 20px;
     }
-
     .roadmap-footer-links {
         gap: 13px;
     }
 }
+
 
 /* ACCESSIBILITY */
 
@@ -4603,6 +4447,7 @@ ul {
         transition-duration: 0.01ms !important;
     }
 }
+
 
 /* CHALLENGE HUB GLOBAL SETTINGS */
 
@@ -4619,7 +4464,6 @@ ul {
     --challenge-border: #e5eaf2;
     --challenge-success: #16a34a;
     --challenge-radius: 18px;
-
     color: var(--challenge-text);
 }
 
@@ -4645,6 +4489,16 @@ ul {
 .challenges-page button {
     cursor: pointer;
 }
+/* Keep the Challenge hamburger identical to the Homepage */
+.challenges-page .challenge-header .menu-toggle {
+    font-size: 23px;
+    line-height: 1;
+}
+
+.challenges-page .challenge-header .menu-toggle i {
+    font-size: inherit;
+    line-height: 1;
+}
 
 .challenges-page button:focus-visible,
 .challenges-page a:focus-visible,
@@ -4653,8 +4507,8 @@ ul {
     outline-offset: 3px;
 }
 
-/* CHALLENGE HEADER AND NAVIGATION */
 
+/* CHALLENGE HEADER AND NAVIGATION */
 
 .challenges-page .challenge-header .navbar {
     display: flex;
@@ -4662,13 +4516,10 @@ ul {
     justify-content: space-between;
 }
 
-
-
-
-
 .challenges-page .challenge-header .menu-toggle {
     cursor: pointer;
 }
+
 
 /* CHALLENGE HERO SECTION */
 
@@ -4676,22 +4527,7 @@ ul {
     position: relative;
     overflow: hidden;
     padding: 105px 0 100px;
-    background:
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(6, 182, 212, 0.15),
-            transparent 30%
-        ),
-        radial-gradient(
-            circle at 10% 90%,
-            rgba(37, 99, 235, 0.18),
-            transparent 35%
-        ),
-        linear-gradient(
-            135deg,
-            var(--challenge-navy),
-            var(--challenge-navy-light)
-        );
+    background: radial-gradient( circle at 85% 20%, rgba(6, 182, 212, 0.15), transparent 30%), radial-gradient( circle at 10% 90%, rgba(37, 99, 235, 0.18), transparent 35%), linear-gradient( 135deg, var(--challenge-navy), var(--challenge-navy-light));
     color: var(--challenge-white);
 }
 
@@ -4766,7 +4602,7 @@ ul {
     color: #67e8f9;
 }
 
-.challenges-page .challenge-hero-content > p {
+.challenges-page .challenge-hero-content>p {
     max-width: 610px;
     margin: 0;
     color: rgba(255, 255, 255, 0.76);
@@ -4791,10 +4627,7 @@ ul {
     padding: 13px 23px;
     border-radius: 9px;
     font-weight: 700;
-    transition:
-        transform 0.25s ease,
-        background 0.25s ease,
-        border-color 0.25s ease;
+    transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
 }
 
 .challenges-page .challenge-hero-actions .btn:hover {
@@ -4830,7 +4663,7 @@ ul {
     border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 
-.challenges-page .challenge-hero-stats > div {
+.challenges-page .challenge-hero-stats>div {
     display: flex;
     flex-direction: column;
     gap: 5px;
@@ -4847,6 +4680,7 @@ ul {
     color: rgba(255, 255, 255, 0.65);
     font-size: 0.82rem;
 }
+
 
 /* HERO VISUAL CARD */
 
@@ -4901,7 +4735,7 @@ ul {
     background: #22c55e;
 }
 
-.challenges-page .challenge-visual-top > span {
+.challenges-page .challenge-visual-top>span {
     color: var(--challenge-muted);
     font-size: 0.68rem;
     font-weight: 800;
@@ -4929,7 +4763,7 @@ ul {
     font-size: 1.45rem;
 }
 
-.challenges-page .challenge-visual-card > p {
+.challenges-page .challenge-visual-card>p {
     margin: 0;
     color: var(--challenge-muted);
     text-align: center;
@@ -4943,9 +4777,7 @@ ul {
     margin-top: 29px;
 }
 
-.challenges-page
-    .challenge-visual-progress
-    > div:not(.challenge-progress-line) {
+.challenges-page .challenge-visual-progress>div:not(.challenge-progress-line) {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -5021,6 +4853,7 @@ ul {
     background: #0891b2;
 }
 
+
 /* INTRODUCTION SECTION */
 
 .challenges-page .challenge-introduction {
@@ -5054,7 +4887,7 @@ ul {
     color: var(--challenge-primary);
 }
 
-.challenges-page .challenge-section-heading > p {
+.challenges-page .challenge-section-heading>p {
     max-width: 700px;
     margin: 0 auto;
     color: var(--challenge-muted);
@@ -5077,9 +4910,7 @@ ul {
     border: 1px solid var(--challenge-border);
     border-radius: var(--challenge-radius);
     box-shadow: 0 8px 30px rgba(16, 29, 53, 0.045);
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .challenges-page .challenge-track-card:hover {
@@ -5105,11 +4936,11 @@ ul {
     background: #ecfeff;
 }
 
-.challenges-page .challenge-track-card > div:last-child {
+.challenges-page .challenge-track-card>div:last-child {
     min-width: 0;
 }
 
-.challenges-page .challenge-track-card > div:last-child > span {
+.challenges-page .challenge-track-card>div:last-child>span {
     color: var(--challenge-primary);
     font-size: 0.7rem;
     font-weight: 800;
@@ -5130,6 +4961,7 @@ ul {
     line-height: 1.8;
 }
 
+
 /* CHALLENGE LIBRARY SECTION */
 
 .challenges-page .challenge-library {
@@ -5146,7 +4978,7 @@ ul {
     margin-bottom: 35px;
 }
 
-.challenges-page .challenge-library-heading > div:first-child {
+.challenges-page .challenge-library-heading>div:first-child {
     max-width: 650px;
 }
 
@@ -5188,6 +5020,7 @@ ul {
     text-align: center;
 }
 
+
 /* SEARCH BOX */
 
 .challenges-page .challenge-search-wrapper {
@@ -5202,9 +5035,7 @@ ul {
     border: 1px solid var(--challenge-border);
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(16, 29, 53, 0.025);
-    transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .challenges-page .challenge-search-wrapper:focus-within {
@@ -5212,7 +5043,7 @@ ul {
     box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.08);
 }
 
-.challenges-page .challenge-search-wrapper > i {
+.challenges-page .challenge-search-wrapper>i {
     margin-right: 13px;
     color: var(--challenge-muted);
     font-size: 1rem;
@@ -5254,9 +5085,7 @@ ul {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    transition:
-        opacity 0.2s ease,
-        background 0.2s ease;
+    transition: opacity 0.2s ease, background 0.2s ease;
 }
 
 .challenges-page .challenge-search-wrapper button.visible {
@@ -5269,6 +5098,7 @@ ul {
     color: #dc2626;
     background: #fef2f2;
 }
+
 
 /* FILTER SECTIONS */
 
@@ -5309,11 +5139,7 @@ ul {
     border-radius: 8px;
     font-size: 0.82rem;
     font-weight: 600;
-    transition:
-        color 0.2s ease,
-        background 0.2s ease,
-        border-color 0.2s ease,
-        transform 0.2s ease;
+    transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .challenges-page .challenge-filter-button:hover {
@@ -5330,6 +5156,7 @@ ul {
 .challenges-page .challenge-filter-button.active:hover {
     background: var(--challenge-primary-dark);
 }
+
 
 /* RESULTS TOOLBAR */
 
@@ -5372,6 +5199,7 @@ ul {
     background: #eaf1ff;
 }
 
+
 /* CHALLENGE CARDS GRID */
 
 .challenges-page .challenge-grid {
@@ -5391,10 +5219,7 @@ ul {
     border: 1px solid var(--challenge-border);
     border-radius: var(--challenge-radius);
     box-shadow: 0 7px 24px rgba(16, 29, 53, 0.045);
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease,
-        border-color 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .challenges-page .challenge-card:hover {
@@ -5494,7 +5319,7 @@ ul {
     border-radius: 0 8px 8px 0;
 }
 
-.challenges-page .challenge-card-outcome > span {
+.challenges-page .challenge-card-outcome>span {
     display: block;
     margin-bottom: 7px;
     color: var(--challenge-primary);
@@ -5520,7 +5345,7 @@ ul {
     border-top: 1px solid var(--challenge-border);
 }
 
-.challenges-page .challenge-card-footer > span {
+.challenges-page .challenge-card-footer>span {
     display: inline-flex;
     align-items: center;
     gap: 7px;
@@ -5529,7 +5354,7 @@ ul {
     font-weight: 600;
 }
 
-.challenges-page .challenge-card-footer > span i {
+.challenges-page .challenge-card-footer>span i {
     color: var(--challenge-primary);
 }
 
@@ -5544,15 +5369,14 @@ ul {
     border-radius: 7px;
     font-size: 0.76rem;
     font-weight: 800;
-    transition:
-        gap 0.2s ease,
-        background 0.2s ease;
+    transition: gap 0.2s ease, background 0.2s ease;
 }
 
 .challenges-page .challenge-view-button:hover {
     gap: 12px;
     background: #eff6ff;
 }
+
 
 /* NO RESULTS STATE */
 
@@ -5609,23 +5433,14 @@ ul {
     background: var(--challenge-primary-dark);
 }
 
+
 /* CALL TO ACTION SECTION */
 
 .challenges-page .challenge-cta {
     position: relative;
     overflow: hidden;
     padding: 85px 0;
-    background:
-        radial-gradient(
-            circle at 90% 10%,
-            rgba(6, 182, 212, 0.18),
-            transparent 32%
-        ),
-        linear-gradient(
-            135deg,
-            var(--challenge-navy),
-            var(--challenge-navy-light)
-        );
+    background: radial-gradient( circle at 90% 10%, rgba(6, 182, 212, 0.18), transparent 32%), linear-gradient( 135deg, var(--challenge-navy), var(--challenge-navy-light));
 }
 
 .challenges-page .challenge-cta-content {
@@ -5658,7 +5473,7 @@ ul {
     color: #67e8f9;
 }
 
-.challenges-page .challenge-cta-content > p {
+.challenges-page .challenge-cta-content>p {
     max-width: 680px;
     margin: 0 auto;
     color: rgba(255, 255, 255, 0.72);
@@ -5684,9 +5499,7 @@ ul {
     border-radius: 8px;
     font-size: 0.87rem;
     font-weight: 700;
-    transition:
-        transform 0.2s ease,
-        background 0.2s ease;
+    transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .challenges-page .challenge-cta-actions .btn:hover {
@@ -5712,6 +5525,7 @@ ul {
     background: rgba(255, 255, 255, 0.1);
 }
 
+
 /* CHALLENGE DETAILS MODAL */
 
 .challenges-page .challenge-modal {
@@ -5726,9 +5540,7 @@ ul {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    transition:
-        opacity 0.25s ease,
-        visibility 0.25s ease;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
 }
 
 .challenges-page .challenge-modal.active {
@@ -5801,9 +5613,7 @@ ul {
     border: none;
     border-radius: 50%;
     font-size: 1rem;
-    transition:
-        color 0.2s ease,
-        background 0.2s ease;
+    transition: color 0.2s ease, background 0.2s ease;
 }
 
 .challenges-page .challenge-modal-close:hover {
@@ -5819,7 +5629,7 @@ ul {
     border-bottom: 1px solid var(--challenge-border);
 }
 
-.challenges-page .challenge-modal-meta > span {
+.challenges-page .challenge-modal-meta>span {
     display: inline-flex;
     align-items: center;
     gap: 7px;
@@ -5831,7 +5641,7 @@ ul {
     font-weight: 700;
 }
 
-.challenges-page .challenge-modal-meta > span:first-child {
+.challenges-page .challenge-modal-meta>span:first-child {
     color: #1d4ed8;
     background: #eff6ff;
 }
@@ -5973,19 +5783,8 @@ ul {
     overflow: hidden;
 }
 
+
 /* CHALLENGE FOOTER */
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* TABLET RESPONSIVENESS */
@@ -5994,132 +5793,65 @@ ul {
     .challenges-page .challenge-hero-container {
         gap: 35px;
     }
-
     .challenges-page .challenge-hero-content h1 {
         font-size: clamp(2.4rem, 5vw, 3.5rem);
     }
-
     .challenges-page .challenge-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-
 }
+
 
 /* MOBILE RESPONSIVENESS */
 
 @media (max-width: 760px) {
     /* Navigation */
-
-
-    .challenges-page .challenge-header .navbar {
-        position: relative;
-    }
-
-    .challenges-page .challenge-header .menu-toggle {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-
-    .challenges-page .challenge-header .nav-links.active,
-    .challenges-page .challenge-header .nav-links.open {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        position: absolute;
-        top: 100%;
-        right: 0;
-        left: 0;
-        z-index: 1001;
-        width: 100%;
-        padding: 12px 20px 20px;
-        background: #ffffff;
-        border: 1px solid var(--challenge-border);
-        border-top: none;
-        border-radius: 0 0 12px 12px;
-        box-shadow: 0 15px 30px rgba(16, 29, 53, 0.12);
-    }
-
-    .challenges-page .challenge-header .nav-links.active li,
-    .challenges-page .challenge-header .nav-links.open li {
-        width: 100%;
-    }
-
-    .challenges-page .challenge-header .nav-links.active a,
-    .challenges-page .challenge-header .nav-links.open a {
-        display: flex;
-        width: 100%;
-        padding: 12px 10px;
-    }
-
-    .challenges-page .challenge-header .nav-links.active .nav-cta,
-    .challenges-page .challenge-header .nav-links.open .nav-cta {
-        justify-content: center;
-        margin-top: 8px;
-    }
-
+    /* Uses the shared homepage mobile navigation styles. */
     /* Hero */
-
     .challenges-page .challenge-hero {
         padding: 75px 0 70px;
     }
-
     .challenges-page .challenge-hero-container {
         grid-template-columns: 1fr;
         gap: 45px;
     }
-
     .challenges-page .challenge-hero-content {
         max-width: 100%;
         text-align: center;
     }
-
     .challenges-page .challenge-hero-content h1 {
         font-size: clamp(2.35rem, 8vw, 3.5rem);
     }
-
-    .challenges-page .challenge-hero-content > p {
+    .challenges-page .challenge-hero-content>p {
         margin: 0 auto;
     }
-
     .challenges-page .challenge-hero-actions {
         justify-content: center;
     }
-
     .challenges-page .challenge-hero-stats {
         justify-content: center;
         gap: 25px;
     }
-
     .challenges-page .challenge-hero-visual {
         max-width: 500px;
         width: 100%;
         margin: 0 auto;
     }
-
     /* Introduction */
-
     .challenges-page .challenge-introduction {
         padding: 70px 0;
     }
-
     .challenges-page .challenge-track-overview {
         grid-template-columns: 1fr;
     }
-
     /* Library */
-
     .challenges-page .challenge-library {
         padding: 70px 0;
     }
-
     .challenges-page .challenge-library-heading {
         align-items: flex-start;
         flex-direction: column;
     }
-
     .challenges-page .challenge-library-count {
         flex-direction: row;
         justify-content: flex-start;
@@ -6127,33 +5859,26 @@ ul {
         width: 100%;
         min-height: auto;
     }
-
     .challenges-page .challenge-library-count strong {
         font-size: 1.8rem;
     }
-
     .challenges-page .challenge-library-count span {
         margin-top: 0;
     }
-
     .challenges-page .challenge-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 17px;
     }
-
     .challenges-page .challenge-card {
         padding: 19px;
     }
-
     .challenges-page .challenge-card-top {
         align-items: flex-start;
         flex-direction: column;
     }
-
     /* Footer */
-
-
 }
+
 
 /* SMALL MOBILE DEVICES */
 
@@ -6161,151 +5886,115 @@ ul {
     .challenges-page .challenge-hero {
         padding: 60px 0;
     }
-
     .challenges-page .challenge-eyebrow {
         font-size: 0.65rem;
     }
-
     .challenges-page .challenge-hero-content h1 {
         font-size: 2.25rem;
         letter-spacing: -1px;
     }
-
-    .challenges-page .challenge-hero-content > p {
+    .challenges-page .challenge-hero-content>p {
         font-size: 0.9rem;
     }
-
     .challenges-page .challenge-hero-actions {
         flex-direction: column;
         align-items: stretch;
     }
-
     .challenges-page .challenge-hero-actions .btn {
         width: 100%;
     }
-
     .challenges-page .challenge-hero-stats {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 12px;
     }
-
     .challenges-page .challenge-hero-stats strong {
         font-size: 1.4rem;
     }
-
     .challenges-page .challenge-hero-stats span {
         font-size: 0.68rem;
     }
-
     .challenges-page .challenge-hero-visual {
         padding: 15px 5px;
     }
-
     .challenges-page .challenge-visual-card {
         padding: 20px;
     }
-
     .challenges-page .challenge-floating-icon {
         width: 43px;
         height: 43px;
         font-size: 1rem;
     }
-
     .challenges-page .challenge-track-card {
         flex-direction: column;
         padding: 24px;
     }
-
     .challenges-page .challenge-section-heading h2,
     .challenges-page .challenge-library-heading h2 {
         font-size: 1.9rem;
     }
-
     .challenges-page .challenge-filter-options {
         gap: 8px;
     }
-
     .challenges-page .challenge-filter-button {
         padding: 8px 11px;
         font-size: 0.74rem;
     }
-
     .challenges-page .challenge-results-toolbar {
         align-items: flex-start;
     }
-
     .challenges-page .challenge-reset-button {
         font-size: 0.75rem;
     }
-
     .challenges-page .challenge-grid {
         grid-template-columns: 1fr;
     }
-
     .challenges-page .challenge-card {
         padding: 23px;
     }
-
     .challenges-page .challenge-card-top {
         flex-direction: row;
         align-items: center;
     }
-
     .challenges-page .challenge-cta {
         padding: 65px 0;
     }
-
     .challenges-page .challenge-cta-content h2 {
         font-size: 2rem;
     }
-
     .challenges-page .challenge-cta-actions {
         flex-direction: column;
         align-items: stretch;
     }
-
     .challenges-page .challenge-cta-actions .btn {
         width: 100%;
     }
-
     /* Modal */
-
     .challenges-page .challenge-modal {
         align-items: flex-start;
         padding: 12px;
     }
-
     .challenges-page .challenge-modal-content {
         max-height: 92vh;
         margin: auto 0;
         padding: 21px;
         border-radius: 13px;
     }
-
     .challenges-page .challenge-modal-header h2 {
         font-size: 1.3rem;
     }
-
     .challenges-page .challenge-modal-meta {
         gap: 7px;
     }
-
-    .challenges-page .challenge-modal-meta > span {
+    .challenges-page .challenge-modal-meta>span {
         font-size: 0.68rem;
     }
-
     .challenges-page .challenge-detail-block ul {
         grid-template-columns: 1fr;
     }
-
     /* Footer */
-
-
-
-
-
 }
+
 
 /* ACCESSIBILITY - REDUCED MOTION */
 
