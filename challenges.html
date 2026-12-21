@@ -1,1018 +1,836 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta
-      name="description"
-      content="Explore practical Data Analytics and Web Development challenges at TechBridge. Build real-world skills through hands-on internship projects."
-    />
+<head>
+    <meta charset="UTF-8">
 
-    <meta name="author" content="TechBridge by Baselink Services Limited" />
-    <meta name="theme-color" content="#101d35" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore practical Data Analytics and Web Development challenges at TechBridge. Build real-world skills through hands-on internship projects.">
+
+    <meta name="author" content="TechBridge by Baselink Services Limited">
+
+    <meta name="theme-color" content="#101d35">
 
     <title>Challenge Hub | TechBridge</title>
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="style.css" />
-  </head>
 
-  <body class="challenges-page" id="top">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="challenges-page" id="top">
     <!-- ================= HEADER / NAVIGATION ================= -->
 
     <header class="header challenge-header">
-      <nav class="navbar container" aria-label="Main navigation">
-        <a href="index.html" class="logo" aria-label="TechBridge homepage">
-          <img
-            src="images/TechBridge Logo_ Bridging Digital Learning.png"
-            alt="TechBridge - Bridging Digital Learning"
-            class="logo-image"
-          />
-        </a>
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="TechBridge homepage">
+                <img src="images/TechBridge Logo_ Bridging Digital Learning.png" alt="TechBridge - Bridging Digital Learning" class="logo-image">
+            </a>
 
-        <button
-          class="menu-toggle"
-          id="challenge-menu-toggle"
-          type="button"
-          aria-label="Toggle navigation menu"
-          aria-expanded="false"
-          aria-controls="challenge-nav-links"
-        >
-          <i class="fas fa-bars"></i>
-        </button>
+            <!-- Mobile Hamburger Menu -->
 
-        <ul class="nav-links" id="challenge-nav-links">
-  <li><a href="index.html">Home</a></li>
+            <button class="menu-toggle" id="challenge-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="challenge-nav-links">
+        <i class="fa-solid fa-bars"></i>
+      </button>
 
-  <li><a href="programs.html">Programs</a></li>
+            <!-- Navigation Links -->
 
-  <li><a href="tasks.html">Tasks</a></li>
+            <ul class="nav-links" id="challenge-nav-links">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
 
-  <li><a href="roadmap.html">Roadmap</a></li>
+                <li>
+                    <a href="programs.html">Programs</a>
+                </li>
 
-  <li>
-    <a href="challenges.html" class="active-link" aria-current="page">
-      Challenges
-    </a>
-  </li>
+                <li>
+                    <a href="tasks.html">Tasks</a>
+                </li>
 
-  <li><a href="index.html#contact">Contact</a></li>
+                <li>
+                    <a href="roadmap.html">Roadmap</a>
+                </li>
 
-  <li>
-    <a href="index.html#apply" class="nav-cta">
-      Apply Now <i class="fa-solid fa-arrow-right"></i>
-    </a>
-  </li>
-</ul>
-      </nav>
+                <li>
+                    <a href="challenges.html" class="active-link" aria-current="page">Challenges</a>
+                </li>
+
+                <li>
+                    <a href="index.html#contact">Contact</a>
+                </li>
+
+                <li>
+                    <a href="index.html#apply" class="nav-cta">
+            Apply Now
+
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+                </li>
+            </ul>
+        </nav>
     </header>
 
+    <!-- ================= HERO SECTION ================= -->
+
     <main>
-      <!-- ================= HERO SECTION ================= -->
-
-      <section class="challenge-hero">
+    <section class="challenge-hero">
         <div class="container challenge-hero-container">
-          <div class="challenge-hero-content">
-            <span class="challenge-eyebrow">
-              <i class="fas fa-bolt"></i>
-              PRACTICE. BUILD. GROW.
+            <div class="challenge-hero-content">
+                <span class="challenge-eyebrow">
+          <i class="fas fa-bolt"></i>
+          PRACTICE. BUILD. GROW.
+        </span>
+
+                <h1>
+                    Welcome to the
+
+                    <span>Challenge Hub</span>
+                </h1>
+
+                <p>
+                    Turn your knowledge into practical experience. Explore real-world challenges across Data Analytics and Web Development, test your skills, and build projects that demonstrate what you can do.
+                </p>
+
+                <div class="challenge-hero-actions">
+                    <a href="#challenge-library" class="btn btn-primary">
+            Explore Challenges
+
+            <i class="fas fa-arrow-right"></i>
+          </a>
+
+                    <a href="roadmap.html" class="btn btn-outline">View Learning Roadmap</a>
+                </div>
+
+                <div class="challenge-hero-stats">
+                    <div>
+                        <strong>06+</strong>
+
+                        <span>Practical Challenges</span>
+                    </div>
+
+                    <div>
+                        <strong>02</strong>
+
+                        <span>Learning Tracks</span>
+                    </div>
+
+                    <div>
+                        <strong>03</strong>
+
+                        <span>Difficulty Levels</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="challenge-hero-visual">
+                <div class="challenge-visual-card">
+                    <div class="challenge-visual-top">
+                        <div class="challenge-window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <span>YOUR NEXT PROJECT</span>
+                    </div>
+
+                    <div class="challenge-visual-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+
+                    <h3>Learn by Building</h3>
+
+                    <p>
+                        Real tasks. Practical skills. Meaningful results.
+                    </p>
+
+                    <div class="challenge-visual-progress">
+                        <div>
+                            <span>Data Analytics</span>
+
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+
+                        <div class="challenge-progress-line">
+                            <span class="analytics-progress"></span>
+                        </div>
+
+                        <div>
+                            <span>Web Development</span>
+
+                            <i class="fas fa-code"></i>
+                        </div>
+
+                        <div class="challenge-progress-line">
+                            <span class="development-progress"></span>
+                        </div>
+                    </div>
+
+                    <div class="challenge-visual-footer">
+                        <i class="fas fa-check-circle"></i> Your learning journey starts here.
+                    </div>
+                </div>
+
+                <div class="challenge-floating-icon challenge-floating-one">
+                    <i class="fas fa-database"></i>
+                </div>
+
+                <div class="challenge-floating-icon challenge-floating-two">
+                    <i class="fas fa-code"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= INTRODUCTION ================= -->
+
+    <section class="challenge-introduction">
+        <div class="container">
+            <div class="challenge-section-heading">
+                <span class="challenge-section-eyebrow">DISCOVER YOUR POTENTIAL</span>
+
+                <h2>
+                    Experience Learning Through
+
+                    <span>Real Challenges</span>
+                </h2>
+
+                <p>
+                    The TechBridge Challenge Hub gives you the opportunity to apply what you learn through practical tasks. Choose a challenge, understand its objectives, and work towards producing something meaningful.
+                </p>
+            </div>
+
+            <div class="challenge-track-overview">
+                <article class="challenge-track-card analytics-track">
+                    <div class="challenge-track-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+
+                    <div>
+                        <span>TRACK 01</span>
+
+                        <h3>Data Analytics</h3>
+
+                        <p>
+                            Explore datasets, uncover insights, identify trends, and communicate findings through meaningful visualizations.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="challenge-track-card development-track">
+                    <div class="challenge-track-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+
+                    <div>
+                        <span>TRACK 02</span>
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Build responsive websites, create interactive experiences, and develop practical solutions using modern web technologies.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CHALLENGE LIBRARY ================= -->
+
+    <section class="challenge-library" id="challenge-library">
+        <div class="container">
+            <div class="challenge-library-heading">
+                <div>
+                    <span class="challenge-section-eyebrow">EXPLORE THE LIBRARY</span>
+
+                    <h2>
+                        Find Your Next
+
+                        <span>Challenge</span>
+                    </h2>
+
+                    <p>
+                        Browse available challenges and choose one that matches your interests and current skill level.
+                    </p>
+                </div>
+
+                <div class="challenge-library-count">
+                    <strong id="challenge-result-count">6</strong>
+
+                    <span>Challenges Available</span>
+                </div>
+            </div>
+
+            <!-- SEARCH -->
+
+            <div class="challenge-search-wrapper">
+                <i class="fas fa-search"></i>
+
+                <input type="search" id="challenge-search" placeholder="Search challenges by name or keyword..." aria-label="Search challenges">
+
+                <button type="button" id="challenge-clear-search" aria-label="Clear search">
+          <i class="fas fa-times"></i>
+        </button>
+            </div>
+
+            <!-- TRACK FILTER -->
+
+            <div class="challenge-filter-section">
+                <div class="challenge-filter-heading">
+                    <i class="fas fa-layer-group"></i>
+
+                    <span>Filter by Track</span>
+                </div>
+
+                <div class="challenge-filter-options" id="challenge-track-filters">
+                    <button type="button" class="challenge-filter-button active" data-track="all" aria-pressed="true">All Tracks</button>
+
+                    <button type="button" class="challenge-filter-button" data-track="analytics" aria-pressed="false">
+            <i class="fas fa-chart-line"></i>
+            Data Analytics
+          </button>
+
+                    <button type="button" class="challenge-filter-button" data-track="development" aria-pressed="false">
+            <i class="fas fa-code"></i>
+            Web Development
+          </button>
+                </div>
+            </div>
+
+            <!-- DIFFICULTY FILTER -->
+
+            <div class="challenge-filter-section">
+                <div class="challenge-filter-heading">
+                    <i class="fas fa-sliders-h"></i>
+
+                    <span>Filter by Difficulty</span>
+                </div>
+
+                <div class="challenge-filter-options" id="challenge-difficulty-filters">
+                    <button type="button" class="challenge-filter-button active" data-difficulty="all" aria-pressed="true">All Levels</button>
+
+                    <button type="button" class="challenge-filter-button" data-difficulty="beginner" aria-pressed="false">Beginner</button>
+
+                    <button type="button" class="challenge-filter-button" data-difficulty="intermediate" aria-pressed="false">Intermediate</button>
+
+                    <button type="button" class="challenge-filter-button" data-difficulty="advanced" aria-pressed="false">Advanced</button>
+                </div>
+            </div>
+
+            <!-- ACTIVE FILTER SUMMARY -->
+
+            <div class="challenge-results-toolbar">
+                <p>
+                    Showing
+
+                    <strong id="challenge-visible-count">6</strong> challenges
+                </p>
+
+                <button type="button" id="challenge-reset-filters" class="challenge-reset-button">
+          <i class="fas fa-rotate-left"></i>
+          Reset Filters
+        </button>
+            </div>
+
+            <!-- CHALLENGE CARDS -->
+
+            <div class="challenge-grid" id="challenge-grid">
+                <!-- DATA ANALYTICS CHALLENGE 1 -->
+
+                <article class="challenge-card" data-track="analytics" data-difficulty="beginner" data-search="sales performance analysis revenue monthly business excel spreadsheet">
+                    <div class="challenge-card-top">
+                        <span class="challenge-track-label analytics-label">
+              <i class="fas fa-chart-line"></i>
+              Data Analytics
             </span>
 
-            <h1>
-              Welcome to the
-              <span>Challenge Hub</span>
-            </h1>
+                        <span class="challenge-difficulty beginner-label">Beginner</span>
+                    </div>
 
-            <p>
-              Turn your knowledge into practical experience. Explore real-world
-              challenges across Data Analytics and Web Development, test your
-              skills, and build projects that demonstrate what you can do.
-            </p>
+                    <div class="challenge-card-icon analytics-card-icon">
+                        <i class="fas fa-chart-column"></i>
+                    </div>
 
-            <div class="challenge-hero-actions">
-              <a href="#challenge-library" class="btn btn-primary">
-                Explore Challenges
-                <i class="fas fa-arrow-right"></i>
-              </a>
+                    <h3>Sales Performance Analysis</h3>
 
-              <a href="roadmap.html" class="btn btn-outline">
-                View Learning Roadmap
-              </a>
-            </div>
+                    <p class="challenge-card-description">
+                        Analyze a sample sales dataset to understand revenue trends, identify top-performing products, and evaluate monthly business performance.
+                    </p>
 
-            <div class="challenge-hero-stats">
-              <div>
-                <strong>06+</strong>
-                <span>Practical Challenges</span>
-              </div>
+                    <div class="challenge-card-outcome">
+                        <span>EXPECTED OUTCOME</span>
 
-              <div>
-                <strong>02</strong>
-                <span>Learning Tracks</span>
-              </div>
+                        <p>
+                            A clear sales report highlighting key performance indicators and business insights.
+                        </p>
+                    </div>
 
-              <div>
-                <strong>03</strong>
-                <span>Difficulty Levels</span>
-              </div>
-            </div>
-          </div>
+                    <div class="challenge-card-footer">
+                        <span>
+              <i class="far fa-clock"></i>
+              3–5 Hours
+            </span>
 
-          <div class="challenge-hero-visual">
-            <div class="challenge-visual-card">
-              <div class="challenge-visual-top">
-                <div class="challenge-window-dots">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
+                        <button type="button" class="challenge-view-button" data-challenge="sales">
+              View Challenge
 
-                <span>YOUR NEXT PROJECT</span>
-              </div>
+              <i class="fas fa-arrow-right"></i>
+            </button>
+                    </div>
+                </article>
 
-              <div class="challenge-visual-icon">
-                <i class="fas fa-laptop-code"></i>
-              </div>
+                <!-- DATA ANALYTICS CHALLENGE 2 -->
 
-              <h3>Learn by Building</h3>
+                <article class="challenge-card" data-track="analytics" data-difficulty="intermediate" data-search="customer behavior segmentation analysis demographics purchasing patterns excel power bi">
+                    <div class="challenge-card-top">
+                        <span class="challenge-track-label analytics-label">
+              <i class="fas fa-chart-line"></i>
+              Data Analytics
+            </span>
 
-              <p>Real tasks. Practical skills. Meaningful results.</p>
+                        <span class="challenge-difficulty intermediate-label">Intermediate</span>
+                    </div>
 
-              <div class="challenge-visual-progress">
-                <div>
-                  <span>Data Analytics</span>
-                  <i class="fas fa-chart-line"></i>
-                </div>
+                    <div class="challenge-card-icon analytics-card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
 
-                <div class="challenge-progress-line">
-                  <span class="analytics-progress"></span>
-                </div>
+                    <h3>Customer Behaviour Analysis</h3>
 
-                <div>
-                  <span>Web Development</span>
-                  <i class="fas fa-code"></i>
-                </div>
+                    <p class="challenge-card-description">
+                        Explore customer information to identify purchasing patterns, customer preferences, and useful business segments.
+                    </p>
 
-                <div class="challenge-progress-line">
-                  <span class="development-progress"></span>
-                </div>
-              </div>
+                    <div class="challenge-card-outcome">
+                        <span>EXPECTED OUTCOME</span>
 
-              <div class="challenge-visual-footer">
-                <i class="fas fa-check-circle"></i>
-                Your learning journey starts here.
-              </div>
-            </div>
+                        <p>
+                            A customer analysis report showing important patterns and actionable recommendations.
+                        </p>
+                    </div>
 
-            <div class="challenge-floating-icon challenge-floating-one">
-              <i class="fas fa-database"></i>
-            </div>
+                    <div class="challenge-card-footer">
+                        <span>
+              <i class="far fa-clock"></i>
+              5–7 Hours
+            </span>
 
-            <div class="challenge-floating-icon challenge-floating-two">
+                        <button type="button" class="challenge-view-button" data-challenge="customer">
+              View Challenge
+
+              <i class="fas fa-arrow-right"></i>
+            </button>
+                    </div>
+                </article>
+
+                <!-- DATA ANALYTICS CHALLENGE 3 -->
+
+                <article class="challenge-card" data-track="analytics" data-difficulty="advanced" data-search="business dashboard visualization key performance indicators power bi tableau data analysis">
+                    <div class="challenge-card-top">
+                        <span class="challenge-track-label analytics-label">
+              <i class="fas fa-chart-line"></i>
+              Data Analytics
+            </span>
+
+                        <span class="challenge-difficulty advanced-label">Advanced</span>
+                    </div>
+
+                    <div class="challenge-card-icon analytics-card-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+
+                    <h3>Business Insights Dashboard</h3>
+
+                    <p class="challenge-card-description">
+                        Design an interactive business dashboard that communicates important performance indicators through meaningful visualizations.
+                    </p>
+
+                    <div class="challenge-card-outcome">
+                        <span>EXPECTED OUTCOME</span>
+
+                        <p>
+                            An interactive dashboard presenting business performance and useful insights.
+                        </p>
+                    </div>
+
+                    <div class="challenge-card-footer">
+                        <span>
+              <i class="far fa-clock"></i>
+              6–8 Hours
+            </span>
+
+                        <button type="button" class="challenge-view-button" data-challenge="dashboard">
+              View Challenge
+
+              <i class="fas fa-arrow-right"></i>
+            </button>
+                    </div>
+                </article>
+
+                <!-- WEB DEVELOPMENT CHALLENGE 1 -->
+
+                <article class="challenge-card" data-track="development" data-difficulty="beginner" data-search="responsive landing page website html css mobile desktop layout">
+                    <div class="challenge-card-top">
+                        <span class="challenge-track-label development-label">
               <i class="fas fa-code"></i>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= INTRODUCTION ================= -->
-
-      <section class="challenge-introduction">
-        <div class="container">
-          <div class="challenge-section-heading">
-            <span class="challenge-section-eyebrow">
-              DISCOVER YOUR POTENTIAL
+              Web Development
             </span>
 
-            <h2>
-              Experience Learning Through
-              <span>Real Challenges</span>
-            </h2>
-
-            <p>
-              The TechBridge Challenge Hub gives you the opportunity to apply
-              what you learn through practical tasks. Choose a challenge,
-              understand its objectives, and work towards producing something
-              meaningful.
-            </p>
-          </div>
-
-          <div class="challenge-track-overview">
-            <article class="challenge-track-card analytics-track">
-              <div class="challenge-track-icon">
-                <i class="fas fa-chart-pie"></i>
-              </div>
-
-              <div>
-                <span>TRACK 01</span>
-
-                <h3>Data Analytics</h3>
-
-                <p>
-                  Explore datasets, uncover insights, identify trends, and
-                  communicate findings through meaningful visualizations.
-                </p>
-              </div>
-            </article>
-
-            <article class="challenge-track-card development-track">
-              <div class="challenge-track-icon">
-                <i class="fas fa-code"></i>
-              </div>
-
-              <div>
-                <span>TRACK 02</span>
-
-                <h3>Web Development</h3>
-
-                <p>
-                  Build responsive websites, create interactive experiences, and
-                  develop practical solutions using modern web technologies.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= CHALLENGE LIBRARY ================= -->
-
-      <section class="challenge-library" id="challenge-library">
-        <div class="container">
-          <div class="challenge-library-heading">
-            <div>
-              <span class="challenge-section-eyebrow">
-                EXPLORE THE LIBRARY
-              </span>
-
-              <h2>
-                Find Your Next
-                <span>Challenge</span>
-              </h2>
-
-              <p>
-                Browse available challenges and choose one that matches your
-                interests and current skill level.
-              </p>
-            </div>
-
-            <div class="challenge-library-count">
-              <strong id="challenge-result-count">6</strong>
-              <span>Challenges Available</span>
-            </div>
-          </div>
-
-          <!-- SEARCH -->
-
-          <div class="challenge-search-wrapper">
-            <i class="fas fa-search"></i>
-
-            <input
-              type="search"
-              id="challenge-search"
-              placeholder="Search challenges by name or keyword..."
-              aria-label="Search challenges"
-            />
-
-            <button
-              type="button"
-              id="challenge-clear-search"
-              aria-label="Clear search"
-            >
-              <i class="fas fa-times"></i>
-            </button>
-          </div>
-
-          <!-- TRACK FILTER -->
-
-          <div class="challenge-filter-section">
-            <div class="challenge-filter-heading">
-              <i class="fas fa-layer-group"></i>
-              <span>Filter by Track</span>
-            </div>
-
-            <div class="challenge-filter-options" id="challenge-track-filters">
-              <button
-                type="button"
-                class="challenge-filter-button active"
-                data-track="all"
-                aria-pressed="true"
-              >
-                All Tracks
-              </button>
-
-              <button
-                type="button"
-                class="challenge-filter-button"
-                data-track="analytics"
-                aria-pressed="false"
-              >
-                <i class="fas fa-chart-line"></i>
-                Data Analytics
-              </button>
-
-              <button
-                type="button"
-                class="challenge-filter-button"
-                data-track="development"
-                aria-pressed="false"
-              >
-                <i class="fas fa-code"></i>
-                Web Development
-              </button>
-            </div>
-          </div>
-
-          <!-- DIFFICULTY FILTER -->
-
-          <div class="challenge-filter-section">
-            <div class="challenge-filter-heading">
-              <i class="fas fa-sliders-h"></i>
-              <span>Filter by Difficulty</span>
-            </div>
-
-            <div
-              class="challenge-filter-options"
-              id="challenge-difficulty-filters"
-            >
-              <button
-                type="button"
-                class="challenge-filter-button active"
-                data-difficulty="all"
-                aria-pressed="true"
-              >
-                All Levels
-              </button>
-
-              <button
-                type="button"
-                class="challenge-filter-button"
-                data-difficulty="beginner"
-                aria-pressed="false"
-              >
-                Beginner
-              </button>
-
-              <button
-                type="button"
-                class="challenge-filter-button"
-                data-difficulty="intermediate"
-                aria-pressed="false"
-              >
-                Intermediate
-              </button>
-
-              <button
-                type="button"
-                class="challenge-filter-button"
-                data-difficulty="advanced"
-                aria-pressed="false"
-              >
-                Advanced
-              </button>
-            </div>
-          </div>
-
-          <!-- ACTIVE FILTER SUMMARY -->
-
-          <div class="challenge-results-toolbar">
-            <p>
-              Showing
-              <strong id="challenge-visible-count">6</strong>
-              challenges
-            </p>
-
-            <button
-              type="button"
-              id="challenge-reset-filters"
-              class="challenge-reset-button"
-            >
-              <i class="fas fa-rotate-left"></i>
-              Reset Filters
-            </button>
-          </div>
-
-          <!-- CHALLENGE CARDS -->
-
-          <div class="challenge-grid" id="challenge-grid">
-            <!-- DATA ANALYTICS CHALLENGE 1 -->
-
-            <article
-              class="challenge-card"
-              data-track="analytics"
-              data-difficulty="beginner"
-              data-search="sales performance analysis revenue monthly business excel spreadsheet"
-            >
-              <div class="challenge-card-top">
-                <span class="challenge-track-label analytics-label">
-                  <i class="fas fa-chart-line"></i>
-                  Data Analytics
-                </span>
-
-                <span class="challenge-difficulty beginner-label">
-                  Beginner
-                </span>
-              </div>
-
-              <div class="challenge-card-icon analytics-card-icon">
-                <i class="fas fa-chart-column"></i>
-              </div>
-
-              <h3>Sales Performance Analysis</h3>
-
-              <p class="challenge-card-description">
-                Analyze a sample sales dataset to understand revenue trends,
-                identify top-performing products, and evaluate monthly business
-                performance.
-              </p>
-
-              <div class="challenge-card-outcome">
-                <span>EXPECTED OUTCOME</span>
-
-                <p>
-                  A clear sales report highlighting key performance indicators
-                  and business insights.
-                </p>
-              </div>
-
-              <div class="challenge-card-footer">
-                <span>
-                  <i class="far fa-clock"></i>
-                  3–5 Hours
-                </span>
-
-                <button
-                  type="button"
-                  class="challenge-view-button"
-                  data-challenge="sales"
-                >
-                  View Challenge
-                  <i class="fas fa-arrow-right"></i>
-                </button>
-              </div>
-            </article>
-
-            <!-- DATA ANALYTICS CHALLENGE 2 -->
-
-            <article
-              class="challenge-card"
-              data-track="analytics"
-              data-difficulty="intermediate"
-              data-search="customer behavior segmentation analysis demographics purchasing patterns excel power bi"
-            >
-              <div class="challenge-card-top">
-                <span class="challenge-track-label analytics-label">
-                  <i class="fas fa-chart-line"></i>
-                  Data Analytics
-                </span>
-
-                <span class="challenge-difficulty intermediate-label">
-                  Intermediate
-                </span>
-              </div>
-
-              <div class="challenge-card-icon analytics-card-icon">
-                <i class="fas fa-users"></i>
-              </div>
-
-              <h3>Customer Behaviour Analysis</h3>
-
-              <p class="challenge-card-description">
-                Explore customer information to identify purchasing patterns,
-                customer preferences, and useful business segments.
-              </p>
-
-              <div class="challenge-card-outcome">
-                <span>EXPECTED OUTCOME</span>
-
-                <p>
-                  A customer analysis report showing important patterns and
-                  actionable recommendations.
-                </p>
-              </div>
-
-              <div class="challenge-card-footer">
-                <span>
-                  <i class="far fa-clock"></i>
-                  5–7 Hours
-                </span>
-
-                <button
-                  type="button"
-                  class="challenge-view-button"
-                  data-challenge="customer"
-                >
-                  View Challenge
-                  <i class="fas fa-arrow-right"></i>
-                </button>
-              </div>
-            </article>
-
-            <!-- DATA ANALYTICS CHALLENGE 3 -->
-
-            <article
-              class="challenge-card"
-              data-track="analytics"
-              data-difficulty="advanced"
-              data-search="business dashboard visualization key performance indicators power bi tableau data analysis"
-            >
-              <div class="challenge-card-top">
-                <span class="challenge-track-label analytics-label">
-                  <i class="fas fa-chart-line"></i>
-                  Data Analytics
-                </span>
-
-                <span class="challenge-difficulty advanced-label">
-                  Advanced
-                </span>
-              </div>
-
-              <div class="challenge-card-icon analytics-card-icon">
-                <i class="fas fa-chart-pie"></i>
-              </div>
-
-              <h3>Business Insights Dashboard</h3>
-
-              <p class="challenge-card-description">
-                Design an interactive business dashboard that communicates
-                important performance indicators through meaningful
-                visualizations.
-              </p>
-
-              <div class="challenge-card-outcome">
-                <span>EXPECTED OUTCOME</span>
-
-                <p>
-                  An interactive dashboard presenting business performance and
-                  useful insights.
-                </p>
-              </div>
-
-              <div class="challenge-card-footer">
-                <span>
-                  <i class="far fa-clock"></i>
-                  6–8 Hours
-                </span>
-
-                <button
-                  type="button"
-                  class="challenge-view-button"
-                  data-challenge="dashboard"
-                >
-                  View Challenge
-                  <i class="fas fa-arrow-right"></i>
-                </button>
-              </div>
-            </article>
-
-            <!-- WEB DEVELOPMENT CHALLENGE 1 -->
-
-            <article
-              class="challenge-card"
-              data-track="development"
-              data-difficulty="beginner"
-              data-search="responsive landing page website html css mobile desktop layout"
-            >
-              <div class="challenge-card-top">
-                <span class="challenge-track-label development-label">
-                  <i class="fas fa-code"></i>
-                  Web Development
-                </span>
-
-                <span class="challenge-difficulty beginner-label">
-                  Beginner
-                </span>
-              </div>
-
-              <div class="challenge-card-icon development-card-icon">
-                <i class="fas fa-window-maximize"></i>
-              </div>
-
-              <h3>Responsive Landing Page</h3>
-
-              <p class="challenge-card-description">
-                Create a modern landing page for a fictional business with a
-                clear layout, attractive presentation, and responsive design.
-              </p>
-
-              <div class="challenge-card-outcome">
-                <span>EXPECTED OUTCOME</span>
-
-                <p>
-                  A responsive landing page that works smoothly on desktop,
-                  tablet, and mobile.
-                </p>
-              </div>
-
-              <div class="challenge-card-footer">
-                <span>
-                  <i class="far fa-clock"></i>
-                  3–5 Hours
-                </span>
-
-                <button
-                  type="button"
-                  class="challenge-view-button"
-                  data-challenge="landing"
-                >
-                  View Challenge
-                  <i class="fas fa-arrow-right"></i>
-                </button>
-              </div>
-            </article>
-
-            <!-- WEB DEVELOPMENT CHALLENGE 2 -->
-
-            <article
-              class="challenge-card"
-              data-track="development"
-              data-difficulty="intermediate"
-              data-search="personal portfolio website developer profile projects skills responsive html css javascript"
-            >
-              <div class="challenge-card-top">
-                <span class="challenge-track-label development-label">
-                  <i class="fas fa-code"></i>
-                  Web Development
-                </span>
-
-                <span class="challenge-difficulty intermediate-label">
-                  Intermediate
-                </span>
-              </div>
-
-              <div class="challenge-card-icon development-card-icon">
-                <i class="fas fa-user-tie"></i>
-              </div>
-
-              <h3>Personal Portfolio Website</h3>
-
-              <p class="challenge-card-description">
-                Build a professional portfolio website to showcase a developer's
-                profile, technical skills, completed projects, and contact
-                details.
-              </p>
-
-              <div class="challenge-card-outcome">
-                <span>EXPECTED OUTCOME</span>
-
-                <p>
-                  A professional portfolio website that presents projects and
-                  personal achievements.
-                </p>
-              </div>
-
-              <div class="challenge-card-footer">
-                <span>
-                  <i class="far fa-clock"></i>
-                  5–7 Hours
-                </span>
-
-                <button
-                  type="button"
-                  class="challenge-view-button"
-                  data-challenge="portfolio"
-                >
-                  View Challenge
-                  <i class="fas fa-arrow-right"></i>
-                </button>
-              </div>
-            </article>
-
-            <!-- WEB DEVELOPMENT CHALLENGE 3 -->
-
-            <article
-              class="challenge-card"
-              data-track="development"
-              data-difficulty="advanced"
-              data-search="interactive task management application javascript dom local storage user interface"
-            >
-              <div class="challenge-card-top">
-                <span class="challenge-track-label development-label">
-                  <i class="fas fa-code"></i>
-                  Web Development
-                </span>
-
-                <span class="challenge-difficulty advanced-label">
-                  Advanced
-                </span>
-              </div>
-
-              <div class="challenge-card-icon development-card-icon">
-                <i class="fas fa-list-check"></i>
-              </div>
-
-              <h3>Interactive Task Manager</h3>
-
-              <p class="challenge-card-description">
-                Develop a task management application that allows users to add,
-                complete, delete, and organize their daily activities.
-              </p>
-
-              <div class="challenge-card-outcome">
-                <span>EXPECTED OUTCOME</span>
-
-                <p>
-                  A functional task management application with interactive
-                  features and saved tasks.
-                </p>
-              </div>
-
-              <div class="challenge-card-footer">
-                <span>
-                  <i class="far fa-clock"></i>
-                  6–8 Hours
-                </span>
-
-                <button
-                  type="button"
-                  class="challenge-view-button"
-                  data-challenge="taskmanager"
-                >
-                  View Challenge
-                  <i class="fas fa-arrow-right"></i>
-                </button>
-              </div>
-            </article>
-          </div>
-
-          <!-- NO RESULTS MESSAGE -->
-
-          <div class="challenge-empty-state" id="challenge-empty-state" hidden>
-            <div class="challenge-empty-icon">
-              <i class="fas fa-search"></i>
-            </div>
-
-            <h3>No Challenges Found</h3>
-
-            <p>
-              We couldn't find any challenges matching your search or selected
-              filters.
-            </p>
-
-            <button
-              type="button"
-              id="challenge-empty-reset"
-              class="btn btn-primary"
-            >
-              Reset Filters
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= CALL TO ACTION ================= -->
-
-      <section class="challenge-cta">
-        <div class="container">
-          <div class="challenge-cta-content">
-            <span class="challenge-cta-eyebrow">
-              <i class="fas fa-rocket"></i>
-              YOUR NEXT STEP STARTS HERE
+                        <span class="challenge-difficulty beginner-label">Beginner</span>
+                    </div>
+
+                    <div class="challenge-card-icon development-card-icon">
+                        <i class="fas fa-window-maximize"></i>
+                    </div>
+
+                    <h3>Responsive Landing Page</h3>
+
+                    <p class="challenge-card-description">
+                        Create a modern landing page for a fictional business with a clear layout, attractive presentation, and responsive design.
+                    </p>
+
+                    <div class="challenge-card-outcome">
+                        <span>EXPECTED OUTCOME</span>
+
+                        <p>
+                            A responsive landing page that works smoothly on desktop, tablet, and mobile.
+                        </p>
+                    </div>
+
+                    <div class="challenge-card-footer">
+                        <span>
+              <i class="far fa-clock"></i>
+              3–5 Hours
             </span>
 
-            <h2>
-              Ready to Put Your
-              <span>Skills to Work?</span>
-            </h2>
+                        <button type="button" class="challenge-view-button" data-challenge="landing">
+              View Challenge
 
-            <p>
-              Every challenge is an opportunity to practise, improve, and
-              demonstrate your abilities. Start building your practical
-              experience today.
-            </p>
+              <i class="fas fa-arrow-right"></i>
+            </button>
+                    </div>
+                </article>
 
-            <div class="challenge-cta-actions">
-              <a href="tasks.html" class="btn btn-light">
-                Explore Internship Tasks
-                <i class="fas fa-arrow-right"></i>
-              </a>
+                <!-- WEB DEVELOPMENT CHALLENGE 2 -->
 
-              <a href="programs.html" class="btn challenge-cta-outline">
-                Explore Programs
-              </a>
+                <article class="challenge-card" data-track="development" data-difficulty="intermediate" data-search="personal portfolio website developer profile projects skills responsive html css javascript">
+                    <div class="challenge-card-top">
+                        <span class="challenge-track-label development-label">
+              <i class="fas fa-code"></i>
+              Web Development
+            </span>
+
+                        <span class="challenge-difficulty intermediate-label">Intermediate</span>
+                    </div>
+
+                    <div class="challenge-card-icon development-card-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p class="challenge-card-description">
+                        Build a professional portfolio website to showcase a developer's profile, technical skills, completed projects, and contact details.
+                    </p>
+
+                    <div class="challenge-card-outcome">
+                        <span>EXPECTED OUTCOME</span>
+
+                        <p>
+                            A professional portfolio website that presents projects and personal achievements.
+                        </p>
+                    </div>
+
+                    <div class="challenge-card-footer">
+                        <span>
+              <i class="far fa-clock"></i>
+              5–7 Hours
+            </span>
+
+                        <button type="button" class="challenge-view-button" data-challenge="portfolio">
+              View Challenge
+
+              <i class="fas fa-arrow-right"></i>
+            </button>
+                    </div>
+                </article>
+
+                <!-- WEB DEVELOPMENT CHALLENGE 3 -->
+
+                <article class="challenge-card" data-track="development" data-difficulty="advanced" data-search="interactive task management application javascript dom local storage user interface">
+                    <div class="challenge-card-top">
+                        <span class="challenge-track-label development-label">
+              <i class="fas fa-code"></i>
+              Web Development
+            </span>
+
+                        <span class="challenge-difficulty advanced-label">Advanced</span>
+                    </div>
+
+                    <div class="challenge-card-icon development-card-icon">
+                        <i class="fas fa-list-check"></i>
+                    </div>
+
+                    <h3>Interactive Task Manager</h3>
+
+                    <p class="challenge-card-description">
+                        Develop a task management application that allows users to add, complete, delete, and organize their daily activities.
+                    </p>
+
+                    <div class="challenge-card-outcome">
+                        <span>EXPECTED OUTCOME</span>
+
+                        <p>
+                            A functional task management application with interactive features and saved tasks.
+                        </p>
+                    </div>
+
+                    <div class="challenge-card-footer">
+                        <span>
+              <i class="far fa-clock"></i>
+              6–8 Hours
+            </span>
+
+                        <button type="button" class="challenge-view-button" data-challenge="taskmanager">
+              View Challenge
+
+              <i class="fas fa-arrow-right"></i>
+            </button>
+                    </div>
+                </article>
             </div>
-          </div>
+
+            <!-- NO RESULTS MESSAGE -->
+
+            <div class="challenge-empty-state" id="challenge-empty-state" hidden="hidden">
+                <div class="challenge-empty-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+
+                <h3>No Challenges Found</h3>
+
+                <p>
+                    We couldn't find any challenges matching your search or selected filters.
+                </p>
+
+                <button type="button" id="challenge-empty-reset" class="btn btn-primary">Reset Filters</button>
+            </div>
         </div>
-      </section>
-    </main>
+    </section>
+
+    <!-- ================= CALL TO ACTION ================= -->
+
+    <section class="challenge-cta">
+        <div class="container">
+            <div class="challenge-cta-content">
+                <span class="challenge-cta-eyebrow">
+          <i class="fas fa-rocket"></i>
+          YOUR NEXT STEP STARTS HERE
+        </span>
+
+                <h2>
+                    Ready to Put Your
+
+                    <span>Skills to Work?</span>
+                </h2>
+
+                <p>
+                    Every challenge is an opportunity to practise, improve, and demonstrate your abilities. Start building your practical experience today.
+                </p>
+
+                <div class="challenge-cta-actions">
+                    <a href="tasks.html" class="btn btn-light">
+            Explore Internship Tasks
+
+            <i class="fas fa-arrow-right"></i>
+          </a>
+
+                    <a href="programs.html" class="btn challenge-cta-outline">Explore Programs</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ================= CHALLENGE DETAILS MODAL ================= -->
 
-    <div class="challenge-modal" id="challenge-modal" aria-hidden="true" hidden>
-      <div class="challenge-modal-overlay" data-close-modal></div>
+    </main>
 
-      <div
-        class="challenge-modal-content"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="challenge-modal-title"
-        tabindex="-1"
-      >
-        <div class="challenge-modal-header">
-          <div>
-            <span class="challenge-modal-eyebrow"> CHALLENGE DETAILS </span>
+    <div class="challenge-modal" id="challenge-modal" aria-hidden="true" hidden="hidden">
+        <div class="challenge-modal-overlay" data-close-modal="data-close-modal"></div>
 
-            <h2 id="challenge-modal-title">Challenge Title</h2>
-          </div>
+        <div class="challenge-modal-content" role="dialog" aria-modal="true" aria-labelledby="challenge-modal-title" tabindex="-1">
+            <div class="challenge-modal-header">
+                <div>
+                    <span class="challenge-modal-eyebrow">CHALLENGE DETAILS</span>
 
-          <button
-            type="button"
-            class="challenge-modal-close"
-            id="challenge-modal-close"
-            aria-label="Close challenge details"
-          >
-            <i class="fas fa-times"></i>
-          </button>
+                    <h2 id="challenge-modal-title">Challenge Title</h2>
+                </div>
+
+                <button type="button" class="challenge-modal-close" id="challenge-modal-close" aria-label="Close challenge details">
+          <i class="fas fa-times"></i>
+        </button>
+            </div>
+
+            <div class="challenge-modal-meta">
+                <span id="challenge-modal-track"></span>
+                <span id="challenge-modal-difficulty"></span>
+
+                <span id="challenge-modal-time">
+          <i class="far fa-clock"></i>
+          Estimated time
+        </span>
+            </div>
+
+            <div class="challenge-modal-body">
+                <div class="challenge-detail-block">
+                    <h3>
+                        <i class="fas fa-bullseye"></i> Challenge Objective
+                    </h3>
+
+                    <p id="challenge-modal-objective"></p>
+                </div>
+
+                <div class="challenge-detail-block">
+                    <h3>
+                        <i class="fas fa-lightbulb"></i> Skills Required
+                    </h3>
+
+                    <ul id="challenge-modal-skills"></ul>
+                </div>
+
+                <div class="challenge-detail-block">
+                    <h3>
+                        <i class="fas fa-toolbox"></i> Suggested Tools
+                    </h3>
+
+                    <div class="challenge-modal-tags" id="challenge-modal-tools"></div>
+                </div>
+
+                <div class="challenge-detail-block">
+                    <h3>
+                        <i class="fas fa-file-alt"></i> What You Need to Produce
+                    </h3>
+
+                    <p id="challenge-modal-deliverable"></p>
+                </div>
+
+                <div class="challenge-detail-block challenge-detail-result">
+                    <h3>
+                        <i class="fas fa-trophy"></i> Expected Result
+                    </h3>
+
+                    <p id="challenge-modal-result"></p>
+                </div>
+            </div>
+
+            <div class="challenge-modal-footer">
+                <button type="button" class="btn btn-primary" id="challenge-modal-done">
+          Got It
+
+          <i class="fas fa-check"></i>
+        </button>
+            </div>
         </div>
-
-        <div class="challenge-modal-meta">
-          <span id="challenge-modal-track"></span>
-
-          <span id="challenge-modal-difficulty"></span>
-
-          <span id="challenge-modal-time">
-            <i class="far fa-clock"></i>
-            Estimated time
-          </span>
-        </div>
-
-        <div class="challenge-modal-body">
-          <div class="challenge-detail-block">
-            <h3>
-              <i class="fas fa-bullseye"></i>
-              Challenge Objective
-            </h3>
-
-            <p id="challenge-modal-objective"></p>
-          </div>
-
-          <div class="challenge-detail-block">
-            <h3>
-              <i class="fas fa-lightbulb"></i>
-              Skills Required
-            </h3>
-
-            <ul id="challenge-modal-skills"></ul>
-          </div>
-
-          <div class="challenge-detail-block">
-            <h3>
-              <i class="fas fa-toolbox"></i>
-              Suggested Tools
-            </h3>
-
-            <div class="challenge-modal-tags" id="challenge-modal-tools"></div>
-          </div>
-
-          <div class="challenge-detail-block">
-            <h3>
-              <i class="fas fa-file-alt"></i>
-              What You Need to Produce
-            </h3>
-
-            <p id="challenge-modal-deliverable"></p>
-          </div>
-
-          <div class="challenge-detail-block challenge-detail-result">
-            <h3>
-              <i class="fas fa-trophy"></i>
-              Expected Result
-            </h3>
-
-            <p id="challenge-modal-result"></p>
-          </div>
-        </div>
-
-        <div class="challenge-modal-footer">
-          <button
-            type="button"
-            class="btn btn-primary"
-            id="challenge-modal-done"
-          >
-            Got It
-            <i class="fas fa-check"></i>
-          </button>
-        </div>
-      </div>
     </div>
 
     <!-- ================= FOOTER ================= -->
 
     <footer class="footer challenge-footer">
-      <div class="container">
-        <div class="footer-main">
-          <!-- FOOTER BRAND -->
+        <div class="container">
+            <div class="footer-main">
+                <!-- FOOTER BRAND -->
 
-          <div class="footer-brand">
-            <a
-              href="index.html"
-              class="logo footer-logo"
-              aria-label="TechBridge homepage"
-            >
-              <img
-                src="images/TechBridge Logo_ Bridging Digital Learning.png"
-                alt="TechBridge - Bridging Digital Learning"
-                class="logo-image"
-              />
-            </a>
+                <div class="footer-brand">
+                    <a href="index.html" class="logo footer-logo" aria-label="TechBridge homepage">
+                        <img src="images/TechBridge Logo_ Bridging Digital Learning.png" alt="TechBridge - Bridging Digital Learning" class="logo-image">
+                    </a>
 
-            <p>
-              Bridging Learning to Real-World Experience. Empowering individuals
-              with practical skills for the future.
-            </p>
-          </div>
+                    <p>
+                        Bridging Learning to Real-World Experience. Empowering individuals with practical skills for the future.
+                    </p>
+                </div>
 
-          <!-- EXPLORE LINKS -->
+                <!-- EXPLORE LINKS -->
 
-          <div class="footer-column">
-            <h4>Explore</h4>
+                <div class="footer-column">
+                    <h4>Explore</h4>
 
-            <a href="index.html">Home</a>
+                    <a href="index.html">Home</a>
 
-            <a href="index.html#about">About Us</a>
+                    <a href="index.html#about">About Us</a>
 
-            <a href="programs.html">Our Programs</a>
+                    <a href="programs.html">Our Programs</a>
 
-            <a href="tasks.html">Internship Tasks</a>
+                    <a href="tasks.html">Internship Tasks</a>
 
-            <a href="roadmap.html">Learning Roadmap</a>
+                    <a href="roadmap.html">Learning Roadmap</a>
 
-            <a href="challenges.html">Challenge Hub</a>
-          </div>
+                    <a href="challenges.html">Challenge Hub</a>
+                </div>
 
-          <!-- GET STARTED LINKS -->
+                <!-- GET STARTED LINKS -->
 
-          <div class="footer-column">
-            <h4>Get Started</h4>
+                <div class="footer-column">
+                    <h4>Get Started</h4>
 
-            <a href="index.html#apply">Apply Now</a>
+                    <a href="index.html#apply">Apply Now</a>
 
-            <a href="index.html#internship">Internship</a>
+                    <a href="index.html#internship">Internship</a>
 
-            <a href="index.html#contact">Contact Us</a>
+                    <a href="index.html#contact">Contact Us</a>
 
-            <a href="programs.html">Explore Programs</a>
-          </div>
+                    <a href="programs.html">Explore Programs</a>
+                </div>
 
-          <!-- SOCIAL LINKS -->
+                <!-- SOCIAL LINKS -->
 
-          <div class="footer-column">
-            <h4>Connect</h4>
+                <div class="footer-column">
+                    <h4>Connect</h4>
 
-            <a href="mailto:techbridgebaslink@gmail.com"> Email Us </a>
+                    <a href="mailto:techbridgebaslink@gmail.com">Email Us</a>
 
-            <a
-              href="https://www.linkedin.com/company/techbridge-services/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-            </a>
+                    <a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 
-            <a
-              href="https://www.facebook.com/p/Baselink-Services-100066771475783/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Facebook
-            </a>
-          </div>
+                    <a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </div>
+            </div>
+
+            <!-- COPYRIGHT -->
+
+            <div class="footer-bottom">
+                <p>
+                    &copy;
+
+                    <span id="challenge-current-year"></span> TechBridge by Baselink Services Limited. All rights reserved.
+                </p>
+
+                <a href="#top">
+          Back to top
+
+          <i class="fas fa-arrow-up"></i>
+        </a>
+            </div>
         </div>
-
-        <!-- COPYRIGHT -->
-
-        <div class="footer-bottom">
-          <p>
-            &copy; <span id="challenge-current-year"></span>
-            TechBridge by Baselink Services Limited. All rights reserved.
-          </p>
-
-          <a href="#top">
-            Back to top
-            <i class="fas fa-arrow-up"></i>
-          </a>
-        </div>
-      </div>
     </footer>
 
     <!-- ================= JAVASCRIPT ================= -->
 
-    <script src="challenges.js" defer></script>
-  </body>
+    <script src="challenges.js" defer="defer"></script>
+</body>
+
 </html>
