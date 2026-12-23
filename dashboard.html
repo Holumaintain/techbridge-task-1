@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TechBridge Intern Dashboard — track your internship progress, manage tasks and explore modern web technologies.">
+
+    <meta name="theme-color" content="#101d35">
+
+    <title>Intern Dashboard | TechBridge</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Shared Website Styles -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page">
+    <!-- WEBSITE NAVIGATION -->
+
+    <header class="header dashboard-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="TechBridge Home">
+                <img src="images/TechBridge Logo_ Bridging Digital Learning.png" alt="TechBridge - Bridging Learning to Real-World Experience" class="logo-image">
+            </a>
+
+            <button class="menu-toggle" id="dashboard-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="dashboard-nav-links">
+                <i
+                    class="fas fa-bars"
+                    aria-hidden="true"
+                ></i>
+            </button>
+
+            <ul class="nav-links" id="dashboard-nav-links">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="programs.html">Programs</a>
+                </li>
+
+                <li>
+                    <a href="tasks.html">Tasks</a>
+                </li>
+
+                <li>
+                    <a href="roadmap.html">Roadmap</a>
+                </li>
+
+                <li>
+                    <a href="challenges.html">Challenges</a>
+                </li>
+
+                <li>
+                    <a href="dashboard.html" class="active" aria-current="page">Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="index.html#contact">Contact</a>
+                </li>
+                <li>
+                    <a href="#apply" class="nav-cta">
+              Apply Now <i class="fa-solid fa-arrow-right"></i>
+            </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- DASHBOARD LAYOUT -->
+
+    <main class="dashboard-main">
+        <div class="dashboard-layout container">
+            <!-- DASHBOARD SIDEBAR -->
+
+            <aside class="dashboard-sidebar" id="dashboard-sidebar">
+                <div class="dashboard-profile">
+                    <div class="dashboard-avatar" aria-hidden="true">
+                        <span>C</span>
+                    </div>
+
+                    <div class="dashboard-profile-info">
+                        <h2 id="profile-name">Clement</h2>
+
+                        <p>Web Development Intern</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-sidebar-divider"></div>
+
+                <nav class="dashboard-side-navigation" aria-label="Dashboard navigation">
+                    <p class="dashboard-sidebar-heading">WORKSPACE</p>
+
+                    <a href="#dashboard-overview" class="dashboard-side-link active">
+                        <i class="fas fa-th-large" aria-hidden="true"></i>
+
+                        <span>Overview</span>
+                    </a>
+
+                    <a href="#internship-progress" class="dashboard-side-link">
+                        <i class="fas fa-chart-line" aria-hidden="true"></i>
+
+                        <span>My Progress</span>
+                    </a>
+
+                    <a href="#task-tracker" class="dashboard-side-link">
+                        <i class="fas fa-tasks" aria-hidden="true"></i>
+
+                        <span>My Tasks</span>
+                    </a>
+
+                    <a href="#challenge-hub" class="dashboard-side-link">
+                        <i class="fas fa-lightbulb" aria-hidden="true"></i>
+
+                        <span>Challenges</span>
+                    </a>
+
+                    <a href="#technology-explorer" class="dashboard-side-link">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+
+                        <span>Technologies</span>
+                    </a>
+
+                    <div class="dashboard-sidebar-divider"></div>
+
+                    <p class="dashboard-sidebar-heading">PREFERENCES</p>
+
+                    <button class="dashboard-side-link dashboard-theme-toggle" id="dashboard-theme-toggle" type="button" aria-label="Switch dashboard theme">
+                        <i
+                            class="fas fa-moon"
+                            aria-hidden="true"
+                        ></i>
+
+                        <span>Dark Mode</span>
+                    </button>
+                </nav>
+
+                <div class="dashboard-sidebar-bottom">
+                    <div class="dashboard-sidebar-help">
+                        <div class="dashboard-help-icon">
+                            <i class="fas fa-headset" aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Need assistance?</h3>
+
+                        <p>
+                            Have questions about your internship? Get in touch with TechBridge.
+                        </p>
+
+                        <a href="index.html#contact">
+                            Contact Support
+
+                            <i
+                                class="fas fa-arrow-right"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- DASHBOARD CONTENT -->
+
+            <div class="dashboard-content">
+                <!-- Dashboard Top Bar -->
+
+                <div class="dashboard-topbar">
+                    <div class="dashboard-breadcrumb">
+                        <span>Workspace</span>
+
+                        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+
+                        <strong>Dashboard</strong>
+                    </div>
+
+                    <div class="dashboard-topbar-actions">
+                        <div class="dashboard-status-indicator">
+                            <span class="dashboard-status-dot"></span> Internship Active
+                        </div>
+
+                        <button class="dashboard-notification-button" id="dashboard-notification-button" type="button" aria-label="View notifications">
+                            <i
+                                class="far fa-bell"
+                                aria-hidden="true"
+                            ></i>
+
+                            <span
+                                class="dashboard-notification-count"
+                                id="dashboard-notification-count"
+                                hidden="hidden"
+                            >0</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- WELCOME SECTION -->
+
+                <section class="dashboard-welcome-section" id="dashboard-overview" aria-labelledby="dashboard-welcome-title">
+                    <div class="dashboard-welcome-content">
+                        <span class="dashboard-eyebrow">
+                            <i
+                                class="fas fa-hand-sparkles"
+                                aria-hidden="true"
+                            ></i>
+
+                            YOUR INTERN WORKSPACE
+                        </span>
+
+                        <h1 id="dashboard-welcome-title">
+                            Welcome back,
+
+                            <span id="welcome-intern-name">Clement</span> !
+                        </h1>
+
+                        <p class="dashboard-welcome-description">
+                            Keep building, keep learning and keep making progress. Your next step towards becoming a better developer starts here.
+                        </p>
+
+                        <div class="dashboard-welcome-meta">
+                            <span>
+                                <i
+                                    class="fas fa-code"
+                                    aria-hidden="true"
+                                ></i>
+
+                                Web Development Intern
+                            </span>
+
+                            <span class="dashboard-meta-divider"></span>
+
+                            <span class="dashboard-internship-status">
+                                <span class="dashboard-status-dot"></span> Status: In Progress
+                            </span>
+                        </div>
+
+                        <a href="#task-tracker" class="dashboard-primary-button">
+                            Continue My Tasks
+
+                            <i
+                                class="fas fa-arrow-right"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+                    </div>
+
+                    <div class="dashboard-welcome-decoration" aria-hidden="true">
+                        <div class="dashboard-welcome-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- INTERNSHIP PROGRESS -->
+
+                <section class="dashboard-progress-section" id="internship-progress" aria-labelledby="dashboard-progress-title">
+                    <div class="dashboard-section-heading">
+                        <div>
+                            <span class="dashboard-section-eyebrow">YOUR PERFORMANCE</span>
+
+                            <h2 id="dashboard-progress-title">Internship Progress</h2>
+
+                            <p>
+                                Monitor your progress throughout the internship.
+                            </p>
+                        </div>
+
+                        <span class="dashboard-progress-period">
+                            <i
+                                class="far fa-calendar-alt"
+                                aria-hidden="true"
+                            ></i>
+
+                            30-Day Internship
+                        </span>
+                    </div>
+
+                    <!-- Progress Summary Cards -->
+
+                    <div class="dashboard-stat-grid">
+                        <article class="dashboard-stat-card">
+                            <div class="dashboard-stat-icon total">
+                                <i class="fas fa-list-check" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <p>Total Tasks</p>
+
+                                <h3 id="dashboard-total-tasks">8</h3>
+
+                                <span>Assigned tasks</span>
+                            </div>
+                        </article>
+
+                        <article class="dashboard-stat-card">
+                            <div class="dashboard-stat-icon completed">
+                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <p>Completed</p>
+
+                                <h3 id="dashboard-completed-tasks">0</h3>
+
+                                <span>Tasks completed</span>
+                            </div>
+                        </article>
+
+                        <article class="dashboard-stat-card">
+                            <div class="dashboard-stat-icon remaining">
+                                <i class="fas fa-hourglass-half" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <p>Remaining</p>
+
+                                <h3 id="dashboard-remaining-tasks">8</h3>
+
+                                <span>Tasks left</span>
+                            </div>
+                        </article>
+
+                        <article class="dashboard-stat-card">
+                            <div class="dashboard-stat-icon percentage">
+                                <i class="fas fa-chart-pie" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <p>Overall Progress</p>
+
+                                <h3 id="dashboard-progress-percentage">0%</h3>
+
+                                <span>Completion rate</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Main Progress Bar -->
+
+                    <div class="dashboard-progress-card">
+                        <div class="dashboard-progress-card-header">
+                            <div>
+                                <h3>Overall Completion</h3>
+
+                                <p id="dashboard-progress-summary">
+                                    You have completed 0 out of 8 tasks.
+                                </p>
+                            </div>
+
+                            <strong id="dashboard-progress-label">0%</strong>
+                        </div>
+
+                        <div class="dashboard-progress-track" role="progressbar" id="dashboard-progress-bar" aria-label="Internship task completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                            <div class="dashboard-progress-fill" id="dashboard-progress-fill"></div>
+                        </div>
+
+                        <div class="dashboard-progress-footer">
+                            <span id="dashboard-progress-completed-label">0 of 8 tasks completed</span>
+
+                            <span id="dashboard-progress-remaining-label">8 tasks remaining</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TRACKER -->
+
+                <section class="dashboard-task-section" id="task-tracker" aria-labelledby="dashboard-task-title">
+                    <div class="dashboard-section-heading">
+                        <div>
+                            <span class="dashboard-section-eyebrow">YOUR LEARNING JOURNEY</span>
+
+                            <h2 id="dashboard-task-title">Internship Task Tracker</h2>
+
+                            <p>
+                                View your assigned tasks and update your progress.
+                            </p>
+                        </div>
+
+                        <a href="tasks.html" class="dashboard-text-link">
+                            View Task Page
+
+                            <i
+                                class="fas fa-arrow-up-right-from-square"
+                                aria-hidden="true"
+                            ></i>
+                        </a>
+                    </div>
+
+                    <!-- Task Search -->
+
+                    <div class="dashboard-task-toolbar">
+                        <div class="dashboard-task-search">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+
+                            <input type="search" id="dashboard-task-search" placeholder="Search internship tasks..." aria-label="Search internship tasks">
+
+                            <button type="button" id="dashboard-clear-search" class="dashboard-clear-search" aria-label="Clear task search" hidden="hidden">
+                                <i
+                                    class="fas fa-times"
+                                    aria-hidden="true"
+                                ></i>
+                            </button>
+                        </div>
+
+                        <!-- Task Filters -->
+
+                        <div class="dashboard-task-filters" id="dashboard-task-filters" role="group" aria-label="Filter tasks by status">
+                            <button type="button" class="dashboard-filter-button active" data-filter="all" aria-pressed="true">
+                                All
+
+                                <span id="dashboard-filter-all-count">8</span>
+                            </button>
+
+                            <button type="button" class="dashboard-filter-button" data-filter="completed" aria-pressed="false">Completed</button>
+
+                            <button type="button" class="dashboard-filter-button" data-filter="in-progress" aria-pressed="false">In Progress</button>
+
+                            <button type="button" class="dashboard-filter-button" data-filter="not-started" aria-pressed="false">Not Started</button>
+                        </div>
+                    </div>
+
+                    <!-- Task Cards Generated by JavaScript -->
+
+                    <div class="dashboard-task-grid" id="dashboard-task-grid" aria-live="polite" aria-busy="true">
+                        <p class="dashboard-loading-message">
+                            Loading your internship tasks...
+                        </p>
+                    </div>
+
+                    <!-- No Search / Filter Results -->
+
+                    <div class="dashboard-empty-state" id="dashboard-task-empty" hidden="hidden">
+                        <i class="fas fa-folder-open" aria-hidden="true"></i>
+
+                        <h3>No tasks found</h3>
+
+                        <p>
+                            No tasks match your current search or filter.
+                        </p>
+
+                        <button type="button" id="dashboard-reset-filters" class="dashboard-secondary-button">Reset Filters</button>
+                    </div>
+
+                    <!-- Continue Task -->
+
+                    <div class="dashboard-continue-card">
+                        <div class="dashboard-continue-icon">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                        </div>
+
+                        <div class="dashboard-continue-content">
+                            <span>KEEP MOVING FORWARD</span>
+
+                            <h3 id="dashboard-continue-title">Ready for your next task?</h3>
+
+                            <p id="dashboard-continue-description">
+                                Continue working on your current internship task.
+                            </p>
+                        </div>
+
+                        <button type="button" id="dashboard-continue-button" class="dashboard-primary-button">
+                            Continue Task
+
+                            <i
+                                class="fas fa-arrow-right"
+                                aria-hidden="true"
+                            ></i>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- INTERNSHIP COUNTDOWN -->
+
+                <section class="dashboard-countdown-section" aria-labelledby="dashboard-countdown-title">
+                    <div class="dashboard-countdown-card">
+                        <div class="dashboard-countdown-icon">
+                            <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                        </div>
+
+                        <div class="dashboard-countdown-content">
+                            <span class="dashboard-section-eyebrow">STAY ON TRACK</span>
+
+                            <h2 id="dashboard-countdown-title">Internship Countdown</h2>
+
+                            <p id="dashboard-countdown-message">
+                                Your internship deadline will appear here once configured.
+                            </p>
+                        </div>
+
+                        <div class="dashboard-countdown-display" id="dashboard-countdown" aria-live="polite">
+                            <div>
+                                <strong id="dashboard-countdown-days">--</strong>
+
+                                <span>Days</span>
+                            </div>
+
+                            <div>
+                                <strong id="dashboard-countdown-hours">--</strong>
+
+                                <span>Hours</span>
+                            </div>
+
+                            <div>
+                                <strong id="dashboard-countdown-minutes">--</strong>
+
+                                <span>Minutes</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CHALLENGE HUB CONNECTION -->
+
+                <section class="dashboard-challenge-section" id="challenge-hub" aria-labelledby="dashboard-challenge-title">
+                    <div class="dashboard-challenge-card">
+                        <div class="dashboard-challenge-content">
+                            <span class="dashboard-section-eyebrow">PRACTICE YOUR SKILLS</span>
+
+                            <h2 id="dashboard-challenge-title">
+                                Explore the TechBridge Challenge Hub
+                            </h2>
+
+                            <p>
+                                Take on practical challenges, improve your problem-solving skills and apply what you have learned during your internship.
+                            </p>
+
+                            <div class="dashboard-challenge-meta">
+                                <span>
+                                    <i
+                                        class="fas fa-layer-group"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    6 Challenges Available
+                                </span>
+
+                                <span>
+                                    <i
+                                        class="fas fa-code"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    2 Learning Tracks
+                                </span>
+                            </div>
+
+                            <a href="challenges.html" class="dashboard-primary-button">
+                                Explore Challenges
+
+                                <i
+                                    class="fas fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+                            </a>
+                        </div>
+
+                        <div class="dashboard-challenge-illustration" aria-hidden="true">
+                            <div class="dashboard-challenge-illustration-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+
+                            <span class="challenge-decoration decoration-one">
+                                <i class="fas fa-code"></i>
+                            </span>
+
+                            <span class="challenge-decoration decoration-two">
+                                <i class="fas fa-lightbulb"></i>
+                            </span>
+
+                            <span class="challenge-decoration decoration-three">
+                                <i class="fas fa-terminal"></i>
+                            </span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MODERN WEB TECHNOLOGIES -->
+
+                <section class="dashboard-technology-section" id="technology-explorer" aria-labelledby="dashboard-technology-title">
+                    <div class="dashboard-section-heading">
+                        <div>
+                            <span class="dashboard-section-eyebrow">EXPAND YOUR KNOWLEDGE</span>
+
+                            <h2 id="dashboard-technology-title">Modern Web Technologies</h2>
+
+                            <p>
+                                Explore the technologies used to build modern websites and complete web applications.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Technology Explorer Tabs -->
+
+                    <div class="dashboard-technology-tabs" id="dashboard-technology-tabs" role="tablist" aria-label="Explore web technologies">
+                        <button type="button" class="dashboard-technology-tab active" id="technology-tab-nextjs" data-technology="nextjs" role="tab" aria-selected="true" aria-controls="dashboard-technology-content">
+                            <i
+                                class="fas fa-layer-group"
+                                aria-hidden="true"
+                            ></i>
+
+                            Next.js
+                        </button>
+
+                        <button type="button" class="dashboard-technology-tab" id="technology-tab-vue" data-technology="vue" role="tab" aria-selected="false" aria-controls="dashboard-technology-content">
+                            <i
+                                class="fab fa-vuejs"
+                                aria-hidden="true"
+                            ></i>
+
+                            Vue.js
+                        </button>
+
+                        <button type="button" class="dashboard-technology-tab" id="technology-tab-angular" data-technology="angular" role="tab" aria-selected="false" aria-controls="dashboard-technology-content">
+                            <i
+                                class="fab fa-angular"
+                                aria-hidden="true"
+                            ></i>
+
+                            Angular
+                        </button>
+
+                        <button type="button" class="dashboard-technology-tab" id="technology-tab-backend" data-technology="backend" role="tab" aria-selected="false" aria-controls="dashboard-technology-content">
+                            <i
+                                class="fas fa-server"
+                                aria-hidden="true"
+                            ></i>
+
+                            Backend
+                        </button>
+                    </div>
+
+                    <!-- Technology Information Generated by JavaScript -->
+
+                    <div class="dashboard-technology-content" id="dashboard-technology-content" role="tabpanel" aria-labelledby="technology-tab-nextjs" aria-live="polite">
+                        <div class="dashboard-technology-loading">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+
+                            <p>
+                                Loading technology information...
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Backend Technology List -->
+
+                    <div class="dashboard-backend-section">
+                        <div class="dashboard-backend-heading">
+                            <div>
+                                <span class="dashboard-section-eyebrow">SERVER-SIDE DEVELOPMENT</span>
+
+                                <h3>Explore Backend Technologies</h3>
+
+                                <p>
+                                    Backend development handles the server-side operations that power a web application, including data processing, authentication, business logic and database communication.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-backend-grid">
+                            <article class="dashboard-backend-card">
+                                <div class="dashboard-backend-icon node">
+                                    <i class="fab fa-node-js" aria-hidden="true"></i>
+                                </div>
+
+                                <h4>Node.js</h4>
+
+                                <p>
+                                    A JavaScript runtime that allows developers to execute JavaScript outside the browser and build server-side applications.
+                                </p>
+                            </article>
+
+                            <article class="dashboard-backend-card">
+                                <div class="dashboard-backend-icon express">
+                                    <i class="fas fa-server" aria-hidden="true"></i>
+                                </div>
+
+                                <h4>Express.js</h4>
+
+                                <p>
+                                    A lightweight Node.js web framework used to build APIs, handle HTTP requests and create server-side routes.
+                                </p>
+                            </article>
+
+                            <article class="dashboard-backend-card">
+                                <div class="dashboard-backend-icon django">
+                                    <i class="fab fa-python" aria-hidden="true"></i>
+                                </div>
+
+                                <h4>Django</h4>
+
+                                <p>
+                                    A Python web framework that provides tools for building secure, structured and database-driven web applications.
+                                </p>
+                            </article>
+
+                            <article class="dashboard-backend-card">
+                                <div class="dashboard-backend-icon flask">
+                                    <i class="fas fa-flask" aria-hidden="true"></i>
+                                </div>
+
+                                <h4>Flask</h4>
+
+                                <p>
+                                    A lightweight Python web framework suitable for building APIs and flexible web applications.
+                                </p>
+                            </article>
+
+                            <article class="dashboard-backend-card">
+                                <div class="dashboard-backend-icon laravel">
+                                    <i class="fab fa-laravel" aria-hidden="true"></i>
+                                </div>
+
+                                <h4>Laravel</h4>
+
+                                <p>
+                                    A PHP framework that simplifies routing, authentication, database operations and application development.
+                                </p>
+                            </article>
+
+                            <article class="dashboard-backend-card">
+                                <div class="dashboard-backend-icon dotnet">
+                                    <i class="fab fa-microsoft" aria-hidden="true"></i>
+                                </div>
+
+                                <h4>.NET</h4>
+
+                                <p>
+                                    Microsoft's development platform for building web applications, APIs and enterprise software using C# and other supported languages.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- PROFILE SECTION -->
+
+                <section class="dashboard-profile-section" id="dashboard-profile" aria-labelledby="dashboard-profile-title">
+                    <div class="dashboard-section-heading">
+                        <div>
+                            <span class="dashboard-section-eyebrow">YOUR INFORMATION</span>
+
+                            <h2 id="dashboard-profile-title">Intern Profile</h2>
+
+                            <p>
+                                Your current internship profile and learning track.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-profile-card">
+                        <div class="dashboard-profile-card-avatar">C</div>
+
+                        <div class="dashboard-profile-card-details">
+                            <h3 id="dashboard-profile-card-name">Clement</h3>
+
+                            <p>Web Development Intern</p>
+
+                            <div class="dashboard-profile-tags">
+                                <span>
+                                    <i
+                                        class="fas fa-code"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    Web Development
+                                </span>
+
+                                <span>
+                                    <i
+                                        class="fas fa-circle"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    In Progress
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- DASHBOARD FOOTER -->
+
+                <div class="dashboard-content-footer">
+                    <p>
+                        Keep learning. Keep building. Keep growing.
+                    </p>
+
+                    <span>TechBridge Intern Dashboard</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- TASK DETAILS MODAL -->
+
+    <div class="dashboard-modal-overlay" id="dashboard-task-modal" aria-hidden="true" hidden="hidden">
+        <div class="dashboard-modal" role="dialog" aria-modal="true" aria-labelledby="dashboard-modal-title" aria-describedby="dashboard-modal-description">
+            <div class="dashboard-modal-header">
+                <div>
+                    <span class="dashboard-modal-eyebrow">INTERNSHIP TASK DETAILS</span>
+
+                    <h2 id="dashboard-modal-title">Task Details</h2>
+                </div>
+
+                <button type="button" class="dashboard-modal-close" id="dashboard-modal-close" aria-label="Close task details">
+                    <i
+                        class="fas fa-times"
+                        aria-hidden="true"
+                    ></i>
+                </button>
+            </div>
+
+            <div class="dashboard-modal-body">
+                <div class="dashboard-modal-task-number" id="dashboard-modal-task-number">TASK 01</div>
+
+                <h3 id="dashboard-modal-task-title">Task Title</h3>
+
+                <span class="dashboard-modal-task-status" id="dashboard-modal-task-status">Not Started</span>
+
+                <p id="dashboard-modal-description">
+                    Task description will appear here.
+                </p>
+
+                <div class="dashboard-modal-information">
+                    <div>
+                        <span>Task Difficulty</span>
+
+                        <strong id="dashboard-modal-difficulty">Beginner</strong>
+                    </div>
+
+                    <div>
+                        <span>Internship Track</span>
+
+                        <strong>Web Development</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-modal-footer">
+                <button type="button" class="dashboard-secondary-button" id="dashboard-modal-close-footer">Close</button>
+
+                <button type="button" class="dashboard-primary-button" id="dashboard-modal-complete-button">
+                    Mark as Completed
+
+                    <i
+                        class="fas fa-check"
+                        aria-hidden="true"
+                    ></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION / TOAST -->
+
+    <div class="dashboard-toast" id="dashboard-toast" role="status" aria-live="polite" aria-atomic="true" hidden="hidden">
+        <span class="dashboard-toast-icon">
+            <i
+                class="fas fa-check-circle"
+                aria-hidden="true"
+            ></i>
+        </span>
+
+        <div class="dashboard-toast-content">
+            <strong id="dashboard-toast-title">Task Updated</strong>
+
+            <p id="dashboard-toast-message">
+                Your task status has been updated.
+            </p>
+        </div>
+
+        <button type="button" id="dashboard-toast-close" aria-label="Dismiss notification">
+            <i
+                class="fas fa-times"
+                aria-hidden="true"
+            ></i>
+        </button>
+    </div>
+
+    <!-- COMPLETION CELEBRATION -->
+
+    <div class="dashboard-celebration-overlay" id="dashboard-celebration" aria-hidden="true" hidden="hidden">
+        <div class="dashboard-celebration-card" role="dialog" aria-modal="true" aria-labelledby="dashboard-celebration-title">
+            <div class="dashboard-celebration-icon">
+                <i class="fas fa-trophy" aria-hidden="true"></i>
+            </div>
+
+            <span>MISSION ACCOMPLISHED</span>
+
+            <h2 id="dashboard-celebration-title">Congratulations, Clement!</h2>
+
+            <p>
+                You have completed all eight internship tasks. Your dedication and hard work have brought you this far. Keep building and keep growing!
+            </p>
+
+            <button type="button" class="dashboard-primary-button" id="dashboard-celebration-close">
+                Continue
+
+                <i
+                    class="fas fa-arrow-right"
+                    aria-hidden="true"
+                ></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- WEBSITE FOOTER -->
+
+    <footer class="footer">
+        <div class="footer-main container">
+            <div class="footer-brand">
+                <a href="index.html" aria-label="TechBridge Home">
+                    <img src="images/TechBridge Logo_ Bridging Digital Learning.png" alt="TechBridge Logo" class="footer-logo">
+                </a>
+
+                <p>
+                    Bridging Learning to Real-World Experience. Empowering learners with practical skills, real projects and opportunities.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explore</h4>
+
+                <a href="index.html">Home</a>
+
+                <a href="programs.html">Programs</a>
+
+                <a href="tasks.html">Internship Tasks</a>
+
+                <a href="roadmap.html">Internship Roadmap</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Internship</h4>
+
+                <a href="dashboard.html">Intern Dashboard</a>
+
+                <a href="challenges.html">Challenge Hub</a>
+
+                <a href="index.html#about">About TechBridge</a>
+
+                <a href="index.html#contact">Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Connect With Us</h4>
+
+                <a href="mailto:techbridgebaslink@gmail.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i> Email Us
+                </a>
+
+                <a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook" aria-hidden="true"></i> Facebook
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy;
+
+                <span id="dashboard-current-year">2026</span> TechBridge by Baselink Services Limited. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Dashboard JavaScript -->
+
+    <script src="dashboard.js" defer="defer"></script>
+</body>
+
+</html>
