@@ -6249,6 +6249,65 @@ ul {
     gap: 15px;
 }
 
+
+/* Backend API connection status */
+
+.dashboard-backend-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 11px;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    background: var(--white);
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.dashboard-backend-status-dot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #f59e0b;
+}
+
+.dashboard-backend-status[data-status="connected"] {
+    color: #15803d;
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.dashboard-backend-status[data-status="connected"] .dashboard-backend-status-dot {
+    background: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+.dashboard-backend-status[data-status="offline"] {
+    color: #b91c1c;
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.dashboard-backend-status[data-status="offline"] .dashboard-backend-status-dot {
+    background: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12);
+}
+
+.dashboard-backend-status[data-status="checking"] .dashboard-backend-status-dot {
+    background: #f59e0b;
+    animation: dashboard-backend-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes dashboard-backend-pulse {
+    50% {
+        opacity: 0.35;
+    }
+}
+
 .dashboard-status-indicator,
 .dashboard-internship-status {
     display: inline-flex;

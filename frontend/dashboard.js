@@ -1,23 +1,32 @@
 document.addEventListener("DOMContentLoaded", () => {
             "use strict";
 
-            /* DASHBOARD CONFIGURATION */
+            /* =========================================================
+               DASHBOARD CONFIGURATION
+            ========================================================= */
 
             const INTERN_NAME = "Clement";
             const INTERN_TRACK = "Web Development";
-
-            // Set this to the actual internship end date when confirmed.
-            // Format: "2027-01-15T23:59:00"
             const INTERNSHIP_END_DATE = null;
 
+            const API_BASE_URL = window.location.port === "8090" ?
+                `${window.location.protocol}//${window.location.hostname}:3000/api` :
+                "/api";
             const TASK_STORAGE_KEY = "techbridge_dashboard_tasks";
             const THEME_STORAGE_KEY = "techbridge_dashboard_theme";
+
+            const validStatuses = [
+                "not-started",
+                "in-progress",
+                "completed"
+            ];
 
             const initialTasks = [{
                     id: 1,
                     title: "Internship Task 1",
                     description: "View the first assigned Web Development internship task, review its requirements and complete the practical activities.",
                     difficulty: "Beginner",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-1"
                 },
                 {
@@ -25,6 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     title: "Internship Task 2",
                     description: "Continue your Web Development learning journey by completing the second assigned internship task.",
                     difficulty: "Beginner",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-2"
                 },
                 {
@@ -32,6 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     title: "Internship Task 3",
                     description: "Work through the third assigned internship task and apply the concepts covered in your practical training.",
                     difficulty: "Intermediate",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-3"
                 },
                 {
@@ -39,6 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     title: "Internship Task 4",
                     description: "Complete the fourth assigned task and strengthen your practical Web Development skills.",
                     difficulty: "Intermediate",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-4"
                 },
                 {
@@ -46,6 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     title: "Internship Task 5",
                     description: "Review the fifth task requirements and demonstrate your understanding through practical implementation.",
                     difficulty: "Intermediate",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-5"
                 },
                 {
@@ -53,6 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     title: "Internship Task 6",
                     description: "Complete the sixth internship task and continue building your technical experience.",
                     difficulty: "Intermediate",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-6"
                 },
                 {
@@ -60,6 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     title: "Internship Task 7",
                     description: "Apply your accumulated knowledge to the seventh assigned Web Development task.",
                     difficulty: "Intermediate",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-7"
                 },
                 {
@@ -67,11 +82,14 @@ document.addEventListener("DOMContentLoaded", () => {
                     title: "Internship Task 8",
                     description: "Complete your final assigned internship task and review the progress you have made.",
                     difficulty: "Advanced",
+                    category: INTERN_TRACK,
                     link: "tasks.html#task-8"
                 }
             ];
 
-            const validStatuses = ["not-started", "in-progress", "completed"];
+            /* =========================================================
+               DASHBOARD STATE
+            ========================================================= */
 
             let tasks = loadTasks();
             let activeFilter = "all";
@@ -80,8 +98,11 @@ document.addEventListener("DOMContentLoaded", () => {
             let toastTimeout = null;
             let countdownInterval = null;
             let lastFocusedElement = null;
+            let taskUpdateInProgress = false;
 
-            /* ELEMENT REFERENCES */
+            /* =========================================================
+               ELEMENT REFERENCES
+            ========================================================= */
 
             const getElement = (id) => document.getElementById(id);
 
@@ -110,6 +131,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 taskEmpty: getElement("dashboard-task-empty"),
                 resetFilters: getElement("dashboard-reset-filters"),
 
+                backendStatus: getElement("dashboard-backend-status"),
+                backendStatusText: getElement("dashboard-backend-status-text"),
+
                 continueTitle: getElement("dashboard-continue-title"),
                 continueDescription: getElement("dashboard-continue-description"),
                 continueButton: getElement("dashboard-continue-button"),
@@ -125,7 +149,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 modalTaskNumber: getElement("dashboard-modal-task-number"),
                 modalStatus: getElement("dashboard-modal-task-status"),
                 modalDescription: getElement("dashboard-modal-description"),
+                modalObjective: getElement("dashboard-modal-objective"),
+                modalObjectiveText: getElement("dashboard-modal-objective-text"),
                 modalDifficulty: getElement("dashboard-modal-difficulty"),
+                modalTrack: getElement("dashboard-modal-track"),
+                modalDay: getElement("dashboard-modal-day"),
                 modalCompleteButton: getElement("dashboard-modal-complete-button"),
                 modalClose: getElement("dashboard-modal-close"),
                 modalCloseFooter: getElement("dashboard-modal-close-footer"),
@@ -151,7 +179,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 profileCardName: getElement("dashboard-profile-card-name")
             };
 
-            /* LOCAL STORAGE */
+            /* =========================================================
+               LOCAL STORAGE
+            ========================================================= */
 
             function loadTasks() {
                 let savedTasks = [];
@@ -168,7 +198,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 return initialTasks.map((task) => {
                     const savedTask = Array.isArray(savedTasks) ?
-                        savedTasks.find((item) => item.id === task.id) :
+                        savedTasks.find((item) => Number(item.id) === task.id) :
                         null;
 
                     const savedStatus = savedTask?.status;
@@ -202,7 +232,120 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            /* HELPERS */
+            /* =========================================================
+               BACKEND API INTEGRATION
+            ========================================================= */
+
+            function setBackendStatus(status) {
+                if (!elements.backendStatus || !elements.backendStatusText) {
+                    return;
+                }
+
+                const messages = {
+                    checking: "Checking backend...",
+                    connected: "Backend: Connected",
+                    offline: "Backend: Offline"
+                };
+
+                elements.backendStatus.dataset.status = status;
+                elements.backendStatusText.textContent =
+                    messages[status] || messages.offline;
+            }
+
+            function mapApiTask(apiTask) {
+                return {
+                    id: Number(apiTask.id),
+                    title: String(apiTask.title || "Untitled Task"),
+                    day: apiTask.day || "Not scheduled",
+                    description: String(apiTask.description || ""),
+                    objective: String(apiTask.objective || ""),
+                    difficulty: String(apiTask.difficulty || "Beginner"),
+                    category: String(apiTask.category || INTERN_TRACK),
+                    status: validStatuses.includes(apiTask.status) ?
+                        apiTask.status : "not-started",
+                    link: String(
+                        apiTask.link || `tasks.html#task-${apiTask.id}`
+                    ).replace("../frontend/", "")
+                };
+            }
+
+            async function loadTasksFromAPI() {
+                setBackendStatus("checking");
+
+                if (elements.taskGrid) {
+                    elements.taskGrid.setAttribute("aria-busy", "true");
+                }
+
+                try {
+                    const response = await fetch(`${API_BASE_URL}/tasks`);
+
+                    if (!response.ok) {
+                        throw new Error(
+                            `Server returned HTTP ${response.status}`
+                        );
+                    }
+
+                    const result = await response.json();
+
+                    if (!result.success || !Array.isArray(result.data)) {
+                        throw new Error("The API returned an invalid task response.");
+                    }
+
+                    tasks = result.data.map(mapApiTask);
+
+                    saveTasks();
+                    renderTasks();
+                    updateProgress(false);
+
+                    setBackendStatus("connected");
+
+                    console.info(
+                        `TechBridge API: Successfully loaded ${tasks.length} tasks.`
+                    );
+
+                } catch (error) {
+                    console.error("Could not load tasks from API:", error);
+
+                    setBackendStatus("offline");
+
+                    renderTasks();
+                    updateProgress(false);
+
+                    showToast(
+                        "Backend Unavailable",
+                        "The API could not be reached. Showing locally available tasks."
+                    );
+
+                } finally {
+                    if (elements.taskGrid) {
+                        elements.taskGrid.setAttribute("aria-busy", "false");
+                    }
+                }
+            }
+
+            async function fetchTaskFromAPI(taskId) {
+                const response = await fetch(
+                    `${API_BASE_URL}/tasks/${Number(taskId)}`
+                );
+
+                if (!response.ok) {
+                    throw new Error(
+                        `Could not retrieve task. HTTP ${response.status}`
+                    );
+                }
+
+                const result = await response.json();
+
+                if (!result.success || !result.data) {
+                    throw new Error("The API returned invalid task details.");
+                }
+
+                return mapApiTask(result.data);
+            }
+
+            /* =========================================================
+               GENERAL HELPERS
+            ========================================================= */
 
             function escapeHTML(value) {
                 return String(value).replace(/[&<>"']/g, (character) => {
@@ -252,7 +395,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 };
             }
 
-            /* INTERN PROFILE */
+            /* =========================================================
+               INTERN PROFILE
+            ========================================================= */
 
             function setupProfile() {
                 if (elements.welcomeName) {
@@ -268,7 +413,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            /* TASK CARD GENERATION */
+            /* =========================================================
+               TASK CARD GENERATION
+            ========================================================= */
 
             function createTaskCard(task) {
                 const statusLabel = getStatusLabel(task.status);
@@ -319,7 +466,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
                         <span>
                             <i class="fas fa-code" aria-hidden="true"></i>
-                            Web Development
+                            ${escapeHTML(task.category || INTERN_TRACK)}
                         </span>
 
                     </div>
@@ -379,13 +526,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 if (filteredTasks.length === 0) {
                     elements.taskGrid.innerHTML = "";
-                    elements.taskEmpty.hidden = false;
+
+                    if (elements.taskEmpty) {
+                        elements.taskEmpty.hidden = false;
+                    }
                 } else {
                     elements.taskGrid.innerHTML = filteredTasks
                         .map(createTaskCard)
                         .join("");
 
-                    elements.taskEmpty.hidden = true;
+                    if (elements.taskEmpty) {
+                        elements.taskEmpty.hidden = true;
+                    }
                 }
 
                 elements.taskGrid.setAttribute("aria-busy", "false");
@@ -393,7 +545,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 updateFilterCounts();
             }
 
-            /* TASK FILTERS AND SEARCH */
+            /* =========================================================
+               TASK FILTERS AND SEARCH
+            ========================================================= */
 
             function updateFilterCounts() {
                 if (!elements.taskFilters) {
@@ -421,7 +575,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     );
 
                     if (countElement) {
-                        countElement.textContent = count;
+                        countElement.textContent = count ?? 0;
                     }
 
                     button.setAttribute(
@@ -475,16 +629,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 if (elements.clearSearch) {
                     elements.clearSearch.addEventListener("click", () => {
-                        elements.taskSearch.value = "";
+                        if (elements.taskSearch) {
+                            elements.taskSearch.value = "";
+                            elements.taskSearch.focus();
+                        }
+
                         elements.clearSearch.hidden = true;
 
                         renderTasks();
-                        elements.taskSearch.focus();
                     });
                 }
 
                 if (elements.resetFilters) {
-                    elements.resetFilters.addEventListener("click", resetFilters);
+                    elements.resetFilters.addEventListener(
+                        "click",
+                        resetFilters
+                    );
                 }
             }
 
@@ -502,7 +662,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 renderTasks();
             }
 
-            /* LIVE PROGRESS UPDATES */
+            /* =========================================================
+               LIVE PROGRESS UPDATES
+            ========================================================= */
 
             function updateProgress(allowCelebration = false) {
                 const counts = getTaskCounts();
@@ -568,7 +730,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            /* CONTINUE TASK */
+            /* =========================================================
+               CONTINUE TASK
+            ========================================================= */
 
             function getNextTask() {
                 return tasks.find(
@@ -581,7 +745,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 if (!elements.continueTitle ||
                     !elements.continueDescription ||
-                    !elements.continueButton) {
+                    !elements.continueButton
+                ) {
                     return;
                 }
 
@@ -597,7 +762,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 <i class="fas fa-arrow-right" aria-hidden="true"></i>
             `;
 
-                    elements.continueButton.dataset.destination = "challenges.html";
+                    elements.continueButton.dataset.destination =
+                        "challenges.html";
 
                     return;
                 }
@@ -633,52 +799,110 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
             }
 
-            /* TASK STATUS MANAGEMENT */
+            /* =========================================================
+               TASK STATUS MANAGEMENT
+            ========================================================= */
 
-            function updateTaskStatus(taskId, newStatus) {
+            async function updateTaskStatus(taskId, newStatus) {
                 const task = tasks.find(
                     (item) => item.id === Number(taskId)
                 );
 
-                if (!task || !validStatuses.includes(newStatus)) {
-                    return;
-                }
-
-                const previousStatus = task.status;
-
-                if (previousStatus === newStatus) {
-                    return;
-                }
-
-                task.status = newStatus;
-
-                saveTasks();
-                renderTasks();
-                updateProgress(true);
-
-                if (newStatus === "completed") {
-                    showToast(
-                        "Task Completed!",
-                        `${task.title} has been marked as completed.`
-                    );
-                } else if (newStatus === "in-progress") {
-                    showToast(
-                        "Task Updated",
-                        `${task.title} is now in progress.`
-                    );
-                } else {
-                    showToast(
-                        "Task Reopened",
-                        `${task.title} has been moved to Not Started.`
-                    );
-                }
-
-                if (
-                    elements.modal &&
-                    !elements.modal.hidden &&
-                    Number(elements.modal.dataset.taskId) === task.id
+                if (!task ||
+                    !validStatuses.includes(newStatus) ||
+                    task.status === newStatus ||
+                    taskUpdateInProgress
                 ) {
-                    populateModal(task);
+                    return;
+                }
+
+                taskUpdateInProgress = true;
+
+                const buttons = elements.taskGrid ?
+                    elements.taskGrid.querySelectorAll(
+                        `[data-action="toggle"][data-task-id="${task.id}"]`
+                    ) : [];
+
+                buttons.forEach((button) => {
+                    button.disabled = true;
+                });
+
+                if (elements.modalCompleteButton) {
+                    elements.modalCompleteButton.disabled = true;
+                }
+
+                try {
+                    const response = await fetch(
+                        `${API_BASE_URL}/tasks/${task.id}`, {
+                            method: "PUT",
+                            headers: {
+                                "Content-Type": "application/json"
+                            },
+                            body: JSON.stringify({
+                                status: newStatus
+                            })
+                        }
+                    );
+
+                    const result = await response.json();
+
+                    if (!response.ok || !result.success || !result.data) {
+                        throw new Error(
+                            result.message || "The server could not update this task."
+                        );
+                    }
+
+                    Object.assign(task, mapApiTask(result.data));
+
+                    saveTasks();
+                    renderTasks();
+                    updateProgress(true);
+
+                    setBackendStatus("connected");
+
+                    if (newStatus === "completed") {
+                        showToast(
+                            "Task Completed!",
+                            `${task.title} has been marked as completed.`
+                        );
+                    } else if (newStatus === "in-progress") {
+                        showToast(
+                            "Task Updated",
+                            `${task.title} is now in progress.`
+                        );
+                    } else {
+                        showToast(
+                            "Task Reopened",
+                            `${task.title} has been moved to Not Started.`
+                        );
+                    }
+
+                    if (
+                        elements.modal &&
+                        !elements.modal.hidden &&
+                        Number(elements.modal.dataset.taskId) === task.id
+                    ) {
+                        populateModal(task);
+                    }
+
+                } catch (error) {
+                    console.error("Task status update failed:", error);
+
+                    setBackendStatus("offline");
+
+                    showToast(
+                        "Task Update Failed",
+                        "The backend could not save this change. Check your API connection and try again."
+                    );
+
+                } finally {
+                    taskUpdateInProgress = false;
+
+                    if (elements.modalCompleteButton) {
+                        elements.modalCompleteButton.disabled = false;
+                    }
+
+                    renderTasks();
                 }
             }
 
@@ -690,7 +914,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 elements.taskGrid.addEventListener("click", (event) => {
                     const button = event.target.closest("[data-action]");
 
-                    if (!button) {
+                    if (!button || button.disabled) {
                         return;
                     }
 
@@ -719,10 +943,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
             }
 
-            /* TASK DETAILS MODAL */
+            /* =========================================================
+               TASK DETAILS MODAL
+            ========================================================= */
 
             function populateModal(task) {
-                if (!task) {
+                if (!task || !elements.modal) {
                     return;
                 }
 
@@ -745,8 +971,25 @@ document.addEventListener("DOMContentLoaded", () => {
                     elements.modalDescription.textContent = task.description;
                 }
 
+                if (elements.modalObjective && elements.modalObjectiveText) {
+                    const objective = task.objective || "";
+
+                    elements.modalObjective.hidden = !objective;
+                    elements.modalObjectiveText.textContent = objective;
+                }
+
                 if (elements.modalDifficulty) {
                     elements.modalDifficulty.textContent = task.difficulty;
+                }
+
+                if (elements.modalTrack) {
+                    elements.modalTrack.textContent =
+                        task.category || INTERN_TRACK;
+                }
+
+                if (elements.modalDay) {
+                    elements.modalDay.textContent =
+                        task.day || "Not scheduled";
                 }
 
                 if (elements.modalStatus) {
@@ -767,7 +1010,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            function openTaskModal(task) {
+            async function openTaskModal(task) {
                 if (!elements.modal) {
                     return;
                 }
@@ -783,6 +1026,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 if (elements.modalClose) {
                     elements.modalClose.focus();
+                }
+
+                try {
+                    const apiTask = await fetchTaskFromAPI(task.id);
+
+                    const taskIndex = tasks.findIndex(
+                        (item) => item.id === apiTask.id
+                    );
+
+                    if (taskIndex !== -1) {
+                        tasks[taskIndex] = apiTask;
+                    }
+
+                    if (!elements.modal.hidden &&
+                        Number(elements.modal.dataset.taskId) === apiTask.id
+                    ) {
+                        populateModal(apiTask);
+                    }
+
+                    setBackendStatus("connected");
+
+                } catch (error) {
+                    console.warn(
+                        "Could not retrieve updated task details:",
+                        error
+                    );
                 }
             }
 
@@ -857,7 +1126,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
             }
 
-            /* NOTIFICATIONS */
+            /* =========================================================
+               NOTIFICATIONS AND TOASTS
+            ========================================================= */
 
             function showToast(title, message) {
                 if (!elements.toast) {
@@ -890,12 +1161,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
                         if (toastTimeout) {
                             clearTimeout(toastTimeout);
+                            toastTimeout = null;
                         }
                     });
                 }
             }
-
-            /* INDICATOR */
 
             function updateNotifications() {
                 const count = tasks.filter(
@@ -925,7 +1195,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
             }
 
-            /* COMPLETION CELEBRATION */
+            /* =========================================================
+               COMPLETION CELEBRATION
+            ========================================================= */
 
             function showCelebration() {
                 if (!elements.celebration) {
@@ -950,9 +1222,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 elements.celebration.hidden = true;
                 elements.celebration.setAttribute("aria-hidden", "true");
 
-                if (!elements.modal ||
-                    elements.modal.hidden
-                ) {
+                if (!elements.modal || elements.modal.hidden) {
                     document.body.classList.remove("dashboard-modal-open");
                 }
             }
@@ -974,7 +1244,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            /* DARK AND LIGHT MODE */
+            /* =========================================================
+               DARK AND LIGHT MODE
+            ========================================================= */
 
             function applyTheme(theme) {
                 const isDark = theme === "dark";
@@ -1027,14 +1299,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            /* MOBILE NAVIGATION */
+            /* =========================================================
+               MOBILE NAVIGATION
+            ========================================================= */
 
             function setupMobileNavigation() {
-                const menuToggle = document.getElementById("dashboard-menu-toggle");
-                const navLinks = document.getElementById("dashboard-nav-links");
+                const menuToggle = elements.menuToggle;
+                const navLinks = elements.navLinks;
 
                 if (!menuToggle || !navLinks) {
-                    console.warn("Dashboard mobile navigation elements not found.");
+                    console.warn(
+                        "Dashboard mobile navigation elements not found."
+                    );
                     return;
                 }
 
@@ -1042,7 +1318,10 @@ document.addEventListener("DOMContentLoaded", () => {
                     navLinks.classList.remove("active");
 
                     menuToggle.setAttribute("aria-expanded", "false");
-                    menuToggle.setAttribute("aria-label", "Open navigation menu");
+                    menuToggle.setAttribute(
+                        "aria-label",
+                        "Open navigation menu"
+                    );
 
                     const menuIcon = menuToggle.querySelector("i");
 
@@ -1052,15 +1331,21 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 }
 
-                menuToggle.addEventListener("click", function(event) {
+                menuToggle.addEventListener("click", (event) => {
                     event.stopPropagation();
 
                     const isOpen = navLinks.classList.toggle("active");
 
-                    menuToggle.setAttribute("aria-expanded", String(isOpen));
+                    menuToggle.setAttribute(
+                        "aria-expanded",
+                        String(isOpen)
+                    );
+
                     menuToggle.setAttribute(
                         "aria-label",
-                        isOpen ? "Close navigation menu" : "Open navigation menu"
+                        isOpen ?
+                        "Close navigation menu" :
+                        "Open navigation menu"
                     );
 
                     const menuIcon = menuToggle.querySelector("i");
@@ -1071,11 +1356,11 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 });
 
-                navLinks.querySelectorAll("a").forEach(function(link) {
+                navLinks.querySelectorAll("a").forEach((link) => {
                     link.addEventListener("click", closeNavigation);
                 });
 
-                document.addEventListener("click", function(event) {
+                document.addEventListener("click", (event) => {
                     if (!navLinks.contains(event.target) &&
                         !menuToggle.contains(event.target)
                     ) {
@@ -1083,7 +1368,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 });
 
-                document.addEventListener("keydown", function(event) {
+                document.addEventListener("keydown", (event) => {
                     if (
                         event.key === "Escape" &&
                         navLinks.classList.contains("active")
@@ -1092,10 +1377,14 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 });
 
-                console.log("TechBridge dashboard mobile navigation initialized.");
+                console.log(
+                    "TechBridge dashboard mobile navigation initialized."
+                );
             }
 
-            /* DASHBOARD SIDEBAR NAVIGATION */
+            /* =========================================================
+               DASHBOARD SIDEBAR NAVIGATION
+            ========================================================= */
 
             function setupSidebarNavigation() {
                 const sideLinks = document.querySelectorAll(
@@ -1113,7 +1402,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
             }
 
-            /* TECHNOLOGY EXPLORER */
+            /* =========================================================
+               TECHNOLOGY EXPLORER
+            ========================================================= */
 
             const technologies = {
                 nextjs: {
@@ -1188,11 +1479,13 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="dashboard-technology-panel">
 
                 <div class="dashboard-technology-panel-header">
+
                     <span class="dashboard-technology-badge">
                         ${escapeHTML(technology.category)}
                     </span>
 
                     <h3>${escapeHTML(technology.name)}</h3>
+
                 </div>
 
                 <p class="dashboard-technology-description">
@@ -1204,20 +1497,24 @@ document.addEventListener("DOMContentLoaded", () => {
                     <h4>Key Features</h4>
 
                     <ul class="dashboard-technology-list">
+
                         ${technology.details.map((detail) => `
                             <li>
                                 <i class="fas fa-check-circle" aria-hidden="true"></i>
                                 ${escapeHTML(detail)}
                             </li>
                         `).join("")}
+
                     </ul>
 
                 </div>
 
                 <div class="dashboard-technology-note">
+
                     <strong>Where it is used</strong>
 
                     <p>${escapeHTML(technology.uses)}</p>
+
                 </div>
 
             </div>
@@ -1247,8 +1544,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         activeTechnology = key;
 
-        if (elements.technologyContent) {
-            const activeTab = elements.technologyTabs?.querySelector(
+        if (elements.technologyTabs) {
+            const activeTab = elements.technologyTabs.querySelector(
                 `[data-technology="${key}"]`
             );
 
@@ -1290,7 +1587,6 @@ document.addEventListener("DOMContentLoaded", () => {
             );
 
             const currentIndex = tabs.indexOf(tab);
-
             let nextIndex = currentIndex;
 
             if (event.key === "ArrowRight") {
@@ -1314,7 +1610,9 @@ document.addEventListener("DOMContentLoaded", () => {
         renderTechnology(activeTechnology);
     }
 
-    /* INTERNSHIP COUNTDOWN */
+    /* =========================================================
+       INTERNSHIP COUNTDOWN
+    ========================================================= */
 
     function updateCountdown() {
         if (!INTERNSHIP_END_DATE) {
@@ -1362,9 +1660,17 @@ document.addEventListener("DOMContentLoaded", () => {
                     "Your internship countdown has ended. Thank you for learning with TechBridge!";
             }
 
-            elements.countdownDays.textContent = "0";
-            elements.countdownHours.textContent = "0";
-            elements.countdownMinutes.textContent = "0";
+            if (elements.countdownDays) {
+                elements.countdownDays.textContent = "0";
+            }
+
+            if (elements.countdownHours) {
+                elements.countdownHours.textContent = "0";
+            }
+
+            if (elements.countdownMinutes) {
+                elements.countdownMinutes.textContent = "0";
+            }
 
             if (countdownInterval) {
                 clearInterval(countdownInterval);
@@ -1404,11 +1710,16 @@ document.addEventListener("DOMContentLoaded", () => {
         updateCountdown();
 
         if (INTERNSHIP_END_DATE) {
-            countdownInterval = setInterval(updateCountdown, 60000);
+            countdownInterval = setInterval(
+                updateCountdown,
+                60000
+            );
         }
     }
 
-    /* FOOTER YEAR */
+    /* =========================================================
+       FOOTER YEAR
+    ========================================================= */
 
     function updateFooterYear() {
         if (elements.currentYear) {
@@ -1417,7 +1728,9 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    /* INITIALISE DASHBOARD */
+    /* =========================================================
+       INITIALISE DASHBOARD
+    ========================================================= */
 
     function initialiseDashboard() {
         setupMobileNavigation();
@@ -1442,6 +1755,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
         renderTasks();
         updateProgress(false);
+
+        // Load the authoritative task records from the Express API.
+        loadTasksFromAPI();
     }
 
     initialiseDashboard();

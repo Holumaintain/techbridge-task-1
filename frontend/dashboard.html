@@ -2,31 +2,31 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8"></meta>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"></meta>
 
-    <meta name="description" content="TechBridge Intern Dashboard — track your internship progress, manage tasks and explore modern web technologies.">
+    <meta name="description" content="TechBridge Intern Dashboard — track your internship progress, manage tasks and explore modern web technologies."></meta>
 
-    <meta name="theme-color" content="#101d35">
+    <meta name="theme-color" content="#101d35"></meta>
 
     <title>Intern Dashboard | TechBridge</title>
 
     <!-- Google Fonts -->
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com"></link>
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"></link>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"></link>
 
     <!-- Font Awesome -->
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"></link>
 
     <!-- Shared Website Styles -->
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"></link>
 </head>
 
 <body class="dashboard-page">
@@ -73,10 +73,16 @@
                 <li>
                     <a href="index.html#contact">Contact</a>
                 </li>
+
                 <li>
-                    <a href="#apply" class="nav-cta">
-              Apply Now <i class="fa-solid fa-arrow-right"></i>
-            </a>
+                    <a href="index.html#apply" class="nav-cta">
+                        Apply Now
+
+                        <i
+                            class="fa-solid fa-arrow-right"
+                            aria-hidden="true"
+                        ></i>
+                    </a>
                 </li>
             </ul>
         </nav>
@@ -177,7 +183,7 @@
             <!-- DASHBOARD CONTENT -->
 
             <div class="dashboard-content">
-                <!-- Dashboard Top Bar -->
+                <!-- DASHBOARD TOP BAR -->
 
                 <div class="dashboard-topbar">
                     <div class="dashboard-breadcrumb">
@@ -191,6 +197,14 @@
                     <div class="dashboard-topbar-actions">
                         <div class="dashboard-status-indicator">
                             <span class="dashboard-status-dot"></span> Internship Active
+                        </div>
+
+                        <!-- BACKEND CONNECTION STATUS -->
+
+                        <div class="dashboard-backend-status" id="dashboard-backend-status" role="status" aria-live="polite" data-status="checking">
+                            <span class="dashboard-backend-status-dot" id="dashboard-backend-status-dot" aria-hidden="true"></span>
+
+                            <span id="dashboard-backend-status-text">Checking backend...</span>
                         </div>
 
                         <button class="dashboard-notification-button" id="dashboard-notification-button" type="button" aria-label="View notifications">
@@ -289,7 +303,7 @@
                         </span>
                     </div>
 
-                    <!-- Progress Summary Cards -->
+                    <!-- PROGRESS SUMMARY CARDS -->
 
                     <div class="dashboard-stat-grid">
                         <article class="dashboard-stat-card">
@@ -349,7 +363,7 @@
                         </article>
                     </div>
 
-                    <!-- Main Progress Bar -->
+                    <!-- MAIN PROGRESS BAR -->
 
                     <div class="dashboard-progress-card">
                         <div class="dashboard-progress-card-header">
@@ -376,7 +390,7 @@
                     </div>
                 </section>
 
-                <!-- TRACKER -->
+                <!-- TASK TRACKER -->
 
                 <section class="dashboard-task-section" id="task-tracker" aria-labelledby="dashboard-task-title">
                     <div class="dashboard-section-heading">
@@ -400,13 +414,13 @@
                         </a>
                     </div>
 
-                    <!-- Task Search -->
+                    <!-- TASK SEARCH -->
 
                     <div class="dashboard-task-toolbar">
                         <div class="dashboard-task-search">
                             <i class="fas fa-search" aria-hidden="true"></i>
 
-                            <input type="search" id="dashboard-task-search" placeholder="Search internship tasks..." aria-label="Search internship tasks">
+                            <input type="search" id="dashboard-task-search" placeholder="Search internship tasks..." aria-label="Search internship tasks"></input>
 
                             <button type="button" id="dashboard-clear-search" class="dashboard-clear-search" aria-label="Clear task search" hidden="hidden">
                                 <i
@@ -416,7 +430,7 @@
                             </button>
                         </div>
 
-                        <!-- Task Filters -->
+                        <!-- TASK FILTERS -->
 
                         <div class="dashboard-task-filters" id="dashboard-task-filters" role="group" aria-label="Filter tasks by status">
                             <button type="button" class="dashboard-filter-button active" data-filter="all" aria-pressed="true">
@@ -433,7 +447,7 @@
                         </div>
                     </div>
 
-                    <!-- Task Cards Generated by JavaScript -->
+                    <!-- TASK CARDS GENERATED BY JAVASCRIPT -->
 
                     <div class="dashboard-task-grid" id="dashboard-task-grid" aria-live="polite" aria-busy="true">
                         <p class="dashboard-loading-message">
@@ -441,7 +455,7 @@
                         </p>
                     </div>
 
-                    <!-- No Search / Filter Results -->
+                    <!-- NO SEARCH / FILTER RESULTS -->
 
                     <div class="dashboard-empty-state" id="dashboard-task-empty" hidden="hidden">
                         <i class="fas fa-folder-open" aria-hidden="true"></i>
@@ -455,7 +469,7 @@
                         <button type="button" id="dashboard-reset-filters" class="dashboard-secondary-button">Reset Filters</button>
                     </div>
 
-                    <!-- Continue Task -->
+                    <!-- CONTINUE TASK -->
 
                     <div class="dashboard-continue-card">
                         <div class="dashboard-continue-icon">
@@ -603,7 +617,7 @@
                         </div>
                     </div>
 
-                    <!-- Technology Explorer Tabs -->
+                    <!-- TECHNOLOGY EXPLORER TABS -->
 
                     <div class="dashboard-technology-tabs" id="dashboard-technology-tabs" role="tablist" aria-label="Explore web technologies">
                         <button type="button" class="dashboard-technology-tab active" id="technology-tab-nextjs" data-technology="nextjs" role="tab" aria-selected="true" aria-controls="dashboard-technology-content">
@@ -643,7 +657,7 @@
                         </button>
                     </div>
 
-                    <!-- Technology Information Generated by JavaScript -->
+                    <!-- TECHNOLOGY INFORMATION GENERATED BY JAVASCRIPT -->
 
                     <div class="dashboard-technology-content" id="dashboard-technology-content" role="tabpanel" aria-labelledby="technology-tab-nextjs" aria-live="polite">
                         <div class="dashboard-technology-loading">
@@ -655,7 +669,7 @@
                         </div>
                     </div>
 
-                    <!-- Backend Technology List -->
+                    <!-- BACKEND TECHNOLOGY LIST -->
 
                     <div class="dashboard-backend-section">
                         <div class="dashboard-backend-heading">
@@ -835,6 +849,16 @@
                     Task description will appear here.
                 </p>
 
+                <!-- TASK OBJECTIVE FROM BACKEND API -->
+
+                <div class="dashboard-modal-objective" id="dashboard-modal-objective" hidden="hidden">
+                    <h4>Task Objective</h4>
+
+                    <p id="dashboard-modal-objective-text">
+                        Task objective will appear here.
+                    </p>
+                </div>
+
                 <div class="dashboard-modal-information">
                     <div>
                         <span>Task Difficulty</span>
@@ -845,7 +869,13 @@
                     <div>
                         <span>Internship Track</span>
 
-                        <strong>Web Development</strong>
+                        <strong id="dashboard-modal-track">Web Development</strong>
+                    </div>
+
+                    <div>
+                        <span>Scheduled Day</span>
+
+                        <strong id="dashboard-modal-day">Day 1</strong>
                     </div>
                 </div>
             </div>
@@ -918,6 +948,96 @@
         </div>
     </div>
 
+    <!-- BACKEND API DOCUMENTATION -->
+
+    <section class="dashboard-api-docs" aria-labelledby="dashboard-api-title">
+        <div class="container">
+            <div class="dashboard-api-header">
+                <span class="dashboard-api-eyebrow">DEVELOPER RESOURCES</span>
+
+                <h2 id="dashboard-api-title">Backend API Documentation</h2>
+
+                <p>
+                    TechBridge uses a REST API to retrieve internship tasks, view individual task details and update task progress.
+                </p>
+            </div>
+
+            <div class="dashboard-api-endpoints">
+                <!-- HEALTH CHECK -->
+
+                <article class="dashboard-api-endpoint">
+                    <span class="dashboard-api-method get">GET</span>
+
+                    <div>
+                        <h3>Backend Health Check</h3>
+
+                        <code>/api/health</code>
+
+                        <p>
+                            Checks whether the backend server is running.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- GET ALL TASKS -->
+
+                <article class="dashboard-api-endpoint">
+                    <span class="dashboard-api-method get">GET</span>
+
+                    <div>
+                        <h3>Retrieve All Tasks</h3>
+
+                        <code>/api/tasks</code>
+
+                        <p>
+                            Returns all available internship tasks and their statuses.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- GET SINGLE TASK -->
+
+                <article class="dashboard-api-endpoint">
+                    <span class="dashboard-api-method get">GET</span>
+
+                    <div>
+                        <h3>Retrieve a Single Task</h3>
+
+                        <code>/api/tasks/:id</code>
+
+                        <p>
+                            Returns the details of a specific internship task.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- UPDATE TASK -->
+
+                <article class="dashboard-api-endpoint">
+                    <span class="dashboard-api-method put">PUT</span>
+
+                    <div>
+                        <h3>Update Task Status</h3>
+
+                        <code>/api/tasks/:id</code>
+
+                        <p>
+                            Updates a task status to not-started, in-progress or completed.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- API BASE URL -->
+
+            <div class="dashboard-api-base-url">
+                <span>API Base URL</span>
+
+                <code>http://localhost:3000</code>
+            </div>
+        </div>
+    </section>
+
     <!-- WEBSITE FOOTER -->
 
     <footer class="footer">
@@ -982,7 +1102,7 @@
         </div>
     </footer>
 
-    <!-- Dashboard JavaScript -->
+    <!-- DASHBOARD JAVASCRIPT -->
 
     <script src="dashboard.js" defer="defer"></script>
 </body>

@@ -1,32 +1,29 @@
-
 "use strict";
 
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", function() {
 
-    // ==========================================
-    // 1. SHARED MOBILE NAVIGATION
-    // ==========================================
+    // SHARED MOBILE NAVIGATION
 
     const menuToggle = document.getElementById("menu-toggle");
     const navLinks = document.getElementById("nav-links");
 
     if (menuToggle && navLinks) {
 
-        menuToggle.addEventListener("click", function () {
+        menuToggle.addEventListener("click", function() {
 
             const isOpen = navLinks.classList.toggle("active");
 
             menuToggle.setAttribute("aria-expanded", String(isOpen));
 
-            menuToggle.innerHTML = isOpen
-                ? '<i class="fa-solid fa-xmark"></i>'
-                : '<i class="fa-solid fa-bars"></i>';
+            menuToggle.innerHTML = isOpen ?
+                '<i class="fa-solid fa-xmark"></i>' :
+                '<i class="fa-solid fa-bars"></i>';
 
         });
 
-        navLinks.querySelectorAll("a").forEach(function (link) {
+        navLinks.querySelectorAll("a").forEach(function(link) {
 
-            link.addEventListener("click", function () {
+            link.addEventListener("click", function() {
 
                 navLinks.classList.remove("active");
 
@@ -42,57 +39,51 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
+    // TASKS PAGE MOBILE NAVIGATION
+    // MATCH ROADMAP PAGE BEHAVIOUR
 
 
-    // ==========================================
+    const tasksMenuToggle = document.getElementById("tasks-menu-toggle");
+    const tasksNavLinks = document.getElementById("tasks-nav-links");
 
-// ==========================================
-// TASKS PAGE MOBILE NAVIGATION
-// MATCH ROADMAP PAGE BEHAVIOUR
-// ==========================================
+    if (tasksMenuToggle && tasksNavLinks) {
 
-const tasksMenuToggle = document.getElementById("tasks-menu-toggle");
-const tasksNavLinks = document.getElementById("tasks-nav-links");
+        tasksMenuToggle.addEventListener("click", function() {
 
-if (tasksMenuToggle && tasksNavLinks) {
+            const isOpen = tasksNavLinks.classList.toggle("active");
 
-    tasksMenuToggle.addEventListener("click", function () {
-
-        const isOpen = tasksNavLinks.classList.toggle("active");
-
-        tasksMenuToggle.setAttribute(
-            "aria-expanded",
-            String(isOpen)
-        );
-
-        tasksMenuToggle.setAttribute(
-            "aria-label",
-            isOpen ? "Close navigation menu" : "Open navigation menu"
-        );
-
-    });
-
-    tasksNavLinks.querySelectorAll("a").forEach(function (link) {
-
-        link.addEventListener("click", function () {
-
-            tasksNavLinks.classList.remove("active");
-
-            tasksMenuToggle.setAttribute("aria-expanded", "false");
+            tasksMenuToggle.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
 
             tasksMenuToggle.setAttribute(
                 "aria-label",
-                "Open navigation menu"
+                isOpen ? "Close navigation menu" : "Open navigation menu"
             );
 
         });
 
-    });
+        tasksNavLinks.querySelectorAll("a").forEach(function(link) {
 
-}
+            link.addEventListener("click", function() {
+
+                tasksNavLinks.classList.remove("active");
+
+                tasksMenuToggle.setAttribute("aria-expanded", "false");
+
+                tasksMenuToggle.setAttribute(
+                    "aria-label",
+                    "Open navigation menu"
+                );
+
+            });
+
+        });
+
+    }
 
     // 3. TASK PAGE FILTERING
-    // ==========================================
 
     const taskCards = document.querySelectorAll(".task-card");
 
@@ -105,7 +96,7 @@ if (tasksMenuToggle && tasksNavLinks) {
     };
 
     const taskFilterInputs = Object.keys(filterClasses)
-        .map(function (id) {
+        .map(function(id) {
             return document.getElementById(id);
         })
         .filter(Boolean);
@@ -116,10 +107,9 @@ if (tasksMenuToggle && tasksNavLinks) {
 
         const requiredClass = filterClasses[selectedFilter];
 
-        taskCards.forEach(function (card) {
+        taskCards.forEach(function(card) {
 
-            const shouldShow =
-                !requiredClass ||
+            const shouldShow = !requiredClass ||
                 card.classList.contains(requiredClass);
 
             card.style.display = shouldShow ? "" : "none";
@@ -128,9 +118,9 @@ if (tasksMenuToggle && tasksNavLinks) {
 
     }
 
-    taskFilterInputs.forEach(function (input) {
+    taskFilterInputs.forEach(function(input) {
 
-        input.addEventListener("change", function () {
+        input.addEventListener("change", function() {
 
             if (input.checked) {
                 applyTaskFilter(input.id);
@@ -141,7 +131,7 @@ if (tasksMenuToggle && tasksNavLinks) {
     });
 
     const selectedTaskFilter = taskFilterInputs.find(
-        function (input) {
+        function(input) {
             return input.checked;
         }
     );
@@ -150,17 +140,15 @@ if (tasksMenuToggle && tasksNavLinks) {
         applyTaskFilter(selectedTaskFilter.id);
     }
 
-
-    // ==========================================
     // 4. INTERACTIVE TASK TIMELINE
-    // ==========================================
+
 
     const timelineLinks = document.querySelectorAll(
         '.internship-timeline a[href^="#task-"]'
     );
 
     const taskSections = Array.from(timelineLinks)
-        .map(function (link) {
+        .map(function(link) {
 
             const targetId = link.getAttribute("href");
 
@@ -171,7 +159,7 @@ if (tasksMenuToggle && tasksNavLinks) {
 
     function setActiveTimelineLink(sectionId) {
 
-        timelineLinks.forEach(function (link) {
+        timelineLinks.forEach(function(link) {
 
             const isActive =
                 link.getAttribute("href") === "#" + sectionId;
@@ -192,13 +180,13 @@ if (tasksMenuToggle && tasksNavLinks) {
 
         const timelineObserver = new IntersectionObserver(
 
-            function (entries) {
+            function(entries) {
 
                 const visibleSections = entries
-                    .filter(function (entry) {
+                    .filter(function(entry) {
                         return entry.isIntersecting;
                     })
-                    .sort(function (a, b) {
+                    .sort(function(a, b) {
                         return b.intersectionRatio - a.intersectionRatio;
                     });
 
@@ -220,25 +208,24 @@ if (tasksMenuToggle && tasksNavLinks) {
 
         );
 
-        taskSections.forEach(function (section) {
+        taskSections.forEach(function(section) {
             timelineObserver.observe(section);
         });
 
     }
 
 
-    // ==========================================
     // 5. TASK VIEW BUTTON ACCESSIBILITY
-    // ==========================================
+
 
     document.querySelectorAll(".task-view-button").forEach(
-        function (button) {
+        function(button) {
 
             const href = button.getAttribute("href");
 
             if (href && href.startsWith("#")) {
 
-                button.addEventListener("click", function () {
+                button.addEventListener("click", function() {
 
                     const target = document.querySelector(href);
 
@@ -248,10 +235,9 @@ if (tasksMenuToggle && tasksNavLinks) {
 
                         target.addEventListener(
                             "blur",
-                            function () {
+                            function() {
                                 target.removeAttribute("tabindex");
-                            },
-                            { once: true }
+                            }, { once: true }
                         );
 
                         target.focus({ preventScroll: true });
@@ -266,9 +252,7 @@ if (tasksMenuToggle && tasksNavLinks) {
     );
 
 
-    // ==========================================
     // 6. DYNAMIC FOOTER COPYRIGHT YEAR
-    // ==========================================
 
     const currentYear = document.getElementById("current-year");
 
@@ -283,11 +267,8 @@ if (tasksMenuToggle && tasksNavLinks) {
         homeYear.textContent = new Date().getFullYear();
     }
 
-
-    // ==========================================
-    // ==========================================
     // 7. PAGE INITIALISATION
-    // ==========================================
+
 
     if (taskCards.length > 0) {
         console.log(

@@ -1,19 +1,15 @@
-
 "use strict";
 
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", function() {
 
-    // ==========================================
     // 1. INTERNSHIP TASK DATA
-    // ==========================================
 
     const internshipTracks = {
 
         data: {
             name: "Data Analytics",
 
-            description:
-                "Learn to clean, analyse, visualise and interpret data through practical projects.",
+            description: "Learn to clean, analyse, visualise and interpret data through practical projects.",
 
             tasks: [
 
@@ -21,8 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 1,
                     title: "Data Cleaning Basics",
                     day: 1,
-                    description:
-                        "Clean a messy dataset using Google Sheets or Excel. Identify and fix duplicate rows, blank cells, inconsistent formatting, and incorrect data types.",
+                    description: "Clean a messy dataset using Google Sheets or Excel. Identify and fix duplicate rows, blank cells, inconsistent formatting, and incorrect data types.",
                     difficulty: "Beginner",
                     level: "beginner"
                 },
@@ -31,8 +26,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 2,
                     title: "Formulas & Pivot Tables",
                     day: 4,
-                    description:
-                        "Use spreadsheet formulas and Pivot Tables to answer questions and extract useful insights from a dataset.",
+                    description: "Use spreadsheet formulas and Pivot Tables to answer questions and extract useful insights from a dataset.",
                     difficulty: "Beginner",
                     level: "beginner"
                 },
@@ -41,8 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 3,
                     title: "Data Visualization",
                     day: 8,
-                    description:
-                        "Create charts and a simple dashboard that communicate useful insights from a dataset.",
+                    description: "Create charts and a simple dashboard that communicate useful insights from a dataset.",
                     difficulty: "Beginner → Intermediate",
                     level: "transition"
                 },
@@ -51,8 +44,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 4,
                     title: "Introduction to SQL",
                     day: 11,
-                    description:
-                        "Practice basic SQL queries and use them to answer real-world questions about data.",
+                    description: "Practice basic SQL queries and use them to answer real-world questions about data.",
                     difficulty: "Beginner → Intermediate",
                     level: "transition"
                 },
@@ -61,8 +53,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 5,
                     title: "SQL Joins & Aggregations",
                     day: 15,
-                    description:
-                        "Use JOIN, GROUP BY and aggregate functions such as COUNT, SUM and AVG to analyse information across multiple tables.",
+                    description: "Use JOIN, GROUP BY and aggregate functions such as COUNT, SUM and AVG to analyse information across multiple tables.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 },
@@ -71,8 +62,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 6,
                     title: "Lookup Functions & Data Wrangling",
                     day: 19,
-                    description:
-                        "Use VLOOKUP or XLOOKUP to combine related datasets and handle data mismatches.",
+                    description: "Use VLOOKUP or XLOOKUP to combine related datasets and handle data mismatches.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 },
@@ -81,8 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 7,
                     title: "Mini Analysis Project",
                     day: 22,
-                    description:
-                        "Complete a small end-to-end analysis involving data cleaning, formulas, Pivot Tables, charts and recommendations.",
+                    description: "Complete a small end-to-end analysis involving data cleaning, formulas, Pivot Tables, charts and recommendations.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 },
@@ -91,8 +80,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 8,
                     title: "Capstone Project",
                     day: 26,
-                    description:
-                        "Complete a larger project combining spreadsheet analysis and SQL using at least two related tables.",
+                    description: "Complete a larger project combining spreadsheet analysis and SQL using at least two related tables.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 }
@@ -104,8 +92,7 @@ document.addEventListener("DOMContentLoaded", function () {
         web: {
             name: "Web Development",
 
-            description:
-                "Build practical web development skills by creating real-world website experiences and internship platform features.",
+            description: "Build practical web development skills by creating real-world website experiences and internship platform features.",
 
             tasks: [
 
@@ -113,8 +100,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 1,
                     title: "Build the TechBridge Homepage",
                     day: 1,
-                    description:
-                        "Create the first version of the TechBridge website using HTML and CSS.",
+                    description: "Create the first version of the TechBridge website using HTML and CSS.",
                     difficulty: "Beginner",
                     level: "beginner"
                 },
@@ -123,8 +109,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 2,
                     title: "Build the TechBridge Programs Experience",
                     day: 4,
-                    description:
-                        "Create a Programs experience presenting TechBridge's available learning programs.",
+                    description: "Create a Programs experience presenting TechBridge's available learning programs.",
                     difficulty: "Beginner",
                     level: "beginner"
                 },
@@ -133,8 +118,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 3,
                     title: "Build the Internship Tasks Experience",
                     day: 8,
-                    description:
-                        "Create an interface that presents the TechBridge internship tasks and helps users understand the internship journey.",
+                    description: "Create an interface that presents the TechBridge internship tasks and helps users understand the internship journey.",
                     difficulty: "Beginner → Intermediate",
                     level: "transition"
                 },
@@ -143,8 +127,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 4,
                     title: "Build an Interactive Internship Roadmap",
                     day: 11,
-                    description:
-                        "Use JavaScript to allow visitors to switch between the Data Analytics and Web Development internship tracks.",
+                    description: "Use JavaScript to allow visitors to switch between the Data Analytics and Web Development internship tracks.",
                     difficulty: "Beginner → Intermediate",
                     level: "transition"
                 },
@@ -153,8 +136,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 5,
                     title: "Build the Intern Registration Experience",
                     day: 15,
-                    description:
-                        "Create a professional registration and onboarding interface for TechBridge interns.",
+                    description: "Create a professional registration and onboarding interface for TechBridge interns.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 },
@@ -163,8 +145,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 6,
                     title: "Build the Task Submission System",
                     day: 19,
-                    description:
-                        "Create an interface through which interns can prepare and submit their task work.",
+                    description: "Create an interface through which interns can prepare and submit their task work.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 },
@@ -173,8 +154,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 7,
                     title: "Build the Intern Dashboard",
                     day: 22,
-                    description:
-                        "Create a dashboard where an intern can view their profile, progress, tasks and submissions.",
+                    description: "Create a dashboard where an intern can view their profile, progress, tasks and submissions.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 },
@@ -183,8 +163,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     number: 8,
                     title: "Build the Complete TechBridge Internship Platform",
                     day: 26,
-                    description:
-                        "Combine the different components created during the internship into a complete TechBridge platform.",
+                    description: "Combine the different components created during the internship into a complete TechBridge platform.",
                     difficulty: "Intermediate",
                     level: "intermediate"
                 }
@@ -194,10 +173,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     };
 
-
-    // ==========================================
     // 2. SELECT PAGE ELEMENTS
-    // ==========================================
 
     const trackButtons = document.querySelectorAll(
         ".roadmap-track-button"
@@ -228,9 +204,7 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 
-    // ==========================================
     // 3. RENDER INTERNSHIP TASKS
-    // ==========================================
 
     function renderTasks(trackKey) {
 
@@ -242,7 +216,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         taskGrid.setAttribute("aria-busy", "true");
 
-        const taskCards = selectedTrack.tasks.map(function (task) {
+        const taskCards = selectedTrack.tasks.map(function(task) {
 
             return `
                 <article class="roadmap-task-card">
@@ -296,10 +270,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-
-    // ==========================================
     // 4. UPDATE SELECTED TRACK
-    // ==========================================
 
     function updateSelectedTrack(trackKey) {
 
@@ -340,7 +311,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         // Update active track button.
 
-        trackButtons.forEach(function (button) {
+        trackButtons.forEach(function(button) {
 
             const isSelected =
                 button.dataset.track === trackKey;
@@ -361,14 +332,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-
-    // ==========================================
     // 5. TRACK SELECTION EVENT LISTENERS
-    // ==========================================
 
-    trackButtons.forEach(function (button) {
+    trackButtons.forEach(function(button) {
 
-        button.addEventListener("click", function () {
+        button.addEventListener("click", function() {
 
             const selectedTrack = button.dataset.track;
 
@@ -380,10 +348,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-
-    // ==========================================
     // 6. MOBILE NAVIGATION
-    // ==========================================
 
     const menuToggle = document.getElementById(
         "roadmap-menu-toggle"
@@ -395,7 +360,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (menuToggle && navLinks) {
 
-        menuToggle.addEventListener("click", function () {
+        menuToggle.addEventListener("click", function() {
 
             const isOpen = navLinks.classList.toggle("active");
 
@@ -412,9 +377,9 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
 
-        navLinks.querySelectorAll("a").forEach(function (link) {
+        navLinks.querySelectorAll("a").forEach(function(link) {
 
-            link.addEventListener("click", function () {
+            link.addEventListener("click", function() {
 
                 navLinks.classList.remove("active");
 
@@ -435,9 +400,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    // ==========================================
     // 7. AUTOMATIC COPYRIGHT YEAR
-    // ==========================================
 
     const currentYear = document.getElementById(
         "roadmap-current-year"
@@ -447,10 +410,7 @@ document.addEventListener("DOMContentLoaded", function () {
         currentYear.textContent = new Date().getFullYear();
     }
 
-
-    // ==========================================
     // 8. INITIALISE DEFAULT TRACK
-    // ==========================================
 
     updateSelectedTrack("data");
 
