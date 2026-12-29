@@ -1,100 +1,168 @@
-# TechBridge Homepage
+# TechBridge Intern Management Platform
 
-A modern, responsive website developed as part of the TechBridge internship task for Baselink Services Limited. The website introduces TechBridge, highlights its learning programs, and provides information about its 30-Day Practical Internship.
+## Project Overview
 
-## 🌐 Live Demo
+The **TechBridge Intern Management Platform** is a responsive web application developed for Baselink Services Limited to support internship learning and progress tracking.
 
-[Visit TechBridge Homepage](https://techbridge-baselink.netlify.app)
+The platform allows interns to explore learning programs, follow internship roadmaps, access practical tasks, complete challenges, and monitor their progress through an interactive dashboard.
 
-## 🚀 Project Overview
+It supports two learning tracks:
 
-The TechBridge Homepage was designed to communicate the organization's mission of **Bridging Learning to Real-World Experience**.
+- Data Analytics
+- Web Development
 
-The website provides visitors with information about available training programs, internship opportunities, application details, and official contact channels through a clean, accessible, and user-friendly interface.
+## Live Website
 
-## ✨ Features
+https://techbridge-baselink.netlify.app/
 
-- Modern and professional homepage design.
-- Responsive layout for desktop, tablet, and mobile devices.
-- Introduction and organization overview.
-- Data Analytics and Web Development program sections.
-- 30-Day Practical Internship information.
-- Internship application links.
-- Contact information and social media links.
-- Mobile-friendly navigation.
-- Smooth scrolling and interactive elements.
+**Note:** The Netlify deployment publishes the frontend. The Express.js backend is currently configured for local development and must be deployed separately to provide live API functionality.
 
-## 🛠️ Technologies Used
+## Key Features
 
-- HTML5 – Website structure and content.
-- CSS3 – Styling, animations, and responsive layouts.
-- JavaScript – Interactive website functionality.
-- Font Awesome – Icons.
-- Google Fonts – Typography.
-- Netlify – Website deployment.
-- Git and GitHub – Version control and source code management.
+### Homepage and Navigation
+- TechBridge branding and responsive navigation.
+- Links to Programs, Tasks, Roadmap, Challenges, and Dashboard.
+- Introduction to the internship experience and platform features.
 
-## 📂 Project Structure
+### Programs and Internship Roadmap
+- Dedicated learning program information.
+- Data Analytics and Web Development learning tracks.
+- Structured internship learning journey.
+
+### Internship Tasks
+- Eight practical internship tasks.
+- Task descriptions and individual task details.
+- Task status management:
+  - Not Started
+  - In Progress
+  - Completed
+
+### Intern Dashboard
+- Displays intern information and internship track.
+- Shows internship status.
+- Displays total, completed, and remaining tasks.
+- Calculates overall completion percentage.
+- Includes a visual progress bar.
+- Retrieves task information from the backend API.
+- Supports task search, status filtering, and task details.
+
+### Challenge Hub
+- Six practical challenges across both learning tracks.
+- Three Data Analytics challenges.
+- Three Web Development challenges.
+- Beginner, Intermediate, and Advanced difficulty levels.
+- Challenge search and filtering by track and difficulty.
+- Individual challenge details.
+
+### Responsive User Interface
+- Desktop, tablet, and mobile-friendly layouts.
+- Consistent TechBridge branding and styling.
+- Loading, API error, and empty-result handling.
+
+## Technologies Used
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- Fetch API
+- Font Awesome
+- Google Fonts
+
+**Backend**
+- Node.js
+- Express.js
+- CORS
+- JSON-based task data storage
+
+**Development and Deployment**
+- Git and GitHub
+- Netlify for frontend hosting
+- Visual Studio Code
+
+## Project Structure
 
 ```text
 techbridge-task-1/
-│
-├── index.html
-├── style.css
-├── images/
-│   └── (Website images and visual assets)
-│
-└── README.md
+├── backend/
+│   ├── data/
+│   │   └── tasks.json
+│   ├── server.js
+│   ├── package.json
+│   └── package-lock.json
+├── frontend/
+│   ├── images/
+│   │   └── TechBridge Logo_ Bridging Digital Learning.png
+│   ├── index.html
+│   ├── index.js
+│   ├── programs.html
+│   ├── programs.js
+│   ├── tasks.html
+│   ├── roadmap.html
+│   ├── roadmap.js
+│   ├── challenges.html
+│   ├── challenges.js
+│   ├── dashboard.html
+│   ├── dashboard.js
+│   ├── script.js
+│   └── style.css
+├── netlify.toml
+├── README.md
+└── .gitignore
 ```
 
-*Note: The structure above is illustrative. Update it if your actual project contains additional files or folders.*
+## Getting Started
 
-## ⚙️ Getting Started
+### Prerequisites
 
-To run this project locally:
+Install the following:
 
-1. Clone the repository:
+- Node.js and npm
+- Python 3
+- Git
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Holumaintain/techbridge-task-1.git
-```
-
-2. Navigate into the project directory:
-
-```bash
 cd techbridge-task-1
 ```
 
-3. Open the project in Visual Studio Code:
+### 2. Install Backend Dependencies
+
+Open a terminal in the project directory:
 
 ```bash
-code .
+cd backend
+npm install
 ```
 
-4. Open `index.html` in your browser or use the VS Code Live Server extension.
+### 3. Start the Backend Server
 
-## 🌍 Deployment
+```bash
+npm start
+```
 
-The website is deployed using Netlify CLI.
+The backend API will run at:
 
-**Live URL:** [https://techbridge-baselink.netlify.app](https://techbridge-baselink.netlify.app)
+`http://localhost:3000`
 
-## 📚 What I Learned
+Keep this terminal running.
 
-Through this project, I strengthened my understanding of semantic HTML, CSS styling, responsive web design, and JavaScript interactions. I gained practical experience creating a professional organizational website, improving user experience across different screen sizes, and deploying a static website using Netlify CLI. I also improved my knowledge of Git and GitHub for version control and project management.
+### 4. Start the Frontend
 
-## 👨‍💻 Developer
+Open a second terminal in the project root directory (the `techbridge-task-1` folder):
 
-**Olumide Clement**
+```bash
+py -m http.server 8090 --bind 127.0.0.1 --directory frontend
+```
 
-- GitHub: [@Holumaintain](https://github.com/Holumaintain)
-- LinkedIn: [Olumide Clement](https://www.linkedin.com/in/olumide-clement-b8023a232/)
-- Portfolio: [View Portfolio](https://olumide1portfolio.netlify.app)
+Open the application in your browser:
 
-## 📄 License
+`http://127.0.0.1:8090/index.html`
 
-This project was developed for educational, practical learning, and internship assessment purposes.
+Dashboard:
 
----
+`http://127.0.0.1:8090/dashboard.html`
 
-⭐ If you find this project interesting, feel free to explore the live website and GitHub repository.
+Keep both servers running while testing the frontend-backend integration.

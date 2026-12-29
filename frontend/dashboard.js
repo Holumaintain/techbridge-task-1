@@ -196,10 +196,40 @@ document.addEventListener("DOMContentLoaded", () => {
                     console.warn("Could not read saved dashboard tasks:", error);
                 }
 
+                if (!Array.isArray(savedTasks)) {
+                    savedTasks = [];
+                }
+
+                const hasCompleteCache = savedTasks.length > 0 &&
+                    savedTasks.every((task) =>
+                        task &&
+                        Number.isFinite(Number(task.id)) &&
+                        typeof task.title === "string" &&
+                        task.title.trim() !== ""
+                    );
+
+                if (hasCompleteCache) {
+                    return savedTasks.map((savedTask) => ({
+                        ...savedTask,
+                        id: Number(savedTask.id),
+                        title: String(savedTask.title),
+                        description: String(savedTask.description || ""),
+                        objective: String(savedTask.objective || ""),
+                        difficulty: String(savedTask.difficulty || "Beginner"),
+                        category: String(savedTask.category || INTERN_TRACK),
+                        link: String(
+                            savedTask.link ||
+                            `tasks.html#task-${savedTask.id}`
+                        ),
+                        status: validStatuses.includes(savedTask.status) ?
+                            savedTask.status : "not-started"
+                    }));
+                }
+
                 return initialTasks.map((task) => {
-                    const savedTask = Array.isArray(savedTasks) ?
-                        savedTasks.find((item) => Number(item.id) === task.id) :
-                        null;
+                    const savedTask = savedTasks.find(
+                        (item) => Number(item.id) === task.id
+                    );
 
                     const savedStatus = savedTask?.status;
 
@@ -214,8 +244,18 @@ document.addEventListener("DOMContentLoaded", () => {
             function saveTasks() {
                 try {
                     const dataToSave = tasks.map((task) => ({
-                        id: task.id,
-                        status: task.status
+                        ...task,
+                        id: Number(task.id),
+                        title: String(task.title || "Untitled Task"),
+                        description: String(task.description || ""),
+                        objective: String(task.objective || ""),
+                        difficulty: String(task.difficulty || "Beginner"),
+                        category: String(task.category || INTERN_TRACK),
+                        link: String(
+                            task.link || `tasks.html#task-${task.id}`
+                        ),
+                        status: validStatuses.includes(task.status) ?
+                            task.status : "not-started"
                     }));
 
                     localStorage.setItem(
@@ -223,7 +263,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         JSON.stringify(dataToSave)
                     );
                 } catch (error) {
-                    console.warn("Could not save dashboard progress:", error);
+                    console.warn("Could not save dashboard tasks:", error);
 
                     showToast(
                         "Progress not saved",
@@ -231,6 +271,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     );
                 }
             }
+
 
             /* =========================================================
                BACKEND API INTEGRATION
